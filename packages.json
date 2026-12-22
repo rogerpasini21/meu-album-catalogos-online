@@ -546,6 +546,13 @@
       "file": "albums/panini-premier-league-2025-standard-v1.zip",
       "bytes": 189979,
       "sha256": "1df37cd04e4ecbf0258613a818ec7c3bd656de9875b09bb4a5a664b6bfffb79c"
+    },
+    {
+      "officialId": "panini.fwc2014.platinum-swiss",
+      "version": 1,
+      "file": "albums/panini-2014-platinum-swiss-v1.zip",
+      "bytes": 213521,
+      "sha256": "15ed7c00fa5e5b4f4f6f5c3ff4ff2fe8aa6ff7acbdf4ae05a9268a9b3822ba27"
     }
   ]
 }
