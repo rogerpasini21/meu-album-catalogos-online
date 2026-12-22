@@ -1,0 +1,5022 @@
+{
+  "officialId": "panini.fwc2018.gold-swiss",
+  "version": 1,
+  "name": "Copa do Mundo FIFA 2018 — Gold Edition Suíça",
+  "collection": "Copa do Mundo FIFA 2018 — Gold Edition Suíça",
+  "year": "2018",
+  "publisher": "Panini",
+  "description": "Edição suíça de bordas douradas: 682 figurinhas principais e 12 Coca-Cola Legends (C1–C12). Mais 92 atualizações de jogadores opcionais; sufixo x identifica a posição substituída.",
+  "plannedTotal": 694,
+  "coverAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp",
+  "libraryCategory": {
+    "id": "world-cup-special-editions",
+    "name": "Copa do Mundo — Edições especiais",
+    "order": 12
+  },
+  "availability": "online",
+  "sections": [
+    {
+      "id": "S01",
+      "name": "Introdução",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "S02",
+      "name": "Rússia",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "S03",
+      "name": "Arábia Saudita",
+      "imageAsset": "assets/album_library/imagens/secoes/KSA.png"
+    },
+    {
+      "id": "S04",
+      "name": "Egito",
+      "imageAsset": "assets/album_library/imagens/secoes/EGY.png"
+    },
+    {
+      "id": "S05",
+      "name": "Uruguai",
+      "imageAsset": "assets/album_library/imagens/secoes/URU.png"
+    },
+    {
+      "id": "S06",
+      "name": "Portugal",
+      "imageAsset": "assets/album_library/imagens/secoes/POR.png"
+    },
+    {
+      "id": "S07",
+      "name": "Espanha",
+      "imageAsset": "assets/album_library/imagens/secoes/ESP.png"
+    },
+    {
+      "id": "S08",
+      "name": "Marrocos",
+      "imageAsset": "assets/album_library/imagens/secoes/MAR.png"
+    },
+    {
+      "id": "S09",
+      "name": "Irã",
+      "imageAsset": "assets/album_library/imagens/secoes/IRN.png"
+    },
+    {
+      "id": "S10",
+      "name": "França",
+      "imageAsset": "assets/album_library/imagens/secoes/FRA.png"
+    },
+    {
+      "id": "S11",
+      "name": "Austrália",
+      "imageAsset": "assets/album_library/imagens/secoes/AUS.png"
+    },
+    {
+      "id": "S12",
+      "name": "Peru",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "S13",
+      "name": "Dinamarca",
+      "imageAsset": "assets/album_library/imagens/secoes/DEN.png"
+    },
+    {
+      "id": "S14",
+      "name": "Argentina",
+      "imageAsset": "assets/album_library/imagens/secoes/ARG.png"
+    },
+    {
+      "id": "S15",
+      "name": "Islândia",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "S16",
+      "name": "Croácia",
+      "imageAsset": "assets/album_library/imagens/secoes/CRO.png"
+    },
+    {
+      "id": "S17",
+      "name": "Nigéria",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "S18",
+      "name": "Brasil",
+      "imageAsset": "assets/album_library/imagens/secoes/BRA.png"
+    },
+    {
+      "id": "S19",
+      "name": "Suíça",
+      "imageAsset": "assets/album_library/imagens/secoes/SUI.png"
+    },
+    {
+      "id": "S20",
+      "name": "Costa Rica",
+      "imageAsset": "assets/album_library/imagens/secoes/CRC.png"
+    },
+    {
+      "id": "S21",
+      "name": "Sérvia",
+      "imageAsset": "assets/album_library/imagens/secoes/SRB.png"
+    },
+    {
+      "id": "S22",
+      "name": "Alemanha",
+      "imageAsset": "assets/album_library/imagens/secoes/GER.png"
+    },
+    {
+      "id": "S23",
+      "name": "México",
+      "imageAsset": "assets/album_library/imagens/secoes/MEX.png"
+    },
+    {
+      "id": "S24",
+      "name": "Suécia",
+      "imageAsset": "assets/album_library/imagens/secoes/SWE.png"
+    },
+    {
+      "id": "S25",
+      "name": "Coreia do Sul",
+      "imageAsset": "assets/album_library/imagens/secoes/KOR.png"
+    },
+    {
+      "id": "S26",
+      "name": "Bélgica",
+      "imageAsset": "assets/album_library/imagens/secoes/BEL.png"
+    },
+    {
+      "id": "S27",
+      "name": "Panamá",
+      "imageAsset": "assets/album_library/imagens/secoes/PAN.png"
+    },
+    {
+      "id": "S28",
+      "name": "Tunísia",
+      "imageAsset": "assets/album_library/imagens/secoes/TUN.png"
+    },
+    {
+      "id": "S29",
+      "name": "Inglaterra",
+      "imageAsset": "assets/album_library/imagens/secoes/ENG.png"
+    },
+    {
+      "id": "S30",
+      "name": "Polônia",
+      "imageAsset": "assets/album_library/imagens/secoes/POL.png"
+    },
+    {
+      "id": "S31",
+      "name": "Senegal",
+      "imageAsset": "assets/album_library/imagens/secoes/SEN.png"
+    },
+    {
+      "id": "S32",
+      "name": "Colômbia",
+      "imageAsset": "assets/album_library/imagens/secoes/COL.png"
+    },
+    {
+      "id": "S33",
+      "name": "Japão",
+      "imageAsset": "assets/album_library/imagens/secoes/JPN.png"
+    },
+    {
+      "id": "S34",
+      "name": "História da Copa do Mundo",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "S35",
+      "name": "Estádios",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "S36",
+      "name": "Cidades-sede",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "LEGENDS",
+      "name": "Coca-Cola Legends",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    },
+    {
+      "id": "UPDATES",
+      "name": "Atualizações opcionais",
+      "imageAsset": "assets/album_library/imagens/copa_2018_gold_suica/capa.webp"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "gold2018_00",
+      "number": "00",
+      "name": "Panini",
+      "sectionId": "S01"
+    },
+    {
+      "id": "gold2018_1",
+      "number": "1",
+      "name": "Logo FIFA",
+      "sectionId": "S01"
+    },
+    {
+      "id": "gold2018_2",
+      "number": "2",
+      "name": "FIFA World Cup Trophy",
+      "sectionId": "S01"
+    },
+    {
+      "id": "gold2018_3",
+      "number": "3",
+      "name": "Mascote oficial — parte 1",
+      "sectionId": "S01"
+    },
+    {
+      "id": "gold2018_4",
+      "number": "4",
+      "name": "Mascote oficial — parte 2",
+      "sectionId": "S01"
+    },
+    {
+      "id": "gold2018_5",
+      "number": "5",
+      "name": "FIFA World Cup Logo 1",
+      "sectionId": "S01"
+    },
+    {
+      "id": "gold2018_6",
+      "number": "6",
+      "name": "FIFA World Cup Logo 2",
+      "sectionId": "S01"
+    },
+    {
+      "id": "gold2018_7",
+      "number": "7",
+      "name": "Official Ball",
+      "sectionId": "S01"
+    },
+    {
+      "id": "gold2018_8",
+      "number": "8",
+      "name": "Ekaterinburg Arena",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_9",
+      "number": "9",
+      "name": "Kaliningrad Stadium",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_10",
+      "number": "10",
+      "name": "Kazan Arena",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_11",
+      "number": "11",
+      "name": "Spartak Stadium",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_12",
+      "number": "12",
+      "name": "Nizhny Novgorod Stadium",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_13",
+      "number": "13",
+      "name": "Luzhniki Stadium",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_14",
+      "number": "14",
+      "name": "Rostov Arena",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_15",
+      "number": "15",
+      "name": "Saint Petersburg Stadium",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_16",
+      "number": "16",
+      "name": "Samara Arena",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_17",
+      "number": "17",
+      "name": "Mordovia Arena",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_18",
+      "number": "18",
+      "name": "Fisht Stadium",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_19",
+      "number": "19",
+      "name": "Volgograd Arena",
+      "sectionId": "S35"
+    },
+    {
+      "id": "gold2018_20",
+      "number": "20",
+      "name": "Moscow 1",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_21",
+      "number": "21",
+      "name": "Moscow 2",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_22",
+      "number": "22",
+      "name": "Kaliningrad",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_23",
+      "number": "23",
+      "name": "Saint Petersburg",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_24",
+      "number": "24",
+      "name": "Sochi",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_25",
+      "number": "25",
+      "name": "Rostov-On-Don",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_26",
+      "number": "26",
+      "name": "Volgograd",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_27",
+      "number": "27",
+      "name": "Kazan",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_28",
+      "number": "28",
+      "name": "Nizhny Novgorod",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_29",
+      "number": "29",
+      "name": "Samara",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_30",
+      "number": "30",
+      "name": "Ekaterinburg",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_31",
+      "number": "31",
+      "name": "Saransk",
+      "sectionId": "S36"
+    },
+    {
+      "id": "gold2018_32",
+      "number": "32",
+      "name": "Escudo",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_33",
+      "number": "33",
+      "name": "Seleção posada",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_34",
+      "number": "34",
+      "name": "Igor Akinfeev",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_35",
+      "number": "35",
+      "name": "Igor Smolnikov",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_36",
+      "number": "36",
+      "name": "Viktor Vasin,",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_37",
+      "number": "37",
+      "name": "Mário Fernandes",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_38",
+      "number": "38",
+      "name": "Fedor Kudryashov",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_39",
+      "number": "39",
+      "name": "Ilya Kutepov",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_40",
+      "number": "40",
+      "name": "Dmitri Kombarov,",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_41",
+      "number": "41",
+      "name": "Aleksei Miranchuk",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_42",
+      "number": "42",
+      "name": "Denis Glushakov,",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_43",
+      "number": "43",
+      "name": "Aleksandr Golovin",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_44",
+      "number": "44",
+      "name": "Yuri Zhirkov",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_45",
+      "number": "45",
+      "name": "Aleksandr Samedov",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_46",
+      "number": "46",
+      "name": "Aleksandr Erokhin",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_47",
+      "number": "47",
+      "name": "Alan Dzagoev",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_48",
+      "number": "48",
+      "name": "Daler Kuzyaev",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_49",
+      "number": "49",
+      "name": "Dmitri Poloz,",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_50",
+      "number": "50",
+      "name": "Fedor Smolov",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_51",
+      "number": "51",
+      "name": "Aleksandr Kokorin,",
+      "sectionId": "S02"
+    },
+    {
+      "id": "gold2018_52",
+      "number": "52",
+      "name": "Escudo",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_53",
+      "number": "53",
+      "name": "Seleção posada",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_54",
+      "number": "54",
+      "name": "Abdullah Al-Mayouf",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_55",
+      "number": "55",
+      "name": "Osama Hawsawi",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_56",
+      "number": "56",
+      "name": "Abdullah Al-Zori,",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_57",
+      "number": "57",
+      "name": "Mansour Al-Harbi",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_58",
+      "number": "58",
+      "name": "Omar Hawsawi",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_59",
+      "number": "59",
+      "name": "Yasser Al-Shahrani",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_60",
+      "number": "60",
+      "name": "Motaz Hawsawi",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_61",
+      "number": "61",
+      "name": "Mohammed Al-Beraik",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_62",
+      "number": "62",
+      "name": "Taisir Al-Jassim",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_63",
+      "number": "63",
+      "name": "Salman Al-Faraj",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_64",
+      "number": "64",
+      "name": "Abdulmalek Al-Khaibri",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_65",
+      "number": "65",
+      "name": "Salman Al-Moasher,",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_66",
+      "number": "66",
+      "name": "Yahya Al-Shehri",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_67",
+      "number": "67",
+      "name": "Salem Al-Dosari",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_68",
+      "number": "68",
+      "name": "Nawaf Al-Abed,",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_69",
+      "number": "69",
+      "name": "Mohammad Al-Sahlawi",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_70",
+      "number": "70",
+      "name": "Nasser Al-Shamrani,",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_71",
+      "number": "71",
+      "name": "Fahad Al-Muwallad",
+      "sectionId": "S03"
+    },
+    {
+      "id": "gold2018_72",
+      "number": "72",
+      "name": "Escudo",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_73",
+      "number": "73",
+      "name": "Seleção posada",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_74",
+      "number": "74",
+      "name": "Essam El Hadary",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_75",
+      "number": "75",
+      "name": "Ali Gabr",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_76",
+      "number": "76",
+      "name": "Ahmed Elmohamady",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_77",
+      "number": "77",
+      "name": "Omar Gaber",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_78",
+      "number": "78",
+      "name": "Ramy Rabia,",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_79",
+      "number": "79",
+      "name": "Ahmed Hegazi",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_80",
+      "number": "80",
+      "name": "Ahmed Abdelmonem Fathy",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_81",
+      "number": "81",
+      "name": "Mohamed Abdel Shafy",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_82",
+      "number": "82",
+      "name": "Saad El-Din Samir",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_83",
+      "number": "83",
+      "name": "Tarek Hamed",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_84",
+      "number": "84",
+      "name": "Mahmoud Kahraba",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_85",
+      "number": "85",
+      "name": "Mohamed Elneny",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_86",
+      "number": "86",
+      "name": "Trézéguet",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_87",
+      "number": "87",
+      "name": "Abdallah El Said",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_88",
+      "number": "88",
+      "name": "Ramadan Sobhi",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_89",
+      "number": "89",
+      "name": "Ahmed Hassan,",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_90",
+      "number": "90",
+      "name": "Mohamed Salah",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_91",
+      "number": "91",
+      "name": "Amr Gamal,",
+      "sectionId": "S04"
+    },
+    {
+      "id": "gold2018_92",
+      "number": "92",
+      "name": "Escudo",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_93",
+      "number": "93",
+      "name": "Seleção posada",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_94",
+      "number": "94",
+      "name": "Fernando Muslera",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_95",
+      "number": "95",
+      "name": "Maxi Pereira",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_96",
+      "number": "96",
+      "name": "Diego Godín",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_97",
+      "number": "97",
+      "name": "Martín Cáceres",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_98",
+      "number": "98",
+      "name": "José Giménez",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_99",
+      "number": "99",
+      "name": "Sebastián Coates",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_100",
+      "number": "100",
+      "name": "Gastón Silva",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_101",
+      "number": "101",
+      "name": "Mathías Corujo,",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_102",
+      "number": "102",
+      "name": "Egidio Arévalo Ríos,",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_103",
+      "number": "103",
+      "name": "Álvaro González,",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_104",
+      "number": "104",
+      "name": "Nicolás Lodeiro,",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_105",
+      "number": "105",
+      "name": "Carlos Sánchez",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_106",
+      "number": "106",
+      "name": "Cristian Rodríguez",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_107",
+      "number": "107",
+      "name": "Matías Vecino",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_108",
+      "number": "108",
+      "name": "Edinson Cavani",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_109",
+      "number": "109",
+      "name": "Luis Suárez",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_110",
+      "number": "110",
+      "name": "Cristhian Stuani",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_111",
+      "number": "111",
+      "name": "Diego Rolán,",
+      "sectionId": "S05"
+    },
+    {
+      "id": "gold2018_112",
+      "number": "112",
+      "name": "Escudo",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_113",
+      "number": "113",
+      "name": "Seleção posada",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_114",
+      "number": "114",
+      "name": "Rui Patrício",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_115",
+      "number": "115",
+      "name": "Bruno Alves",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_116",
+      "number": "116",
+      "name": "Pepe",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_117",
+      "number": "117",
+      "name": "José Fonte",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_118",
+      "number": "118",
+      "name": "Eliseu,",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_119",
+      "number": "119",
+      "name": "Cédric Soares",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_120",
+      "number": "120",
+      "name": "Raphaël Guerreiro",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_121",
+      "number": "121",
+      "name": "João Moutinho",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_122",
+      "number": "122",
+      "name": "João Mário",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_123",
+      "number": "123",
+      "name": "Danilo Pereira,",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_124",
+      "number": "124",
+      "name": "William Carvalho",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_125",
+      "number": "125",
+      "name": "André Gomes,",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_126",
+      "number": "126",
+      "name": "Ricardo Quaresma",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_127",
+      "number": "127",
+      "name": "Bernardo Silva",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_128",
+      "number": "128",
+      "name": "André Silva",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_129",
+      "number": "129",
+      "name": "Gelson Martins",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_130",
+      "number": "130",
+      "name": "Cristiano Ronaldo",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_131",
+      "number": "131",
+      "name": "Nani,",
+      "sectionId": "S06"
+    },
+    {
+      "id": "gold2018_132",
+      "number": "132",
+      "name": "Escudo",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_133",
+      "number": "133",
+      "name": "Seleção posada",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_134",
+      "number": "134",
+      "name": "David de Gea",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_135",
+      "number": "135",
+      "name": "Jordi Alba",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_136",
+      "number": "136",
+      "name": "Nacho Fernández",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_137",
+      "number": "137",
+      "name": "Nacho Monreal",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_138",
+      "number": "138",
+      "name": "Gerard Piqué",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_139",
+      "number": "139",
+      "name": "Sergio Ramos",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_140",
+      "number": "140",
+      "name": "Daniel Carvajal",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_141",
+      "number": "141",
+      "name": "Sergio Busquets",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_142",
+      "number": "142",
+      "name": "Thiago Alcántara",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_143",
+      "number": "143",
+      "name": "Isco",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_144",
+      "number": "144",
+      "name": "Koke",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_145",
+      "number": "145",
+      "name": "Marco Asensio",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_146",
+      "number": "146",
+      "name": "Andrés Iniesta",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_147",
+      "number": "147",
+      "name": "David Silva",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_148",
+      "number": "148",
+      "name": "Saúl Ñíguez",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_149",
+      "number": "149",
+      "name": "Álvaro Morata,",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_150",
+      "number": "150",
+      "name": "Vitolo,",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_151",
+      "number": "151",
+      "name": "Diego Costa",
+      "sectionId": "S07"
+    },
+    {
+      "id": "gold2018_152",
+      "number": "152",
+      "name": "Escudo",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_153",
+      "number": "153",
+      "name": "Seleção posada",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_154",
+      "number": "154",
+      "name": "Munir Mohamedi",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_155",
+      "number": "155",
+      "name": "Medhi Benatia",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_156",
+      "number": "156",
+      "name": "Nabil Dirar",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_157",
+      "number": "157",
+      "name": "Romain Saïss",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_158",
+      "number": "158",
+      "name": "Fouad Chafik,",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_159",
+      "number": "159",
+      "name": "Hamza Mendyl",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_160",
+      "number": "160",
+      "name": "Achraf Hakimi",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_161",
+      "number": "161",
+      "name": "Mbark Boussoufa",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_162",
+      "number": "162",
+      "name": "Karim El Ahmadi",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_163",
+      "number": "163",
+      "name": "Younès Belhanda",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_164",
+      "number": "164",
+      "name": "Nordin Amrabat",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_165",
+      "number": "165",
+      "name": "Fayçal Fajr",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_166",
+      "number": "166",
+      "name": "Hakim Ziyech",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_167",
+      "number": "167",
+      "name": "Youssef Aït Bennasser",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_168",
+      "number": "168",
+      "name": "Khalid Boutaïb",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_169",
+      "number": "169",
+      "name": "Rachid Alioui,",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_170",
+      "number": "170",
+      "name": "Aziz Bouhaddouz",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_171",
+      "number": "171",
+      "name": "Youssef En-Nesyri",
+      "sectionId": "S08"
+    },
+    {
+      "id": "gold2018_172",
+      "number": "172",
+      "name": "Escudo",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_173",
+      "number": "173",
+      "name": "Seleção posada",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_174",
+      "number": "174",
+      "name": "Alireza Beiranvand",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_175",
+      "number": "175",
+      "name": "Pejman Montazeri",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_176",
+      "number": "176",
+      "name": "Vouria Ghafouri,",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_177",
+      "number": "177",
+      "name": "Jalal Hosseini,",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_178",
+      "number": "178",
+      "name": "Milad Mohammadi",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_179",
+      "number": "179",
+      "name": "Morteza Pouraliganji",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_180",
+      "number": "180",
+      "name": "Ramin Rezaeian",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_181",
+      "number": "181",
+      "name": "Ehsan Hajsafi",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_182",
+      "number": "182",
+      "name": "Omid Ebrahimi",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_183",
+      "number": "183",
+      "name": "Saeid Ezatolahi",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_184",
+      "number": "184",
+      "name": "Vahid Amiri",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_185",
+      "number": "185",
+      "name": "Alireza Jahanbakhsh",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_186",
+      "number": "186",
+      "name": "Ashkan Dejagah",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_187",
+      "number": "187",
+      "name": "Saman Ghoddos",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_188",
+      "number": "188",
+      "name": "Mehdi Taremi",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_189",
+      "number": "189",
+      "name": "Karim Ansarifard",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_190",
+      "number": "190",
+      "name": "Reza Ghoochannejhad",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_191",
+      "number": "191",
+      "name": "Sardar Azmoun",
+      "sectionId": "S09"
+    },
+    {
+      "id": "gold2018_192",
+      "number": "192",
+      "name": "Escudo",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_193",
+      "number": "193",
+      "name": "Seleção posada",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_194",
+      "number": "194",
+      "name": "Hugo Lloris",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_195",
+      "number": "195",
+      "name": "Raphaël Varane",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_196",
+      "number": "196",
+      "name": "Lucas Digne,",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_197",
+      "number": "197",
+      "name": "Djibril Sidibé",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_198",
+      "number": "198",
+      "name": "Samuel Umtiti",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_199",
+      "number": "199",
+      "name": "Layvin Kurzawa,",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_200",
+      "number": "200",
+      "name": "Laurent Koscielny,",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_201",
+      "number": "201",
+      "name": "Blaise Matuidi",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_202",
+      "number": "202",
+      "name": "N’Golo Kanté",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_203",
+      "number": "203",
+      "name": "Thomas Lemar",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_204",
+      "number": "204",
+      "name": "Adrien Rabiot,",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_205",
+      "number": "205",
+      "name": "Paul Pogba",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_206",
+      "number": "206",
+      "name": "Olivier Giroud",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_207",
+      "number": "207",
+      "name": "Antoine Griezmann",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_208",
+      "number": "208",
+      "name": "Alexandre Lacazette,",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_209",
+      "number": "209",
+      "name": "Kylian Mbappé",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_210",
+      "number": "210",
+      "name": "Ousmane Dembélé",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_211",
+      "number": "211",
+      "name": "Anthony Martial,",
+      "sectionId": "S10"
+    },
+    {
+      "id": "gold2018_212",
+      "number": "212",
+      "name": "Escudo",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_213",
+      "number": "213",
+      "name": "Seleção posada",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_214",
+      "number": "214",
+      "name": "Mathew Ryan",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_215",
+      "number": "215",
+      "name": "Mitchell Langerak,",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_216",
+      "number": "216",
+      "name": "Milos Degenek",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_217",
+      "number": "217",
+      "name": "Bailey Wright,",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_218",
+      "number": "218",
+      "name": "Aziz Behich",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_219",
+      "number": "219",
+      "name": "Trent Sainsbury",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_220",
+      "number": "220",
+      "name": "Ryan McGowan,",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_221",
+      "number": "221",
+      "name": "Mark Milligan",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_222",
+      "number": "222",
+      "name": "Aaron Mooy",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_223",
+      "number": "223",
+      "name": "James Troisi,",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_224",
+      "number": "224",
+      "name": "Mile Jedinak",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_225",
+      "number": "225",
+      "name": "Massimo Luongo",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_226",
+      "number": "226",
+      "name": "Jackson Irvine",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_227",
+      "number": "227",
+      "name": "Tom Rogic",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_228",
+      "number": "228",
+      "name": "Tim Cahill",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_229",
+      "number": "229",
+      "name": "Mathew Leckie",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_230",
+      "number": "230",
+      "name": "Tomi Juric",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_231",
+      "number": "231",
+      "name": "Robbie Kruse",
+      "sectionId": "S11"
+    },
+    {
+      "id": "gold2018_232",
+      "number": "232",
+      "name": "Escudo",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_233",
+      "number": "233",
+      "name": "Seleção posada",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_234",
+      "number": "234",
+      "name": "Pedro Gallese",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_235",
+      "number": "235",
+      "name": "Carlos Cáceda",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_236",
+      "number": "236",
+      "name": "Aldo Corzo",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_237",
+      "number": "237",
+      "name": "Miguel Trauco",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_238",
+      "number": "238",
+      "name": "Christian Ramos",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_239",
+      "number": "239",
+      "name": "Luis Advíncula",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_240",
+      "number": "240",
+      "name": "Alberto Rodríguez",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_241",
+      "number": "241",
+      "name": "Miguel Araujo",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_242",
+      "number": "242",
+      "name": "Christian Cueva",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_243",
+      "number": "243",
+      "name": "Renato Tapia",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_244",
+      "number": "244",
+      "name": "Andy Polo",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_245",
+      "number": "245",
+      "name": "Yoshimar Yotún",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_246",
+      "number": "246",
+      "name": "Edison Flores",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_247",
+      "number": "247",
+      "name": "Paolo Hurtado",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_248",
+      "number": "248",
+      "name": "Paolo Guerrero",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_249",
+      "number": "249",
+      "name": "Jefferson Farfán",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_250",
+      "number": "250",
+      "name": "Raul Ruidíaz",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_251",
+      "number": "251",
+      "name": "André Carrillo",
+      "sectionId": "S12"
+    },
+    {
+      "id": "gold2018_252",
+      "number": "252",
+      "name": "Escudo",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_253",
+      "number": "253",
+      "name": "Seleção posada",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_254",
+      "number": "254",
+      "name": "Kasper Schmeichel",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_255",
+      "number": "255",
+      "name": "Jannik Vestergaard",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_256",
+      "number": "256",
+      "name": "Simon Kjaer",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_257",
+      "number": "257",
+      "name": "Andreas Christensen",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_258",
+      "number": "258",
+      "name": "Andreas Bjelland,",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_259",
+      "number": "259",
+      "name": "Mathias Jørgensen",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_260",
+      "number": "260",
+      "name": "Jens Stryger Larsen",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_261",
+      "number": "261",
+      "name": "Peter Ankersen,",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_262",
+      "number": "262",
+      "name": "Riza Durmisi,",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_263",
+      "number": "263",
+      "name": "William Kvist",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_264",
+      "number": "264",
+      "name": "Thomas Delaney",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_265",
+      "number": "265",
+      "name": "Christian Eriksen",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_266",
+      "number": "266",
+      "name": "Lasse Schöne",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_267",
+      "number": "267",
+      "name": "Pione Sisto",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_268",
+      "number": "268",
+      "name": "Nicklas Bendtner,",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_269",
+      "number": "269",
+      "name": "Nicolai Jørgensen",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_270",
+      "number": "270",
+      "name": "Yussuf Poulsen",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_271",
+      "number": "271",
+      "name": "Andreas Cornelius",
+      "sectionId": "S13"
+    },
+    {
+      "id": "gold2018_272",
+      "number": "272",
+      "name": "Escudo",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_273",
+      "number": "273",
+      "name": "Seleção posada",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_274",
+      "number": "274",
+      "name": "Sergio Romero,",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_275",
+      "number": "275",
+      "name": "Gabriel Mercado",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_276",
+      "number": "276",
+      "name": "Federico Fazio",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_277",
+      "number": "277",
+      "name": "Javier Mascherano",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_278",
+      "number": "278",
+      "name": "Nicolás Otamendi",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_279",
+      "number": "279",
+      "name": "Marcos Rojo",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_280",
+      "number": "280",
+      "name": "Ramiro Funes Mori,",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_281",
+      "number": "281",
+      "name": "Lucas Biglia",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_282",
+      "number": "282",
+      "name": "Enzo Pérez,",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_283",
+      "number": "283",
+      "name": "Ángel Di María",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_284",
+      "number": "284",
+      "name": "Marcos Acuña",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_285",
+      "number": "285",
+      "name": "Éver Banega",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_286",
+      "number": "286",
+      "name": "Eduardo Salvio",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_287",
+      "number": "287",
+      "name": "Mauro Icardi,",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_288",
+      "number": "288",
+      "name": "Lionel Messi",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_289",
+      "number": "289",
+      "name": "Paulo Dybala",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_290",
+      "number": "290",
+      "name": "Sergio Agüero",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_291",
+      "number": "291",
+      "name": "Gonzalo Higuaín",
+      "sectionId": "S14"
+    },
+    {
+      "id": "gold2018_292",
+      "number": "292",
+      "name": "Escudo",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_293",
+      "number": "293",
+      "name": "Seleção posada",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_294",
+      "number": "294",
+      "name": "Hannes Halldórsson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_295",
+      "number": "295",
+      "name": "Birkir Sævarsson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_296",
+      "number": "296",
+      "name": "Ragnar Sigurdsson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_297",
+      "number": "297",
+      "name": "Kári Árnason",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_298",
+      "number": "298",
+      "name": "Ari Skúlason",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_299",
+      "number": "299",
+      "name": "Sverrir Ingason",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_300",
+      "number": "300",
+      "name": "Hordur Magnússon",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_301",
+      "number": "301",
+      "name": "Aron Gunnarsson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_302",
+      "number": "302",
+      "name": "Birkir Bjarnason",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_303",
+      "number": "303",
+      "name": "Emil Hallfredsson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_304",
+      "number": "304",
+      "name": "Gylfi Sigurdsson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_305",
+      "number": "305",
+      "name": "Arnór Ingvi Traustason",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_306",
+      "number": "306",
+      "name": "Rúrik Gislason",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_307",
+      "number": "307",
+      "name": "Johann Gudmundsson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_308",
+      "number": "308",
+      "name": "Alfred Finnbogason",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_309",
+      "number": "309",
+      "name": "Jón Dadi Bödvarsson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_310",
+      "number": "310",
+      "name": "Vidar Örn Kjartansson,",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_311",
+      "number": "311",
+      "name": "Björn Sigurdarson",
+      "sectionId": "S15"
+    },
+    {
+      "id": "gold2018_312",
+      "number": "312",
+      "name": "Escudo",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_313",
+      "number": "313",
+      "name": "Seleção posada",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_314",
+      "number": "314",
+      "name": "Danijel Subašić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_315",
+      "number": "315",
+      "name": "Šime Vrsaljko",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_316",
+      "number": "316",
+      "name": "Ivan Strinić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_317",
+      "number": "317",
+      "name": "Dejan Lovren",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_318",
+      "number": "318",
+      "name": "Domagoj Vida",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_319",
+      "number": "319",
+      "name": "Josip Pivarić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_320",
+      "number": "320",
+      "name": "Vedran Ćorluka",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_321",
+      "number": "321",
+      "name": "Ivan Rakitić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_322",
+      "number": "322",
+      "name": "Luka Modrić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_323",
+      "number": "323",
+      "name": "Marcelo Brozović",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_324",
+      "number": "324",
+      "name": "Marko Rog,",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_325",
+      "number": "325",
+      "name": "Mario Pašalić,",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_326",
+      "number": "326",
+      "name": "Milan Badelj",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_327",
+      "number": "327",
+      "name": "Mateo Kovačić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_328",
+      "number": "328",
+      "name": "Andrej Kramarić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_329",
+      "number": "329",
+      "name": "Nikola Kalinić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_330",
+      "number": "330",
+      "name": "Mario Mandžukić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_331",
+      "number": "331",
+      "name": "Ivan Perišić",
+      "sectionId": "S16"
+    },
+    {
+      "id": "gold2018_332",
+      "number": "332",
+      "name": "Escudo",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_333",
+      "number": "333",
+      "name": "Seleção posada",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_334",
+      "number": "334",
+      "name": "Ikechukwu Ezenwa",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_335",
+      "number": "335",
+      "name": "Elderson Echiéjilé",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_336",
+      "number": "336",
+      "name": "Shehu Abdullahi",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_337",
+      "number": "337",
+      "name": "William Troost-Ekong",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_338",
+      "number": "338",
+      "name": "Leon Balogun",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_339",
+      "number": "339",
+      "name": "Kenneth Omeruo",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_340",
+      "number": "340",
+      "name": "Ola Aina,",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_341",
+      "number": "341",
+      "name": "John Obi Mikel",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_342",
+      "number": "342",
+      "name": "Ogenyi Onazi",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_343",
+      "number": "343",
+      "name": "Etebo Oghenekaro",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_344",
+      "number": "344",
+      "name": "Wilfred Ndidi",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_345",
+      "number": "345",
+      "name": "Mikel Agu,",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_346",
+      "number": "346",
+      "name": "Ahmed Musa",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_347",
+      "number": "347",
+      "name": "Victor Moses",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_348",
+      "number": "348",
+      "name": "Moses Simon,",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_349",
+      "number": "349",
+      "name": "Odion Ighalo",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_350",
+      "number": "350",
+      "name": "Alex Iwobi",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_351",
+      "number": "351",
+      "name": "Kelechi Iheanacho",
+      "sectionId": "S17"
+    },
+    {
+      "id": "gold2018_352",
+      "number": "352",
+      "name": "Escudo",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_353",
+      "number": "353",
+      "name": "Seleção posada",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_354",
+      "number": "354",
+      "name": "Alisson",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_355",
+      "number": "355",
+      "name": "Dani Alves,",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_356",
+      "number": "356",
+      "name": "Thiago Silva",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_357",
+      "number": "357",
+      "name": "Miranda",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_358",
+      "number": "358",
+      "name": "Filipe Luís",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_359",
+      "number": "359",
+      "name": "Marquinhos",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_360",
+      "number": "360",
+      "name": "Marcelo",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_361",
+      "number": "361",
+      "name": "Willian",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_362",
+      "number": "362",
+      "name": "Paulinho",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_363",
+      "number": "363",
+      "name": "Fernandinho",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_364",
+      "number": "364",
+      "name": "Casemiro",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_365",
+      "number": "365",
+      "name": "Renato Augusto",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_366",
+      "number": "366",
+      "name": "Giuliano,",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_367",
+      "number": "367",
+      "name": "Philippe Coutinho",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_368",
+      "number": "368",
+      "name": "Douglas Costa",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_369",
+      "number": "369",
+      "name": "Roberto Firmino",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_370",
+      "number": "370",
+      "name": "Gabriel Jesus",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_371",
+      "number": "371",
+      "name": "Neymar Jr",
+      "sectionId": "S18"
+    },
+    {
+      "id": "gold2018_372",
+      "number": "372",
+      "name": "Escudo",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_373",
+      "number": "373",
+      "name": "Seleção posada",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_374",
+      "number": "374",
+      "name": "Yann Sommer",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_375",
+      "number": "375",
+      "name": "Stephan Lichtsteiner",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_376",
+      "number": "376",
+      "name": "Manuel Akanji",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_377",
+      "number": "377",
+      "name": "Michael Lang",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_378",
+      "number": "378",
+      "name": "Ricardo Rodríguez",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_379",
+      "number": "379",
+      "name": "Johan Djourou",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_380",
+      "number": "380",
+      "name": "Fabian Schär",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_381",
+      "number": "381",
+      "name": "Granit Xhaka",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_382",
+      "number": "382",
+      "name": "Steven Zuber",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_383",
+      "number": "383",
+      "name": "Blerim Džemaili",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_384",
+      "number": "384",
+      "name": "Denis Zakaria",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_385",
+      "number": "385",
+      "name": "Xherdan Shaqiri",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_386",
+      "number": "386",
+      "name": "Valon Behrami",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_387",
+      "number": "387",
+      "name": "Gélson Fernandes",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_388",
+      "number": "388",
+      "name": "Breel Embolo",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_389",
+      "number": "389",
+      "name": "Haris Seferović",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_390",
+      "number": "390",
+      "name": "Admir Mehmedi,",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_391",
+      "number": "391",
+      "name": "Eren Derdiyok,",
+      "sectionId": "S19"
+    },
+    {
+      "id": "gold2018_392",
+      "number": "392",
+      "name": "Escudo",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_393",
+      "number": "393",
+      "name": "Seleção posada",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_394",
+      "number": "394",
+      "name": "Keylor Navas",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_395",
+      "number": "395",
+      "name": "Giancarlo González",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_396",
+      "number": "396",
+      "name": "Cristian Gamboa",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_397",
+      "number": "397",
+      "name": "Bryan Oviedo",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_398",
+      "number": "398",
+      "name": "Francisco Calvo",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_399",
+      "number": "399",
+      "name": "Kendall Waston",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_400",
+      "number": "400",
+      "name": "Rónald Matarrita",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_401",
+      "number": "401",
+      "name": "Michael Umaña,",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_402",
+      "number": "402",
+      "name": "Johnny Acosta",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_403",
+      "number": "403",
+      "name": "Bryan Ruiz",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_404",
+      "number": "404",
+      "name": "Celso Borges",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_405",
+      "number": "405",
+      "name": "Christian Bolaños",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_406",
+      "number": "406",
+      "name": "Randall Azofeifa",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_407",
+      "number": "407",
+      "name": "David Guzmán",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_408",
+      "number": "408",
+      "name": "Rodney Wallace",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_409",
+      "number": "409",
+      "name": "Joel Campbell",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_410",
+      "number": "410",
+      "name": "Marco Ureña",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_411",
+      "number": "411",
+      "name": "Johan Venegas",
+      "sectionId": "S20"
+    },
+    {
+      "id": "gold2018_412",
+      "number": "412",
+      "name": "Escudo",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_413",
+      "number": "413",
+      "name": "Seleção posada",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_414",
+      "number": "414",
+      "name": "Vladimir Stojković",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_415",
+      "number": "415",
+      "name": "Branislav Ivanović",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_416",
+      "number": "416",
+      "name": "Aleksandar Kolarov",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_417",
+      "number": "417",
+      "name": "Antonio Rukavina",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_418",
+      "number": "418",
+      "name": "Matija Nastasić,",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_419",
+      "number": "419",
+      "name": "Duško Tošić",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_420",
+      "number": "420",
+      "name": "Nikola Maksimović,",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_421",
+      "number": "421",
+      "name": "Jagoš Vuković,",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_422",
+      "number": "422",
+      "name": "Dušan Tadić",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_423",
+      "number": "423",
+      "name": "Sergej Milinković-Savić",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_424",
+      "number": "424",
+      "name": "Nemanja Matić",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_425",
+      "number": "425",
+      "name": "Luka Milivojević",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_426",
+      "number": "426",
+      "name": "Adem Ljajić",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_427",
+      "number": "427",
+      "name": "Nemanja Gudelj,",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_428",
+      "number": "428",
+      "name": "Mijat Gaćinović,",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_429",
+      "number": "429",
+      "name": "Filip Kostić",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_430",
+      "number": "430",
+      "name": "Aleksandar Mitrović",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_431",
+      "number": "431",
+      "name": "Aleksandar Prijović",
+      "sectionId": "S21"
+    },
+    {
+      "id": "gold2018_432",
+      "number": "432",
+      "name": "Escudo",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_433",
+      "number": "433",
+      "name": "Seleção posada",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_434",
+      "number": "434",
+      "name": "Manuel Neuer",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_435",
+      "number": "435",
+      "name": "Mats Hummels",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_436",
+      "number": "436",
+      "name": "Antonio Rüdiger",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_437",
+      "number": "437",
+      "name": "Jérôme Boateng",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_438",
+      "number": "438",
+      "name": "Joshua Kimmich",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_439",
+      "number": "439",
+      "name": "Jonas Hector",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_440",
+      "number": "440",
+      "name": "Julian Draxler",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_441",
+      "number": "441",
+      "name": "Toni Kroos",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_442",
+      "number": "442",
+      "name": "Emré Can,",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_443",
+      "number": "443",
+      "name": "Leon Goretzka",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_444",
+      "number": "444",
+      "name": "Julian Brandt",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_445",
+      "number": "445",
+      "name": "Sebastian Rudy",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_446",
+      "number": "446",
+      "name": "Leroy Sané,",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_447",
+      "number": "447",
+      "name": "Mesut Özil",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_448",
+      "number": "448",
+      "name": "Sami Khedira",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_449",
+      "number": "449",
+      "name": "Mario Götze,",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_450",
+      "number": "450",
+      "name": "Thomas Müller",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_451",
+      "number": "451",
+      "name": "Timo Werner",
+      "sectionId": "S22"
+    },
+    {
+      "id": "gold2018_452",
+      "number": "452",
+      "name": "Escudo",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_453",
+      "number": "453",
+      "name": "Seleção posada",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_454",
+      "number": "454",
+      "name": "Guillermo Ochoa",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_455",
+      "number": "455",
+      "name": "Hugo Ayala",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_456",
+      "number": "456",
+      "name": "Diego Reyes",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_457",
+      "number": "457",
+      "name": "Héctor Moreno",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_458",
+      "number": "458",
+      "name": "Jesús Gallardo",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_459",
+      "number": "459",
+      "name": "Miguel Layún",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_460",
+      "number": "460",
+      "name": "Carlos Salcedo",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_461",
+      "number": "461",
+      "name": "Jonathan dos Santos",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_462",
+      "number": "462",
+      "name": "Giovani dos Santos",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_463",
+      "number": "463",
+      "name": "Andrés Guardado",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_464",
+      "number": "464",
+      "name": "Héctor Herrera",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_465",
+      "number": "465",
+      "name": "Javier Aquino",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_466",
+      "number": "466",
+      "name": "Jesús Corona",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_467",
+      "number": "467",
+      "name": "Hirving Lozano",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_468",
+      "number": "468",
+      "name": "Raúl Jiménez",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_469",
+      "number": "469",
+      "name": "Carlos Vela",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_470",
+      "number": "470",
+      "name": "Javier Hernández",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_471",
+      "number": "471",
+      "name": "Oribe Peralta",
+      "sectionId": "S23"
+    },
+    {
+      "id": "gold2018_472",
+      "number": "472",
+      "name": "Escudo",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_473",
+      "number": "473",
+      "name": "Seleção posada",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_474",
+      "number": "474",
+      "name": "Robin Olsen",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_475",
+      "number": "475",
+      "name": "Mikael Lustig",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_476",
+      "number": "476",
+      "name": "Victor Nilsson Lindelöf",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_477",
+      "number": "477",
+      "name": "Andreas Granqvist",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_478",
+      "number": "478",
+      "name": "Martin Olsson",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_479",
+      "number": "479",
+      "name": "Ludwig Augustinsson",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_480",
+      "number": "480",
+      "name": "Emil Krafth",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_481",
+      "number": "481",
+      "name": "Pontus Jansson",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_482",
+      "number": "482",
+      "name": "Sebastian Larsson",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_483",
+      "number": "483",
+      "name": "Emil Forsberg",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_484",
+      "number": "484",
+      "name": "Gustav Svensson",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_485",
+      "number": "485",
+      "name": "Viktor Claesson",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_486",
+      "number": "486",
+      "name": "Jimmy Durmaz",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_487",
+      "number": "487",
+      "name": "Albin Ekdal",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_488",
+      "number": "488",
+      "name": "Isaac Kiese Thelin",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_489",
+      "number": "489",
+      "name": "Marcus Berg",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_490",
+      "number": "490",
+      "name": "John Guidetti",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_491",
+      "number": "491",
+      "name": "Ola Toivonen",
+      "sectionId": "S24"
+    },
+    {
+      "id": "gold2018_492",
+      "number": "492",
+      "name": "Escudo",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_493",
+      "number": "493",
+      "name": "Seleção posada",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_494",
+      "number": "494",
+      "name": "Kim Seung-gyu",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_495",
+      "number": "495",
+      "name": "Kim Young-gwon",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_496",
+      "number": "496",
+      "name": "Kim Jin-su,",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_497",
+      "number": "497",
+      "name": "Kwak Tae-hwi,",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_498",
+      "number": "498",
+      "name": "Hong Jeong-ho,",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_499",
+      "number": "499",
+      "name": "Jang Hyun-soo",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_500",
+      "number": "500",
+      "name": "Koo Ja-cheol",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_501",
+      "number": "501",
+      "name": "Kwon Chang-hoon,",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_502",
+      "number": "502",
+      "name": "Ki Sung-yueng",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_503",
+      "number": "503",
+      "name": "Nam Tae-hee,",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_504",
+      "number": "504",
+      "name": "Han Kook-young,",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_505",
+      "number": "505",
+      "name": "Lee Chung-yong,",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_506",
+      "number": "506",
+      "name": "Jung Woo-young",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_507",
+      "number": "507",
+      "name": "Lee Jae-sung",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_508",
+      "number": "508",
+      "name": "Son Heung-min",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_509",
+      "number": "509",
+      "name": "Ji Dong-won,",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_510",
+      "number": "510",
+      "name": "Kim Shin-wook",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_511",
+      "number": "511",
+      "name": "Hwang Hee-chan",
+      "sectionId": "S25"
+    },
+    {
+      "id": "gold2018_512",
+      "number": "512",
+      "name": "Escudo",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_513",
+      "number": "513",
+      "name": "Seleção posada",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_514",
+      "number": "514",
+      "name": "Thibaut Courtois",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_515",
+      "number": "515",
+      "name": "Toby Alderweireld",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_516",
+      "number": "516",
+      "name": "Thomas Vermaelen",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_517",
+      "number": "517",
+      "name": "Jan Vertonghen",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_518",
+      "number": "518",
+      "name": "Vincent Kompany",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_519",
+      "number": "519",
+      "name": "Thomas Meunier",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_520",
+      "number": "520",
+      "name": "Axel Witsel",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_521",
+      "number": "521",
+      "name": "Radja Nainggolan,",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_522",
+      "number": "522",
+      "name": "Kevin De Bruyne",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_523",
+      "number": "523",
+      "name": "Marouane Fellaini",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_524",
+      "number": "524",
+      "name": "Youri Tielemans",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_525",
+      "number": "525",
+      "name": "Mousa Dembélé",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_526",
+      "number": "526",
+      "name": "Nacer Chadli",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_527",
+      "number": "527",
+      "name": "Eden Hazard",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_528",
+      "number": "528",
+      "name": "Yannick Carrasco",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_529",
+      "number": "529",
+      "name": "Dries Mertens",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_530",
+      "number": "530",
+      "name": "Michy Batshuayi",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_531",
+      "number": "531",
+      "name": "Romelu Lukaku",
+      "sectionId": "S26"
+    },
+    {
+      "id": "gold2018_532",
+      "number": "532",
+      "name": "Escudo",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_533",
+      "number": "533",
+      "name": "Seleção posada",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_534",
+      "number": "534",
+      "name": "Jaime Penedo",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_535",
+      "number": "535",
+      "name": "José Calderón",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_536",
+      "number": "536",
+      "name": "Michael Murillo",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_537",
+      "number": "537",
+      "name": "Fidel Escobar",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_538",
+      "number": "538",
+      "name": "Román Torres",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_539",
+      "number": "539",
+      "name": "Adolfo Machado",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_540",
+      "number": "540",
+      "name": "Eric Davis",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_541",
+      "number": "541",
+      "name": "Luis Ovalle",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_542",
+      "number": "542",
+      "name": "Felipe Baloy",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_543",
+      "number": "543",
+      "name": "Gabriel Gómez",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_544",
+      "number": "544",
+      "name": "Édgar Bárcenas",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_545",
+      "number": "545",
+      "name": "Armando Cooper",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_546",
+      "number": "546",
+      "name": "Alberto Quintero",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_547",
+      "number": "547",
+      "name": "Aníbal Godoy",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_548",
+      "number": "548",
+      "name": "Blas Pérez",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_549",
+      "number": "549",
+      "name": "Gabriel Torres",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_550",
+      "number": "550",
+      "name": "Luis Tejada",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_551",
+      "number": "551",
+      "name": "Abdiel Arroyo",
+      "sectionId": "S27"
+    },
+    {
+      "id": "gold2018_552",
+      "number": "552",
+      "name": "Escudo",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_553",
+      "number": "553",
+      "name": "Seleção posada",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_554",
+      "number": "554",
+      "name": "Aymen Mathlouthi",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_555",
+      "number": "555",
+      "name": "Ali Maâloul",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_556",
+      "number": "556",
+      "name": "Syam Ben Youssef",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_557",
+      "number": "557",
+      "name": "Aymen Abdennour,",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_558",
+      "number": "558",
+      "name": "Hamdi Nagguez",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_559",
+      "number": "559",
+      "name": "Yassine Meriah",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_560",
+      "number": "560",
+      "name": "Oussama Haddadi",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_561",
+      "number": "561",
+      "name": "Ferjani Sassi",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_562",
+      "number": "562",
+      "name": "Wahbi Khazri",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_563",
+      "number": "563",
+      "name": "Mohamed Amine Ben Amor",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_564",
+      "number": "564",
+      "name": "Ghailene Chaalali",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_565",
+      "number": "565",
+      "name": "Naïm Sliti",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_566",
+      "number": "566",
+      "name": "Youssef Msakni,",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_567",
+      "number": "567",
+      "name": "Fakhreddine Ben Youssef",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_568",
+      "number": "568",
+      "name": "Taha Yassine Khenissi,",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_569",
+      "number": "569",
+      "name": "Yoann Touzghar,",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_570",
+      "number": "570",
+      "name": "Anice Badri",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_571",
+      "number": "571",
+      "name": "Ahmed Akaïchi,",
+      "sectionId": "S28"
+    },
+    {
+      "id": "gold2018_572",
+      "number": "572",
+      "name": "Escudo",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_573",
+      "number": "573",
+      "name": "Seleção posada",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_574",
+      "number": "574",
+      "name": "Joe Hart,",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_575",
+      "number": "575",
+      "name": "Jordan Pickford",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_576",
+      "number": "576",
+      "name": "Gary Cahill",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_577",
+      "number": "577",
+      "name": "Kyle Walker",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_578",
+      "number": "578",
+      "name": "John Stones",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_579",
+      "number": "579",
+      "name": "Ryan Bertrand,",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_580",
+      "number": "580",
+      "name": "Danny Rose",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_581",
+      "number": "581",
+      "name": "Phil Jones",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_582",
+      "number": "582",
+      "name": "Jordan Henderson",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_583",
+      "number": "583",
+      "name": "Alex Oxlade-Chamberlain,",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_584",
+      "number": "584",
+      "name": "Dele Alli",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_585",
+      "number": "585",
+      "name": "Eric Dier",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_586",
+      "number": "586",
+      "name": "Adam Lallana,",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_587",
+      "number": "587",
+      "name": "Jesse Lingard",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_588",
+      "number": "588",
+      "name": "Raheem Sterling",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_589",
+      "number": "589",
+      "name": "Harry Kane",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_590",
+      "number": "590",
+      "name": "Marcus Rashford",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_591",
+      "number": "591",
+      "name": "Jamie Vardy",
+      "sectionId": "S29"
+    },
+    {
+      "id": "gold2018_592",
+      "number": "592",
+      "name": "Escudo",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_593",
+      "number": "593",
+      "name": "Seleção posada",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_594",
+      "number": "594",
+      "name": "Lukasz Fabiański",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_595",
+      "number": "595",
+      "name": "Wojciech Szczęsny",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_596",
+      "number": "596",
+      "name": "Łukasz Piszczek",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_597",
+      "number": "597",
+      "name": "Kamil Glik",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_598",
+      "number": "598",
+      "name": "Michał Pazdan",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_599",
+      "number": "599",
+      "name": "Thiago Cionek",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_600",
+      "number": "600",
+      "name": "Bartosz Bereszyński",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_601",
+      "number": "601",
+      "name": "Artur Jędrzejczyk",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_602",
+      "number": "602",
+      "name": "Maciej Rybus",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_603",
+      "number": "603",
+      "name": "Jakub Błaszczykowski",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_604",
+      "number": "604",
+      "name": "Kamil Grosicki",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_605",
+      "number": "605",
+      "name": "Grzegorz Krychowiak",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_606",
+      "number": "606",
+      "name": "Krzysztof Mączyński,",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_607",
+      "number": "607",
+      "name": "Piotr Zieliński",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_608",
+      "number": "608",
+      "name": "Karol Linetty",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_609",
+      "number": "609",
+      "name": "Robert Lewandowski",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_610",
+      "number": "610",
+      "name": "Łukasz Teodorczyk",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_611",
+      "number": "611",
+      "name": "Arkadiusz Milik",
+      "sectionId": "S30"
+    },
+    {
+      "id": "gold2018_612",
+      "number": "612",
+      "name": "Escudo",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_613",
+      "number": "613",
+      "name": "Seleção posada",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_614",
+      "number": "614",
+      "name": "Khadim N’Diaye",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_615",
+      "number": "615",
+      "name": "Kara Mbodji",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_616",
+      "number": "616",
+      "name": "Lamine Gassama",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_617",
+      "number": "617",
+      "name": "Kalidou Koulibaly",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_618",
+      "number": "618",
+      "name": "Salif Sané",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_619",
+      "number": "619",
+      "name": "Saliou Ciss",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_620",
+      "number": "620",
+      "name": "Moussa Wagué",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_621",
+      "number": "621",
+      "name": "Idrissa Gueye",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_622",
+      "number": "622",
+      "name": "Cheikhou Kouyaté",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_623",
+      "number": "623",
+      "name": "Cheikh Ndoye",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_624",
+      "number": "624",
+      "name": "Pape Alioune N’Diaye",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_625",
+      "number": "625",
+      "name": "Sadio Mané",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_626",
+      "number": "626",
+      "name": "Moussa Sow",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_627",
+      "number": "627",
+      "name": "Moussa Konaté",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_628",
+      "number": "628",
+      "name": "Keita Baldé",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_629",
+      "number": "629",
+      "name": "M’Baye Niang",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_630",
+      "number": "630",
+      "name": "Ismaïla Sarr",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_631",
+      "number": "631",
+      "name": "Mame Diouf",
+      "sectionId": "S31"
+    },
+    {
+      "id": "gold2018_632",
+      "number": "632",
+      "name": "Escudo",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_633",
+      "number": "633",
+      "name": "Seleção posada",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_634",
+      "number": "634",
+      "name": "David Ospina",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_635",
+      "number": "635",
+      "name": "Cristián Zapata",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_636",
+      "number": "636",
+      "name": "Santiago Arias",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_637",
+      "number": "637",
+      "name": "Frank Fabra",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_638",
+      "number": "638",
+      "name": "Davinson Sánchez",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_639",
+      "number": "639",
+      "name": "Yerry Mina",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_640",
+      "number": "640",
+      "name": "Carlos Sánchez",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_641",
+      "number": "641",
+      "name": "Juan Guillermo Cuadrado",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_642",
+      "number": "642",
+      "name": "Abel Aguilar",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_643",
+      "number": "643",
+      "name": "James Rodríguez",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_644",
+      "number": "644",
+      "name": "Giovanni Moreno,",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_645",
+      "number": "645",
+      "name": "Wílmar Barrios",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_646",
+      "number": "646",
+      "name": "Radamel Falcao Garcia",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_647",
+      "number": "647",
+      "name": "Teófilo Gutiérrez,",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_648",
+      "number": "648",
+      "name": "Carlos Bacca",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_649",
+      "number": "649",
+      "name": "Edwin Cardona,",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_650",
+      "number": "650",
+      "name": "Yimmi Chará,",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_651",
+      "number": "651",
+      "name": "Duván Zapata,",
+      "sectionId": "S32"
+    },
+    {
+      "id": "gold2018_652",
+      "number": "652",
+      "name": "Escudo",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_653",
+      "number": "653",
+      "name": "Seleção posada",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_654",
+      "number": "654",
+      "name": "Eiji Kawashima",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_655",
+      "number": "655",
+      "name": "Shūsaku Nishikawa,",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_656",
+      "number": "656",
+      "name": "Masato Morishige,",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_657",
+      "number": "657",
+      "name": "Yūto Nagatomo",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_658",
+      "number": "658",
+      "name": "Hiroki Sakai",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_659",
+      "number": "659",
+      "name": "Tomoaki Makino",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_660",
+      "number": "660",
+      "name": "Gotoku Sakai",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_661",
+      "number": "661",
+      "name": "Maya Yoshida",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_662",
+      "number": "662",
+      "name": "Hotaru Yamaguchi",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_663",
+      "number": "663",
+      "name": "Shinji Kagawa",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_664",
+      "number": "664",
+      "name": "Makoto Hasebe",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_665",
+      "number": "665",
+      "name": "Hiroshi Kiyotake,",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_666",
+      "number": "666",
+      "name": "Keisuke Honda",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_667",
+      "number": "667",
+      "name": "Takashi Usami",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_668",
+      "number": "668",
+      "name": "Genki Haraguchi",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_669",
+      "number": "669",
+      "name": "Shinji Okazaki",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_670",
+      "number": "670",
+      "name": "Yūya Kubo,",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_671",
+      "number": "671",
+      "name": "Yūya Ōsako",
+      "sectionId": "S33"
+    },
+    {
+      "id": "gold2018_672",
+      "number": "672",
+      "name": "Brazil",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_673",
+      "number": "673",
+      "name": "Germany",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_674",
+      "number": "674",
+      "name": "Italy",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_675",
+      "number": "675",
+      "name": "Uruguay",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_676",
+      "number": "676",
+      "name": "Argentina",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_677",
+      "number": "677",
+      "name": "England",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_678",
+      "number": "678",
+      "name": "France",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_679",
+      "number": "679",
+      "name": "Spain",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_680",
+      "number": "680",
+      "name": "Pelé",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_681",
+      "number": "681",
+      "name": "Miroslav Klose",
+      "sectionId": "S34"
+    },
+    {
+      "id": "gold2018_C1",
+      "number": "C1",
+      "name": "Pelé",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C2",
+      "number": "C2",
+      "name": "Franz Beckenbauer",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C3",
+      "number": "C3",
+      "name": "Mario Kempes",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C4",
+      "number": "C4",
+      "name": "Karl-Heinz Rummenigge",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C5",
+      "number": "C5",
+      "name": "Diego Maradona",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C6",
+      "number": "C6",
+      "name": "Paolo Maldini",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C7",
+      "number": "C7",
+      "name": "Carlos Valderrama",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C8",
+      "number": "C8",
+      "name": "Michael Owen",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C9",
+      "number": "C9",
+      "name": "Rivaldo",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C10",
+      "number": "C10",
+      "name": "Fabio Cannavaro",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C11",
+      "number": "C11",
+      "name": "Carles Puyol",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_C12",
+      "number": "C12",
+      "name": "Miroslav Klose",
+      "sectionId": "LEGENDS"
+    },
+    {
+      "id": "gold2018_36x",
+      "number": "36x",
+      "name": "Andrey Semyonov",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_40x",
+      "number": "40x",
+      "name": "Vladimir Granat",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_42x",
+      "number": "42x",
+      "name": "Denis Cheryshev",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_49x",
+      "number": "49x",
+      "name": "Roman Zobnin",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_51x",
+      "number": "51x",
+      "name": "Artyom Dzyuba",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_56x",
+      "number": "56x",
+      "name": "Housain Al-Mogahwi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_65x",
+      "number": "65x",
+      "name": "Abdullah Otayf",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_68x",
+      "number": "68x",
+      "name": "Abdullah Al-Khaibari",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_70x",
+      "number": "70x",
+      "name": "Mohamed Kanno",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_78x",
+      "number": "78x",
+      "name": "Ayman Ashraf",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_89x",
+      "number": "89x",
+      "name": "Sam Morsy",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_91x",
+      "number": "91x",
+      "name": "Marwan Mohsen",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_101x",
+      "number": "101x",
+      "name": "Diego Laxalt",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_102x",
+      "number": "102x",
+      "name": "Nahitan Nandez",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_103x",
+      "number": "103x",
+      "name": "Rodrigo Bentancur",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_104x",
+      "number": "104x",
+      "name": "Giorgian De Arrascaeta",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_111x",
+      "number": "111x",
+      "name": "Maximiliano Gómez",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_118x",
+      "number": "118x",
+      "name": "Ricardo Pereira",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_123x",
+      "number": "123x",
+      "name": "Bruno Fernandes",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_125x",
+      "number": "125x",
+      "name": "Adrien Silva",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_131x",
+      "number": "131x",
+      "name": "Gonçalo Guedes",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_149x",
+      "number": "149x",
+      "name": "Rodrigo",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_150x",
+      "number": "150x",
+      "name": "Iago Aspas",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_158x",
+      "number": "158x",
+      "name": "Manuel da Costa",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_169x",
+      "number": "169x",
+      "name": "Sofyan Amrabat",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_176x",
+      "number": "176x",
+      "name": "Roozbeh Cheshmi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_177x",
+      "number": "177x",
+      "name": "Masoud Shojaei",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_196x",
+      "number": "196x",
+      "name": "Benjamin Mendy",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_199x",
+      "number": "199x",
+      "name": "Lucas Hernández",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_200x",
+      "number": "200x",
+      "name": "Adil Rami",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_204x",
+      "number": "204x",
+      "name": "Corentin Tolisso",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_208x",
+      "number": "208x",
+      "name": "Nabil Fekir",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_211x",
+      "number": "211x",
+      "name": "Florian Thauvin",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_215x",
+      "number": "215x",
+      "name": "Brad Jones",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_217x",
+      "number": "217x",
+      "name": "Josh Risdon",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_220x",
+      "number": "220x",
+      "name": "Matthew Jurman",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_223x",
+      "number": "223x",
+      "name": "Andrew Nabbout",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_258x",
+      "number": "258x",
+      "name": "Henrik Dalsgaard",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_261x",
+      "number": "261x",
+      "name": "Martin Braithwaite",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_262x",
+      "number": "262x",
+      "name": "Viktor Fischer",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_268x",
+      "number": "268x",
+      "name": "Kasper Dolberg",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_274x",
+      "number": "274x",
+      "name": "Wilfredo Caballero",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_280x",
+      "number": "280x",
+      "name": "Nicolás Tagliafico",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_282x",
+      "number": "282x",
+      "name": "Manuel Lanzini",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_287x",
+      "number": "287x",
+      "name": "Giovani Lo Celso",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_310x",
+      "number": "310x",
+      "name": "Albert Gudmundsson",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_324x",
+      "number": "324x",
+      "name": "Marko Pjaca",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_325x",
+      "number": "325x",
+      "name": "Ante Rebic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_340x",
+      "number": "340x",
+      "name": "Bryan Idowu",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_345x",
+      "number": "345x",
+      "name": "Joel Obi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_348x",
+      "number": "348x",
+      "name": "Simy Nwankwo",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_355x",
+      "number": "355x",
+      "name": "Fagner",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_366x",
+      "number": "366x",
+      "name": "Taison",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_390x",
+      "number": "390x",
+      "name": "Mario Gavranovic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_391x",
+      "number": "391x",
+      "name": "Josip Drmic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_401x",
+      "number": "401x",
+      "name": "Óscar Duarte",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_418x",
+      "number": "418x",
+      "name": "Milos Veljkovic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_420x",
+      "number": "420x",
+      "name": "Uroš Spajic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_421x",
+      "number": "421x",
+      "name": "Nikola Milenkovic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_427x",
+      "number": "427x",
+      "name": "Andrija Živkovic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_428x",
+      "number": "428x",
+      "name": "Marko Grujic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_442x",
+      "number": "442x",
+      "name": "Marco Reus",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_446x",
+      "number": "446x",
+      "name": "Ilkay Gündogan",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_449x",
+      "number": "449x",
+      "name": "Mario Gomez",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_496x",
+      "number": "496x",
+      "name": "Yun Youngsun",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_497x",
+      "number": "497x",
+      "name": "Lee Yong",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_498x",
+      "number": "498x",
+      "name": "Go Yohan",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_501x",
+      "number": "501x",
+      "name": "Lee Seungwoo",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_503x",
+      "number": "503x",
+      "name": "Kim Minwoo",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_504x",
+      "number": "504x",
+      "name": "Park Jooho",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_505x",
+      "number": "505x",
+      "name": "Moon Seonmin",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_509x",
+      "number": "509x",
+      "name": "Ju Sejong",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_521x",
+      "number": "521x",
+      "name": "Thorgan Hazard",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_557x",
+      "number": "557x",
+      "name": "Yohan Benalouane",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_566x",
+      "number": "566x",
+      "name": "Ellyes Skhiri",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_568x",
+      "number": "568x",
+      "name": "Bassem Srarfi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_569x",
+      "number": "569x",
+      "name": "Saber Khalifa",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_571x",
+      "number": "571x",
+      "name": "Dylan Bronn",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_574x",
+      "number": "574x",
+      "name": "Jack Butland",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_579x",
+      "number": "579x",
+      "name": "Ashley Young",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_583x",
+      "number": "583x",
+      "name": "Ruben Loftus-Cheek",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_586x",
+      "number": "586x",
+      "name": "Danny Welbeck",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_606x",
+      "number": "606x",
+      "name": "Slawomir Peszko",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_644x",
+      "number": "644x",
+      "name": "Mateus Uribe",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_647x",
+      "number": "647x",
+      "name": "Jefferson Lerma",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_649x",
+      "number": "649x",
+      "name": "Juan Quintero",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_650x",
+      "number": "650x",
+      "name": "Luis Muriel",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_651x",
+      "number": "651x",
+      "name": "Miguel Borja",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_655x",
+      "number": "655x",
+      "name": "Kosuke Nakamura",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_656x",
+      "number": "656x",
+      "name": "Gen Shoji",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_665x",
+      "number": "665x",
+      "name": "Naomichi Ueda",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "gold2018_670x",
+      "number": "670x",
+      "name": "Ryota Oshima",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    }
+  ],
+  "variantCount": 92,
+  "variantLabel": "Atualizações opcionais",
+  "collectionType": "stickers"
+}

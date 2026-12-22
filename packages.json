@@ -574,6 +574,13 @@
       "file": "albums/panini-2014-platinum-swiss-v1.zip",
       "bytes": 185840,
       "sha256": "683b7ce106d49ed4fce50ef543ee897cd98f00d470b244dc80d03e477739f450"
+    },
+    {
+      "officialId": "panini.fwc2018.gold-swiss",
+      "version": 1,
+      "file": "albums/panini-2018-gold-swiss-v1.zip",
+      "bytes": 177632,
+      "sha256": "46819403eed0d022c29bb84403f1166f66fb3e7d6ec0e26ab8c758d9ccaa95c9"
     }
   ]
 }
