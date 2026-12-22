@@ -1,0 +1,5321 @@
+{
+  "officialId": "panini.fwc2014.platinum-swiss",
+  "version": 1,
+  "name": "Copa do Mundo FIFA 2014 — Platinum Suíça",
+  "collection": "Copa do Mundo FIFA 2014 — Platinum Suíça",
+  "year": "2014",
+  "publisher": "Panini",
+  "description": "Edição Platinum suíça: 640 figurinhas de borda prateada (00 e 1–639), mais 20 Superstars P1–P20 do pôster central. As 71 atualizações com sufixo x são opcionais, não entram nos 100%.",
+  "plannedTotal": 660,
+  "coverAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp",
+  "libraryCategory": {
+    "id": "world-cup-men",
+    "name": "Copa do Mundo — Seleções masculinas",
+    "order": 10
+  },
+  "availability": "online",
+  "sections": [
+    {
+      "id": "S01",
+      "name": "Introdução",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "S02",
+      "name": "Estádios",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "S03",
+      "name": "Brasil",
+      "imageAsset": "assets/album_library/imagens/secoes/BRA.png"
+    },
+    {
+      "id": "S04",
+      "name": "Croácia",
+      "imageAsset": "assets/album_library/imagens/secoes/CRO.png"
+    },
+    {
+      "id": "S05",
+      "name": "México",
+      "imageAsset": "assets/album_library/imagens/secoes/MEX.png"
+    },
+    {
+      "id": "S06",
+      "name": "Camarões",
+      "imageAsset": "assets/album_library/imagens/secoes/CMR.png"
+    },
+    {
+      "id": "S07",
+      "name": "Espanha",
+      "imageAsset": "assets/album_library/imagens/secoes/ESP.png"
+    },
+    {
+      "id": "S08",
+      "name": "Países Baixos",
+      "imageAsset": "assets/album_library/imagens/secoes/NED.png"
+    },
+    {
+      "id": "S09",
+      "name": "Chile",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "S10",
+      "name": "Austrália",
+      "imageAsset": "assets/album_library/imagens/secoes/AUS.png"
+    },
+    {
+      "id": "S11",
+      "name": "Colômbia",
+      "imageAsset": "assets/album_library/imagens/secoes/COL.png"
+    },
+    {
+      "id": "S12",
+      "name": "Grécia",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "S13",
+      "name": "Costa do Marfim",
+      "imageAsset": "assets/album_library/imagens/secoes/CIV.png"
+    },
+    {
+      "id": "S14",
+      "name": "Japão",
+      "imageAsset": "assets/album_library/imagens/secoes/JPN.png"
+    },
+    {
+      "id": "S15",
+      "name": "Uruguai",
+      "imageAsset": "assets/album_library/imagens/secoes/URU.png"
+    },
+    {
+      "id": "S16",
+      "name": "Costa Rica",
+      "imageAsset": "assets/album_library/imagens/secoes/CRC.png"
+    },
+    {
+      "id": "S17",
+      "name": "Inglaterra",
+      "imageAsset": "assets/album_library/imagens/secoes/ENG.png"
+    },
+    {
+      "id": "S18",
+      "name": "Itália",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "S19",
+      "name": "Suíça",
+      "imageAsset": "assets/album_library/imagens/secoes/SUI.png"
+    },
+    {
+      "id": "S20",
+      "name": "Equador",
+      "imageAsset": "assets/album_library/imagens/secoes/ECU.png"
+    },
+    {
+      "id": "S21",
+      "name": "França",
+      "imageAsset": "assets/album_library/imagens/secoes/FRA.png"
+    },
+    {
+      "id": "S22",
+      "name": "Honduras",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "S23",
+      "name": "Argentina",
+      "imageAsset": "assets/album_library/imagens/secoes/ARG.png"
+    },
+    {
+      "id": "S24",
+      "name": "Bósnia e Herzegovina",
+      "imageAsset": "assets/album_library/imagens/secoes/BIH.png"
+    },
+    {
+      "id": "S25",
+      "name": "Irã",
+      "imageAsset": "assets/album_library/imagens/secoes/IRN.png"
+    },
+    {
+      "id": "S26",
+      "name": "Nigéria",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "S27",
+      "name": "Alemanha",
+      "imageAsset": "assets/album_library/imagens/secoes/GER.png"
+    },
+    {
+      "id": "S28",
+      "name": "Portugal",
+      "imageAsset": "assets/album_library/imagens/secoes/POR.png"
+    },
+    {
+      "id": "S29",
+      "name": "Gana",
+      "imageAsset": "assets/album_library/imagens/secoes/GHA.png"
+    },
+    {
+      "id": "S30",
+      "name": "Estados Unidos",
+      "imageAsset": "assets/album_library/imagens/secoes/USA.png"
+    },
+    {
+      "id": "S31",
+      "name": "Bélgica",
+      "imageAsset": "assets/album_library/imagens/secoes/BEL.png"
+    },
+    {
+      "id": "S32",
+      "name": "Argélia",
+      "imageAsset": "assets/album_library/imagens/secoes/ALG.png"
+    },
+    {
+      "id": "S33",
+      "name": "Rússia",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "S34",
+      "name": "Coreia do Sul",
+      "imageAsset": "assets/album_library/imagens/secoes/KOR.png"
+    },
+    {
+      "id": "SUPERSTARS",
+      "name": "Superstars — pôster P1–P20",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    },
+    {
+      "id": "UPDATES",
+      "name": "Atualizações — opcionais",
+      "imageAsset": "assets/album_library/imagens/copa_2014_platinum_suica/capa.webp"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "platinum2014_00",
+      "number": "00",
+      "name": "Panini special sticker",
+      "sectionId": "S01",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_1",
+      "number": "1",
+      "name": "FIFA My game is fair play",
+      "sectionId": "S01",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_2",
+      "number": "2",
+      "name": "Official Emblem 1",
+      "sectionId": "S01",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_3",
+      "number": "3",
+      "name": "Official Emblem 2",
+      "sectionId": "S01",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_4",
+      "number": "4",
+      "name": "Official Mascot 1",
+      "sectionId": "S01",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_5",
+      "number": "5",
+      "name": "Official Mascot 2",
+      "sectionId": "S01",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_6",
+      "number": "6",
+      "name": "FIFA World Cup Trophy",
+      "sectionId": "S01",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_7",
+      "number": "7",
+      "name": "Brazuca Official Ball",
+      "sectionId": "S01",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_8",
+      "number": "8",
+      "name": "Estádio Mineirão Belo Horizonte 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_9",
+      "number": "9",
+      "name": "Estádio Mineirão Belo Horizonte 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_10",
+      "number": "10",
+      "name": "Estádio Nacional Brasília 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_11",
+      "number": "11",
+      "name": "Estádio Nacional Brasília 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_12",
+      "number": "12",
+      "name": "Arena Pantanal Cuiabá 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_13",
+      "number": "13",
+      "name": "Arena Pantanal Cuiabá 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_14",
+      "number": "14",
+      "name": "Arena da Baixada Curitiba 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_15",
+      "number": "15",
+      "name": "Arena da Baixada Curitiba 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_16",
+      "number": "16",
+      "name": "Estádio Castelão Fortaleza 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_17",
+      "number": "17",
+      "name": "Estádio Castelão Fortaleza 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_18",
+      "number": "18",
+      "name": "Arena Amazônia Manaus 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_19",
+      "number": "19",
+      "name": "Arena Amazônia Manaus 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_20",
+      "number": "20",
+      "name": "Estádio das Dunas Natal 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_21",
+      "number": "21",
+      "name": "Estádio das Dunas Natal 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_22",
+      "number": "22",
+      "name": "Estádio Beira-Rio Porto Alegre 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_23",
+      "number": "23",
+      "name": "Estádio Beira-Rio Porto Alegre 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_24",
+      "number": "24",
+      "name": "Arena Pernambuco Recife 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_25",
+      "number": "25",
+      "name": "Arena Pernambuco Recife 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_26",
+      "number": "26",
+      "name": "Estádio Maracanã Rio de Janeiro 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_27",
+      "number": "27",
+      "name": "Estádio Maracanã Rio de Janeiro 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_28",
+      "number": "28",
+      "name": "Arena Fonte Nova Salvador 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_29",
+      "number": "29",
+      "name": "Arena Fonte Nova Salvador 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_30",
+      "number": "30",
+      "name": "Arena Corinthians São Paolo 1",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_31",
+      "number": "31",
+      "name": "Arena Corinthians São Paolo 2",
+      "sectionId": "S02",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_32",
+      "number": "32",
+      "name": "Escudo",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_33",
+      "number": "33",
+      "name": "Seleção posada",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_34",
+      "number": "34",
+      "name": "Júlio César",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_35",
+      "number": "35",
+      "name": "Thiago Silva",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_36",
+      "number": "36",
+      "name": "David Luiz",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_37",
+      "number": "37",
+      "name": "Dani Alves",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_38",
+      "number": "38",
+      "name": "Marcelo",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_39",
+      "number": "39",
+      "name": "Dante",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_40",
+      "number": "40",
+      "name": "Ramires",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_41",
+      "number": "41",
+      "name": "Paulinho",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_42",
+      "number": "42",
+      "name": "Luiz Gustavo",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_43",
+      "number": "43",
+      "name": "Hernanes",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_44",
+      "number": "44",
+      "name": "Oscar",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_45",
+      "number": "45",
+      "name": "Bernard",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_46",
+      "number": "46",
+      "name": "Willian",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_47",
+      "number": "47",
+      "name": "Robinho",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_48",
+      "number": "48",
+      "name": "Neymar Jr.",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_49",
+      "number": "49",
+      "name": "Hulk",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_50",
+      "number": "50",
+      "name": "Fred",
+      "sectionId": "S03",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_51",
+      "number": "51",
+      "name": "Escudo",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_52",
+      "number": "52",
+      "name": "Seleção posada",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_53",
+      "number": "53",
+      "name": "Stipe Pletikosa",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_54",
+      "number": "54",
+      "name": "Darijo Srna",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_55",
+      "number": "55",
+      "name": "Vedran Ćorluka",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_56",
+      "number": "56",
+      "name": "Ivan Strinić",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_57",
+      "number": "57",
+      "name": "Dejan Lovren",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_58",
+      "number": "58",
+      "name": "Domagoj Vida",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_59",
+      "number": "59",
+      "name": "Šime Vrsaljko",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_60",
+      "number": "60",
+      "name": "Ognjen Vukojević",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_61",
+      "number": "61",
+      "name": "Niko Kranjčar",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_62",
+      "number": "62",
+      "name": "Luka Modrić",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_63",
+      "number": "63",
+      "name": "Ivan Rakitić",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_64",
+      "number": "64",
+      "name": "Mateo Kovačić",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_65",
+      "number": "65",
+      "name": "Ivan Perišić",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_66",
+      "number": "66",
+      "name": "Ivica Olić",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_67",
+      "number": "67",
+      "name": "Eduardo da Silva",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_68",
+      "number": "68",
+      "name": "Nikica Jelavić",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_69",
+      "number": "69",
+      "name": "Mario Mandžukić",
+      "sectionId": "S04",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_70",
+      "number": "70",
+      "name": "Escudo",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_71",
+      "number": "71",
+      "name": "Seleção posada",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_72",
+      "number": "72",
+      "name": "Jesús Corona",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_73",
+      "number": "73",
+      "name": "Rafael Márquez",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_74",
+      "number": "74",
+      "name": "Francisco Rodríguez",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_75",
+      "number": "75",
+      "name": "Héctor Moreno",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_76",
+      "number": "76",
+      "name": "Miguel Layún",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_77",
+      "number": "77",
+      "name": "Paul Aguilar",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_78",
+      "number": "78",
+      "name": "Diego Reyes",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_79",
+      "number": "79",
+      "name": "Andrés Guardado",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_80",
+      "number": "80",
+      "name": "Héctor Herrera",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_81",
+      "number": "81",
+      "name": "Carlos Peña",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_82",
+      "number": "82",
+      "name": "Luis Montes",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_83",
+      "number": "83",
+      "name": "Giovani Dos Santos",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_84",
+      "number": "84",
+      "name": "Aldo De Nigris",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_85",
+      "number": "85",
+      "name": "Javier Hernández",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_86",
+      "number": "86",
+      "name": "Oribe Peralta",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_87",
+      "number": "87",
+      "name": "Raúl Jiménez",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_88",
+      "number": "88",
+      "name": "Moisés Muñoz",
+      "sectionId": "S05",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_89",
+      "number": "89",
+      "name": "Escudo",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_90",
+      "number": "90",
+      "name": "Seleção posada",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_91",
+      "number": "91",
+      "name": "Charles Itandje",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_92",
+      "number": "92",
+      "name": "Aurélien Chedjou",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_93",
+      "number": "93",
+      "name": "Nicolas Nkoulou",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_94",
+      "number": "94",
+      "name": "Dany Nounkeu",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_95",
+      "number": "95",
+      "name": "Henri Bedimo",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_96",
+      "number": "96",
+      "name": "Benoît Assou-Ekotto",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_97",
+      "number": "97",
+      "name": "Joel Matip",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_98",
+      "number": "98",
+      "name": "Stéphane Mbia",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_99",
+      "number": "99",
+      "name": "Alex Song",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_100",
+      "number": "100",
+      "name": "Eyong Enoh",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_101",
+      "number": "101",
+      "name": "Jean Makoun",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_102",
+      "number": "102",
+      "name": "Landry Nguémo",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_103",
+      "number": "103",
+      "name": "Vincent Aboubakar",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_104",
+      "number": "104",
+      "name": "Eric Maxim Choupo-Moting",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_105",
+      "number": "105",
+      "name": "Benjamin Moukandjo",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_106",
+      "number": "106",
+      "name": "Pierre Webó",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_107",
+      "number": "107",
+      "name": "Samuel Eto’o",
+      "sectionId": "S06",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_108",
+      "number": "108",
+      "name": "Escudo",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_109",
+      "number": "109",
+      "name": "Seleção posada",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_110",
+      "number": "110",
+      "name": "Iker Casillas",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_111",
+      "number": "111",
+      "name": "Sergio Ramos",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_112",
+      "number": "112",
+      "name": "Gerard Piqué",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_113",
+      "number": "113",
+      "name": "Raúl Albiol",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_114",
+      "number": "114",
+      "name": "Álvaro Arbeloa,",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_115",
+      "number": "115",
+      "name": "Jordi Alba",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_116",
+      "number": "116",
+      "name": "Xabi Alonso",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_117",
+      "number": "117",
+      "name": "Sergio Busquets",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_118",
+      "number": "118",
+      "name": "Xavi Hernández",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_119",
+      "number": "119",
+      "name": "Andrés Iniesta",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_120",
+      "number": "120",
+      "name": "Cesc Fàbregas",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_121",
+      "number": "121",
+      "name": "David Silva",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_122",
+      "number": "122",
+      "name": "Jesús Navas",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_123",
+      "number": "123",
+      "name": "Juan Mata",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_124",
+      "number": "124",
+      "name": "Pedro Rodríguez",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_125",
+      "number": "125",
+      "name": "David Villa",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_126",
+      "number": "126",
+      "name": "Álvaro Negredo",
+      "sectionId": "S07",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_127",
+      "number": "127",
+      "name": "Escudo",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_128",
+      "number": "128",
+      "name": "Seleção posada",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_129",
+      "number": "129",
+      "name": "Jasper Cillessen",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_130",
+      "number": "130",
+      "name": "Daryl Janmaat",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_131",
+      "number": "131",
+      "name": "Stefan de Vrij",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_132",
+      "number": "132",
+      "name": "Ron Vlaar",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_133",
+      "number": "133",
+      "name": "Bruno Martins Indi",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_134",
+      "number": "134",
+      "name": "Daley Blind",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_135",
+      "number": "135",
+      "name": "Jordy Clasie",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_136",
+      "number": "136",
+      "name": "Nigel de Jong",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_137",
+      "number": "137",
+      "name": "Kevin Strootman",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_138",
+      "number": "138",
+      "name": "Rafael van der Vaart",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_139",
+      "number": "139",
+      "name": "Wesley Sneijder",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_140",
+      "number": "140",
+      "name": "Arjen Robben",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_141",
+      "number": "141",
+      "name": "Memphis Depay",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_142",
+      "number": "142",
+      "name": "Dirk Kuyt",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_143",
+      "number": "143",
+      "name": "Jeremain Lens",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_144",
+      "number": "144",
+      "name": "Klaas-Jan Huntelaar",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_145",
+      "number": "145",
+      "name": "Robin van Persie",
+      "sectionId": "S08",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_146",
+      "number": "146",
+      "name": "Escudo",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_147",
+      "number": "147",
+      "name": "Seleção posada",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_148",
+      "number": "148",
+      "name": "Claudio Bravo",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_149",
+      "number": "149",
+      "name": "Marcos González",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_150",
+      "number": "150",
+      "name": "Eugenio Mena",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_151",
+      "number": "151",
+      "name": "Gonzalo Jara",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_152",
+      "number": "152",
+      "name": "José Rojas",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_153",
+      "number": "153",
+      "name": "Gary Medel",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_154",
+      "number": "154",
+      "name": "Mauricio Isla",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_155",
+      "number": "155",
+      "name": "Jorge Valdivia",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_156",
+      "number": "156",
+      "name": "David Pizarro",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_157",
+      "number": "157",
+      "name": "Matías Fernández",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_158",
+      "number": "158",
+      "name": "Marcelo Díaz",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_159",
+      "number": "159",
+      "name": "Arturo Vidal",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_160",
+      "number": "160",
+      "name": "Jean Beausejour",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_161",
+      "number": "161",
+      "name": "Charles Aránguiz",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_162",
+      "number": "162",
+      "name": "Mauricio Pinilla",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_163",
+      "number": "163",
+      "name": "Eduardo Vargas",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_164",
+      "number": "164",
+      "name": "Alexis Sánchez",
+      "sectionId": "S09",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_165",
+      "number": "165",
+      "name": "Escudo",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_166",
+      "number": "166",
+      "name": "Seleção posada",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_167",
+      "number": "167",
+      "name": "Mathew Ryan",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_168",
+      "number": "168",
+      "name": "Lucas Neill",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_169",
+      "number": "169",
+      "name": "Jason Davidson",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_170",
+      "number": "170",
+      "name": "Mark Milligan",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_171",
+      "number": "171",
+      "name": "Ivan Franjic",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_172",
+      "number": "172",
+      "name": "Rhys Williams",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_173",
+      "number": "173",
+      "name": "Brett Holman",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_174",
+      "number": "174",
+      "name": "Mile Jedinak",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_175",
+      "number": "175",
+      "name": "Matt McKay",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_176",
+      "number": "176",
+      "name": "Mark Bresciano",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_177",
+      "number": "177",
+      "name": "Tom Rogic",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_178",
+      "number": "178",
+      "name": "Tim Cahill",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_179",
+      "number": "179",
+      "name": "Dario Vidošić",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_180",
+      "number": "180",
+      "name": "Tommy Oar",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_181",
+      "number": "181",
+      "name": "Ben Halloran",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_182",
+      "number": "182",
+      "name": "Mathew Leckie",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_183",
+      "number": "183",
+      "name": "Joshua Kennedy",
+      "sectionId": "S10",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_184",
+      "number": "184",
+      "name": "Escudo",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_185",
+      "number": "185",
+      "name": "Seleção posada",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_186",
+      "number": "186",
+      "name": "David Ospina",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_187",
+      "number": "187",
+      "name": "Mario Yepes",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_188",
+      "number": "188",
+      "name": "Cristian Zapata",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_189",
+      "number": "189",
+      "name": "Luis Perea",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_190",
+      "number": "190",
+      "name": "Pablo Armero",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_191",
+      "number": "191",
+      "name": "Camilo Zúñiga",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_192",
+      "number": "192",
+      "name": "Aldo Ramirez",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_193",
+      "number": "193",
+      "name": "Carlos Sanchez",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_194",
+      "number": "194",
+      "name": "Abel Aguilar",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_195",
+      "number": "195",
+      "name": "Fredy Guarin",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_196",
+      "number": "196",
+      "name": "Juan Cuadrado",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_197",
+      "number": "197",
+      "name": "Macnelly Torres",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_198",
+      "number": "198",
+      "name": "Carlos Bacca",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_199",
+      "number": "199",
+      "name": "James Rodriguez",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_200",
+      "number": "200",
+      "name": "Teofilo Gutierrez",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_201",
+      "number": "201",
+      "name": "Jackson Martinez",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_202",
+      "number": "202",
+      "name": "Falcao",
+      "sectionId": "S11",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_203",
+      "number": "203",
+      "name": "Escudo",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_204",
+      "number": "204",
+      "name": "Seleção posada",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_205",
+      "number": "205",
+      "name": "Orestis Karnezis",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_206",
+      "number": "206",
+      "name": "Vasilis Torosidis",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_207",
+      "number": "207",
+      "name": "Sokratis Papastathopoulos",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_208",
+      "number": "208",
+      "name": "Giannis Maniatis",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_209",
+      "number": "209",
+      "name": "Dimitris Siovas",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_210",
+      "number": "210",
+      "name": "Jose Holebas",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_211",
+      "number": "211",
+      "name": "Kostas Manolas",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_212",
+      "number": "212",
+      "name": "Andreas Samaris",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_213",
+      "number": "213",
+      "name": "Giorgos Karagounis",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_214",
+      "number": "214",
+      "name": "Kostas Katsouranis",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_215",
+      "number": "215",
+      "name": "Alexandros Tziolis",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_216",
+      "number": "216",
+      "name": "Panagiotis Kone",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_217",
+      "number": "217",
+      "name": "Sotiris Ninis",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_218",
+      "number": "218",
+      "name": "Giorgos Samaras",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_219",
+      "number": "219",
+      "name": "Dimitris Salpingidis",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_220",
+      "number": "220",
+      "name": "Theofanis Gekas",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_221",
+      "number": "221",
+      "name": "Kostas Mitroglou",
+      "sectionId": "S12",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_222",
+      "number": "222",
+      "name": "Escudo",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_223",
+      "number": "223",
+      "name": "Seleção posada",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_224",
+      "number": "224",
+      "name": "Boubacar Barry",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_225",
+      "number": "225",
+      "name": "Kolo Toure",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_226",
+      "number": "226",
+      "name": "Serge Aurier",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_227",
+      "number": "227",
+      "name": "Souleymane Bamba",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_228",
+      "number": "228",
+      "name": "Arthur Boka",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_229",
+      "number": "229",
+      "name": "Benjamin Angoua",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_230",
+      "number": "230",
+      "name": "Didier Zokora",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_231",
+      "number": "231",
+      "name": "Yaya Toure",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_232",
+      "number": "232",
+      "name": "Cheick Tiote",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_233",
+      "number": "233",
+      "name": "Jean-Jacques Gosso",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_234",
+      "number": "234",
+      "name": "Serey Die",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_235",
+      "number": "235",
+      "name": "Romaric",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_236",
+      "number": "236",
+      "name": "Gervinho",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_237",
+      "number": "237",
+      "name": "Salomon Kalou",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_238",
+      "number": "238",
+      "name": "Wilfried Bony",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_239",
+      "number": "239",
+      "name": "Lacina Traore",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_240",
+      "number": "240",
+      "name": "Didier Drogba",
+      "sectionId": "S13",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_241",
+      "number": "241",
+      "name": "Escudo",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_242",
+      "number": "242",
+      "name": "Seleção posada",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_243",
+      "number": "243",
+      "name": "Eiji Kawashima",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_244",
+      "number": "244",
+      "name": "Maya Yoshida",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_245",
+      "number": "245",
+      "name": "Yasuyuki Konno",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_246",
+      "number": "246",
+      "name": "Atsuto Uchida",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_247",
+      "number": "247",
+      "name": "Yuto Nagatomo",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_248",
+      "number": "248",
+      "name": "Gotoku Sakai",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_249",
+      "number": "249",
+      "name": "Hiroki Sakai",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_250",
+      "number": "250",
+      "name": "Masato Morishige",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_251",
+      "number": "251",
+      "name": "Yasuhito Endo",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_252",
+      "number": "252",
+      "name": "Makoto Hasebe",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_253",
+      "number": "253",
+      "name": "Keisuke Honda",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_254",
+      "number": "254",
+      "name": "Hotaru Yamaguchi",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_255",
+      "number": "255",
+      "name": "Hiroshi Kiyotake",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_256",
+      "number": "256",
+      "name": "Shinji Kagawa",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_257",
+      "number": "257",
+      "name": "Shinji Okazaki",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_258",
+      "number": "258",
+      "name": "Yoichiro Kakitani",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_259",
+      "number": "259",
+      "name": "Yuya Osako",
+      "sectionId": "S14",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_260",
+      "number": "260",
+      "name": "Escudo",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_261",
+      "number": "261",
+      "name": "Seleção posada",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_262",
+      "number": "262",
+      "name": "Fernando Muslera",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_263",
+      "number": "263",
+      "name": "Diego Lugano",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_264",
+      "number": "264",
+      "name": "Diego Godin",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_265",
+      "number": "265",
+      "name": "Maxi Pereira",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_266",
+      "number": "266",
+      "name": "Martín Cáceres",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_267",
+      "number": "267",
+      "name": "Alvaro Pereira",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_268",
+      "number": "268",
+      "name": "Walter Gargano",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_269",
+      "number": "269",
+      "name": "Egidio Arevalo Rios",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_270",
+      "number": "270",
+      "name": "Diego Perez",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_271",
+      "number": "271",
+      "name": "Alvaro Gonzalez",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_272",
+      "number": "272",
+      "name": "Cristian Rodriguez",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_273",
+      "number": "273",
+      "name": "Gaston Ramirez",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_274",
+      "number": "274",
+      "name": "Cristhian Stuani",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_275",
+      "number": "275",
+      "name": "Abel Hernandez",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_276",
+      "number": "276",
+      "name": "Diego Forlan",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_277",
+      "number": "277",
+      "name": "Edinson Cavani",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_278",
+      "number": "278",
+      "name": "Luis Suárez",
+      "sectionId": "S15",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_279",
+      "number": "279",
+      "name": "Escudo",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_280",
+      "number": "280",
+      "name": "Seleção posada",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_281",
+      "number": "281",
+      "name": "Keylor Navas",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_282",
+      "number": "282",
+      "name": "Giancarlo Gonzalez",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_283",
+      "number": "283",
+      "name": "Michael Umaňa",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_284",
+      "number": "284",
+      "name": "Cristian Gamboa",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_285",
+      "number": "285",
+      "name": "Johnny Acosta",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_286",
+      "number": "286",
+      "name": "Junior Diaz",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_287",
+      "number": "287",
+      "name": "Roy Miller",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_288",
+      "number": "288",
+      "name": "Ariel Rodriguez",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_289",
+      "number": "289",
+      "name": "Christian Bolanos",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_290",
+      "number": "290",
+      "name": "Jose Miguel Cubero",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_291",
+      "number": "291",
+      "name": "Celso Borges",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_292",
+      "number": "292",
+      "name": "Michael Barrantes",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_293",
+      "number": "293",
+      "name": "Yeltsin Tejeda",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_294",
+      "number": "294",
+      "name": "Diego Calvo",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_295",
+      "number": "295",
+      "name": "Bryan Ruiz",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_296",
+      "number": "296",
+      "name": "Joel Campbell",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_297",
+      "number": "297",
+      "name": "Alvaro Saborio",
+      "sectionId": "S16",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_298",
+      "number": "298",
+      "name": "Escudo",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_299",
+      "number": "299",
+      "name": "Seleção posada",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_300",
+      "number": "300",
+      "name": "Joe Hart",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_301",
+      "number": "301",
+      "name": "Ashley Cole,",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_302",
+      "number": "302",
+      "name": "Glen Johnson",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_303",
+      "number": "303",
+      "name": "Gary Cahill",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_304",
+      "number": "304",
+      "name": "Phil Jagielka",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_305",
+      "number": "305",
+      "name": "Kyle Walker",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_306",
+      "number": "306",
+      "name": "Leighton Baines",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_307",
+      "number": "307",
+      "name": "Steven Gerrard",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_308",
+      "number": "308",
+      "name": "Frank Lampard",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_309",
+      "number": "309",
+      "name": "Michael Carrick",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_310",
+      "number": "310",
+      "name": "Jack Wilshere",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_311",
+      "number": "311",
+      "name": "James Milner",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_312",
+      "number": "312",
+      "name": "Andros Townsend",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_313",
+      "number": "313",
+      "name": "Alex Oxlade-Chamberlain",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_314",
+      "number": "314",
+      "name": "Danny Welbeck",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_315",
+      "number": "315",
+      "name": "Daniel Sturridge",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_316",
+      "number": "316",
+      "name": "Wayne Rooney",
+      "sectionId": "S17",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_317",
+      "number": "317",
+      "name": "Escudo",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_318",
+      "number": "318",
+      "name": "Seleção posada",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_319",
+      "number": "319",
+      "name": "Gianluigi Buffon",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_320",
+      "number": "320",
+      "name": "Andrea Barzagli",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_321",
+      "number": "321",
+      "name": "Leonardo Bonucci",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_322",
+      "number": "322",
+      "name": "Giorgio Chiellini",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_323",
+      "number": "323",
+      "name": "Ignazio Abate",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_324",
+      "number": "324",
+      "name": "Mattia De Sciglio",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_325",
+      "number": "325",
+      "name": "Thiago Motta",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_326",
+      "number": "326",
+      "name": "Daniele De Rossi",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_327",
+      "number": "327",
+      "name": "Andrea Pirlo",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_328",
+      "number": "328",
+      "name": "Riccardo Montolivo",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_329",
+      "number": "329",
+      "name": "Claudio Marchisio",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_330",
+      "number": "330",
+      "name": "Emanuele Giaccherini",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_331",
+      "number": "331",
+      "name": "Antonio Candreva",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_332",
+      "number": "332",
+      "name": "Alessio Cerci",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_333",
+      "number": "333",
+      "name": "Alberto Gilardino",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_334",
+      "number": "334",
+      "name": "Giuseppe Rossi",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_335",
+      "number": "335",
+      "name": "Mario Balotelli",
+      "sectionId": "S18",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_336",
+      "number": "336",
+      "name": "Escudo",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_337",
+      "number": "337",
+      "name": "Seleção posada",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_338",
+      "number": "338",
+      "name": "Diego Benaglio",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_339",
+      "number": "339",
+      "name": "Stephan Lichtsteiner",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_340",
+      "number": "340",
+      "name": "Ricardo Rodriguez",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_341",
+      "number": "341",
+      "name": "Steve von Bergen",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_342",
+      "number": "342",
+      "name": "Fabian Schär",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_343",
+      "number": "343",
+      "name": "Philippe Senderos",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_344",
+      "number": "344",
+      "name": "Johan Djourou",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_345",
+      "number": "345",
+      "name": "Tranquillo Barnetta",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_346",
+      "number": "346",
+      "name": "Gökhan Inler",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_347",
+      "number": "347",
+      "name": "Valon Behrami",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_348",
+      "number": "348",
+      "name": "Blerim Džemaili",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_349",
+      "number": "349",
+      "name": "Granit Xhaka",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_350",
+      "number": "350",
+      "name": "Valentin Stocker",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_351",
+      "number": "351",
+      "name": "Xherdan Shaqiri",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_352",
+      "number": "352",
+      "name": "Admir Mehmedi",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_353",
+      "number": "353",
+      "name": "Eren Derdiyok",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_354",
+      "number": "354",
+      "name": "Haris Seferović",
+      "sectionId": "S19",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_355",
+      "number": "355",
+      "name": "Escudo",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_356",
+      "number": "356",
+      "name": "Seleção posada",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_357",
+      "number": "357",
+      "name": "Alexander Domínguez",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_358",
+      "number": "358",
+      "name": "Walter Ayoví",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_359",
+      "number": "359",
+      "name": "Frickson Erazo",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_360",
+      "number": "360",
+      "name": "Jorge Guagua",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_361",
+      "number": "361",
+      "name": "Gabriel Achilier",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_362",
+      "number": "362",
+      "name": "Juan Carlos Paredes",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_363",
+      "number": "363",
+      "name": "Édison Méndez",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_364",
+      "number": "364",
+      "name": "Enner Valencia",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_365",
+      "number": "365",
+      "name": "Luis Saritama",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_366",
+      "number": "366",
+      "name": "Christian Noboa",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_367",
+      "number": "367",
+      "name": "Segundo Castillo",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_368",
+      "number": "368",
+      "name": "Joao Rojas",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_369",
+      "number": "369",
+      "name": "Antonio Valencia",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_370",
+      "number": "370",
+      "name": "Renato Ibarra",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_371",
+      "number": "371",
+      "name": "Jefferson Montero",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_372",
+      "number": "372",
+      "name": "Felipe Caicedo",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_373",
+      "number": "373",
+      "name": "Jaime Ayoví",
+      "sectionId": "S20",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_374",
+      "number": "374",
+      "name": "Escudo",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_375",
+      "number": "375",
+      "name": "Seleção posada",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_376",
+      "number": "376",
+      "name": "Hugo Lloris",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_377",
+      "number": "377",
+      "name": "Patrice Evra",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_378",
+      "number": "378",
+      "name": "Mathieu Debuchy",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_379",
+      "number": "379",
+      "name": "Raphaël Varane",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_380",
+      "number": "380",
+      "name": "Laurent Koscielny",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_381",
+      "number": "381",
+      "name": "Mamadou Sakho",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_382",
+      "number": "382",
+      "name": "Éric Abidal",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_383",
+      "number": "383",
+      "name": "Moussa Sissoko",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_384",
+      "number": "384",
+      "name": "Yohan Cabaye",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_385",
+      "number": "385",
+      "name": "Blaise Matuidi",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_386",
+      "number": "386",
+      "name": "Paul Pogba",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_387",
+      "number": "387",
+      "name": "Mathieu Valbuena",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_388",
+      "number": "388",
+      "name": "Samir Nasri",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_389",
+      "number": "389",
+      "name": "Franck Ribéry",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_390",
+      "number": "390",
+      "name": "Loïc Rémy",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_391",
+      "number": "391",
+      "name": "Olivier Giroud",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_392",
+      "number": "392",
+      "name": "Karim Benzema",
+      "sectionId": "S21",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_393",
+      "number": "393",
+      "name": "Escudo",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_394",
+      "number": "394",
+      "name": "Seleção posada",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_395",
+      "number": "395",
+      "name": "Noel Valladares",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_396",
+      "number": "396",
+      "name": "Emilio Izaguirre",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_397",
+      "number": "397",
+      "name": "Víctor Bernárdez",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_398",
+      "number": "398",
+      "name": "Maynor Figueroa",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_399",
+      "number": "399",
+      "name": "Juan Carlos Garcia",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_400",
+      "number": "400",
+      "name": "Brayan Beckeles",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_401",
+      "number": "401",
+      "name": "Jorge Claros",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_402",
+      "number": "402",
+      "name": "Arnold Peralta",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_403",
+      "number": "403",
+      "name": "Boniek Garcia",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_404",
+      "number": "404",
+      "name": "Roger Espinoza",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_405",
+      "number": "405",
+      "name": "Luis Garrido",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_406",
+      "number": "406",
+      "name": "Wilson Palacios",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_407",
+      "number": "407",
+      "name": "Andy Najar",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_408",
+      "number": "408",
+      "name": "Jerry Palacios",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_409",
+      "number": "409",
+      "name": "Marvin Chávez",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_410",
+      "number": "410",
+      "name": "Jerry Bengtson",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_411",
+      "number": "411",
+      "name": "Carlo Costly",
+      "sectionId": "S22",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_412",
+      "number": "412",
+      "name": "Escudo",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_413",
+      "number": "413",
+      "name": "Seleção posada",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_414",
+      "number": "414",
+      "name": "Sergio Romero",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_415",
+      "number": "415",
+      "name": "Pablo Zabaleta",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_416",
+      "number": "416",
+      "name": "Ezequiel Garay",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_417",
+      "number": "417",
+      "name": "Federico Fernández",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_418",
+      "number": "418",
+      "name": "Hugo Campagnaro",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_419",
+      "number": "419",
+      "name": "Marcos Rojo",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_420",
+      "number": "420",
+      "name": "Lucas Biglia",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_421",
+      "number": "421",
+      "name": "Javier Mascherano",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_422",
+      "number": "422",
+      "name": "Fernando Gago",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_423",
+      "number": "423",
+      "name": "Éver Banega",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_424",
+      "number": "424",
+      "name": "Maxi Rodríguez",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_425",
+      "number": "425",
+      "name": "Ángel Di María",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_426",
+      "number": "426",
+      "name": "Ezequiel Lavezzi",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_427",
+      "number": "427",
+      "name": "Rodrigo Palacio",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_428",
+      "number": "428",
+      "name": "Sergio Agüero",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_429",
+      "number": "429",
+      "name": "Gonzalo Higuaín",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_430",
+      "number": "430",
+      "name": "Lionel Messi",
+      "sectionId": "S23",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_431",
+      "number": "431",
+      "name": "Escudo",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_432",
+      "number": "432",
+      "name": "Seleção posada",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_433",
+      "number": "433",
+      "name": "Asmir Begović",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_434",
+      "number": "434",
+      "name": "Emir Spahić",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_435",
+      "number": "435",
+      "name": "Avdija Vršajević",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_436",
+      "number": "436",
+      "name": "Ermin Bičakčić",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_437",
+      "number": "437",
+      "name": "Toni Šunjić",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_438",
+      "number": "438",
+      "name": "Sead Kolašinac",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_439",
+      "number": "439",
+      "name": "Senad Lulić",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_440",
+      "number": "440",
+      "name": "Senijad Ibričić",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_441",
+      "number": "441",
+      "name": "Mensur Mujdža",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_442",
+      "number": "442",
+      "name": "Haris Medunjanin",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_443",
+      "number": "443",
+      "name": "Zvjezdan Misimović",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_444",
+      "number": "444",
+      "name": "Miralem Pjanić",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_445",
+      "number": "445",
+      "name": "Sejad Salihović",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_446",
+      "number": "446",
+      "name": "Adnan Zahirović",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_447",
+      "number": "447",
+      "name": "Izet Hajrović",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_448",
+      "number": "448",
+      "name": "Vedad Ibišević",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_449",
+      "number": "449",
+      "name": "Edin Džeko",
+      "sectionId": "S24",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_450",
+      "number": "450",
+      "name": "Escudo",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_451",
+      "number": "451",
+      "name": "Seleção posada",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_452",
+      "number": "452",
+      "name": "Daniel Davari",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_453",
+      "number": "453",
+      "name": "Jalal Hosseini",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_454",
+      "number": "454",
+      "name": "Khosro Heydari",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_455",
+      "number": "455",
+      "name": "Hossein Mahini",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_456",
+      "number": "456",
+      "name": "Pejman Montazeri",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_457",
+      "number": "457",
+      "name": "Ehsan Hajsafi",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_458",
+      "number": "458",
+      "name": "Hashem Beikzadeh",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_459",
+      "number": "459",
+      "name": "Amir Hossein Sadeghi",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_460",
+      "number": "460",
+      "name": "Javad Nekounam",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_461",
+      "number": "461",
+      "name": "Andranik Teymourian",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_462",
+      "number": "462",
+      "name": "Mojtaba Jabbari",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_463",
+      "number": "463",
+      "name": "Masoud Shojaei",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_464",
+      "number": "464",
+      "name": "Ashkan Dejagah",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_465",
+      "number": "465",
+      "name": "Reza Ghoochannejhad",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_466",
+      "number": "466",
+      "name": "Gholamreza Rezaei",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_467",
+      "number": "467",
+      "name": "Karim Ansarifard",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_468",
+      "number": "468",
+      "name": "Mohammad Khalatbari",
+      "sectionId": "S25",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_469",
+      "number": "469",
+      "name": "Escudo",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_470",
+      "number": "470",
+      "name": "Seleção posada",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_471",
+      "number": "471",
+      "name": "Vincent Enyeama",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_472",
+      "number": "472",
+      "name": "Joseph Yobo",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_473",
+      "number": "473",
+      "name": "Efe Ambrose",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_474",
+      "number": "474",
+      "name": "Godfrey Oboabona",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_475",
+      "number": "475",
+      "name": "Elderson Echiejile",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_476",
+      "number": "476",
+      "name": "Azubuike Egwuekwe",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_477",
+      "number": "477",
+      "name": "Kenneth Omeruo",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_478",
+      "number": "478",
+      "name": "John Ogu",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_479",
+      "number": "479",
+      "name": "John Obi Mikel",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_480",
+      "number": "480",
+      "name": "Ogenyi Onazi",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_481",
+      "number": "481",
+      "name": "Sunday Mba",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_482",
+      "number": "482",
+      "name": "Victor Moses",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_483",
+      "number": "483",
+      "name": "Nnamdi Oduamadi",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_484",
+      "number": "484",
+      "name": "Ahmed Musa",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_485",
+      "number": "485",
+      "name": "Ideye Brown",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_486",
+      "number": "486",
+      "name": "Shola Ameobi",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_487",
+      "number": "487",
+      "name": "Emmanuel Emenike",
+      "sectionId": "S26",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_488",
+      "number": "488",
+      "name": "Escudo",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_489",
+      "number": "489",
+      "name": "Seleção posada",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_490",
+      "number": "490",
+      "name": "Manuel Neuer",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_491",
+      "number": "491",
+      "name": "Philipp Lahm",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_492",
+      "number": "492",
+      "name": "Per Mertesacker",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_493",
+      "number": "493",
+      "name": "Jérôme Boateng",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_494",
+      "number": "494",
+      "name": "Mats Hummels",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_495",
+      "number": "495",
+      "name": "Marcel Schmelzer",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_496",
+      "number": "496",
+      "name": "Sami Khedira",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_497",
+      "number": "497",
+      "name": "Bastian Schweinsteiger",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_498",
+      "number": "498",
+      "name": "Toni Kroos",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_499",
+      "number": "499",
+      "name": "Mesut Özil",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_500",
+      "number": "500",
+      "name": "Mario Götze",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_501",
+      "number": "501",
+      "name": "Julian Draxler",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_502",
+      "number": "502",
+      "name": "Marco Reus",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_503",
+      "number": "503",
+      "name": "André Schürrle",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_504",
+      "number": "504",
+      "name": "Lukas Podolski",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_505",
+      "number": "505",
+      "name": "Thomas Müller",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_506",
+      "number": "506",
+      "name": "Miroslav Klose",
+      "sectionId": "S27",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_507",
+      "number": "507",
+      "name": "Escudo",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_508",
+      "number": "508",
+      "name": "Seleção posada",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_509",
+      "number": "509",
+      "name": "Rui Patricio",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_510",
+      "number": "510",
+      "name": "Pepe",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_511",
+      "number": "511",
+      "name": "Bruno Alves",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_512",
+      "number": "512",
+      "name": "João Pereira",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_513",
+      "number": "513",
+      "name": "Fábio Coentrão",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_514",
+      "number": "514",
+      "name": "Ricardo Costa",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_515",
+      "number": "515",
+      "name": "Antunes",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_516",
+      "number": "516",
+      "name": "Josué",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_517",
+      "number": "517",
+      "name": "Miguel Veloso",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_518",
+      "number": "518",
+      "name": "João Moutinho",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_519",
+      "number": "519",
+      "name": "Raul Meireles",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_520",
+      "number": "520",
+      "name": "William Carvalho",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_521",
+      "number": "521",
+      "name": "Nani",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_522",
+      "number": "522",
+      "name": "Silvestre Varela",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_523",
+      "number": "523",
+      "name": "Cristiano Ronaldo",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_524",
+      "number": "524",
+      "name": "Hélder Postiga",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_525",
+      "number": "525",
+      "name": "Hugo Almeida",
+      "sectionId": "S28",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_526",
+      "number": "526",
+      "name": "Escudo",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_527",
+      "number": "527",
+      "name": "Seleção posada",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_528",
+      "number": "528",
+      "name": "Fatau Dauda",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_529",
+      "number": "529",
+      "name": "Samuel Inkoom",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_530",
+      "number": "530",
+      "name": "Jonathan Mensah",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_531",
+      "number": "531",
+      "name": "Daniel Opare",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_532",
+      "number": "532",
+      "name": "Harrison Afful",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_533",
+      "number": "533",
+      "name": "John Boye",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_534",
+      "number": "534",
+      "name": "Michael Essien",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_535",
+      "number": "535",
+      "name": "Emmanuel Badu",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_536",
+      "number": "536",
+      "name": "Kwadwo Asamoah",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_537",
+      "number": "537",
+      "name": "Sulley Muntari",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_538",
+      "number": "538",
+      "name": "Wakaso Mubarak",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_539",
+      "number": "539",
+      "name": "Kevin-Prince Boateng",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_540",
+      "number": "540",
+      "name": "Waris Majeed",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_541",
+      "number": "541",
+      "name": "Christian Atsu",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_542",
+      "number": "542",
+      "name": "André Ayew",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_543",
+      "number": "543",
+      "name": "Jordan Ayew",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_544",
+      "number": "544",
+      "name": "Asamoah Gyan",
+      "sectionId": "S29",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_545",
+      "number": "545",
+      "name": "Escudo",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_546",
+      "number": "546",
+      "name": "Seleção posada",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_547",
+      "number": "547",
+      "name": "Tim Howard",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_548",
+      "number": "548",
+      "name": "Geoff Cameron",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_549",
+      "number": "549",
+      "name": "Omar Gonzalez",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_550",
+      "number": "550",
+      "name": "Clarence Goodson",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_551",
+      "number": "551",
+      "name": "Matt Besler",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_552",
+      "number": "552",
+      "name": "Fabian Johnson",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_553",
+      "number": "553",
+      "name": "DaMarcus Beasley",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_554",
+      "number": "554",
+      "name": "Jermaine Jones",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_555",
+      "number": "555",
+      "name": "Michael Bradley",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_556",
+      "number": "556",
+      "name": "Brad Evans",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_557",
+      "number": "557",
+      "name": "Graham Zusi",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_558",
+      "number": "558",
+      "name": "Mix Diskerud",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_559",
+      "number": "559",
+      "name": "Clint Dempsey",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_560",
+      "number": "560",
+      "name": "Aron Johannsson",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_561",
+      "number": "561",
+      "name": "Landon Donovan",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_562",
+      "number": "562",
+      "name": "Eddie Johnson",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_563",
+      "number": "563",
+      "name": "Jozy Altidore",
+      "sectionId": "S30",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_564",
+      "number": "564",
+      "name": "Escudo",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_565",
+      "number": "565",
+      "name": "Seleção posada",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_566",
+      "number": "566",
+      "name": "Thibaut Courtois",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_567",
+      "number": "567",
+      "name": "Vincent Kompany",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_568",
+      "number": "568",
+      "name": "Toby Alderweireld",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_569",
+      "number": "569",
+      "name": "Jan Vertonghen",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_570",
+      "number": "570",
+      "name": "Daniel Van Buyten",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_571",
+      "number": "571",
+      "name": "Thomas Vermaelen",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_572",
+      "number": "572",
+      "name": "Steven Defour",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_573",
+      "number": "573",
+      "name": "Axel Witsel",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_574",
+      "number": "574",
+      "name": "Mousa Dembélé",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_575",
+      "number": "575",
+      "name": "Kevin De Bruyne",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_576",
+      "number": "576",
+      "name": "Marouane Fellaini",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_577",
+      "number": "577",
+      "name": "Nacer Chadli",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_578",
+      "number": "578",
+      "name": "Eden Hazard",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_579",
+      "number": "579",
+      "name": "Dries Mertens",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_580",
+      "number": "580",
+      "name": "Kevin Mirallas",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_581",
+      "number": "581",
+      "name": "Romelu Lukaku",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_582",
+      "number": "582",
+      "name": "Christian Benteke",
+      "sectionId": "S31",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_583",
+      "number": "583",
+      "name": "Escudo",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_584",
+      "number": "584",
+      "name": "Seleção posada",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_585",
+      "number": "585",
+      "name": "Raïs M’Bolhi",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_586",
+      "number": "586",
+      "name": "Madjid Bougherra",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_587",
+      "number": "587",
+      "name": "Carl Medjani",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_588",
+      "number": "588",
+      "name": "Adlène Guedioura",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_589",
+      "number": "589",
+      "name": "Djamel Mesbah",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_590",
+      "number": "590",
+      "name": "Mehdi Mostefa",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_591",
+      "number": "591",
+      "name": "Faouzi Ghoulam",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_592",
+      "number": "592",
+      "name": "Essaid Belkalem",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_593",
+      "number": "593",
+      "name": "Hassan Yebda",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_594",
+      "number": "594",
+      "name": "Mehdi Lacen",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_595",
+      "number": "595",
+      "name": "Yacine Brahimi",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_596",
+      "number": "596",
+      "name": "Saphir Taïder",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_597",
+      "number": "597",
+      "name": "Sofiane Feghouli",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_598",
+      "number": "598",
+      "name": "Rafik Djebbour",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_599",
+      "number": "599",
+      "name": "Nabil Ghilas",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_600",
+      "number": "600",
+      "name": "El Arbi Soudani",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_601",
+      "number": "601",
+      "name": "Islam Slimani",
+      "sectionId": "S32",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_602",
+      "number": "602",
+      "name": "Escudo",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_603",
+      "number": "603",
+      "name": "Seleção posada",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_604",
+      "number": "604",
+      "name": "Igor Akinfeev",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_605",
+      "number": "605",
+      "name": "Sergei Ignashevich",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_606",
+      "number": "606",
+      "name": "Aleksei Berezutski",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_607",
+      "number": "607",
+      "name": "Vasili Berezutski",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_608",
+      "number": "608",
+      "name": "Dmitri Kombarov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_609",
+      "number": "609",
+      "name": "Aleksandr Anyukov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_610",
+      "number": "610",
+      "name": "Aleksei Kozlov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_611",
+      "number": "611",
+      "name": "Roman Shirokov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_612",
+      "number": "612",
+      "name": "Igor Denisov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_613",
+      "number": "613",
+      "name": "Viktor Fayzulin",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_614",
+      "number": "614",
+      "name": "Vladimir Bystrov,",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_615",
+      "number": "615",
+      "name": "Denis Glushakov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_616",
+      "number": "616",
+      "name": "Aleksandr Samedov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_617",
+      "number": "617",
+      "name": "Alan Dzagoev",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_618",
+      "number": "618",
+      "name": "Fedor Smolov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_619",
+      "number": "619",
+      "name": "Aleksandr Kokorin",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_620",
+      "number": "620",
+      "name": "Aleksandr Kerzhakov",
+      "sectionId": "S33",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_621",
+      "number": "621",
+      "name": "Escudo",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_622",
+      "number": "622",
+      "name": "Seleção posada",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_623",
+      "number": "623",
+      "name": "Jung Sung-Ryong",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_624",
+      "number": "624",
+      "name": "Kwak Tae-Hwi",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_625",
+      "number": "625",
+      "name": "Hong Jeong-Ho",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_626",
+      "number": "626",
+      "name": "Kim Young-Gwon",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_627",
+      "number": "627",
+      "name": "Park Joo-Ho",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_628",
+      "number": "628",
+      "name": "Shin Kwang-Hoon",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_629",
+      "number": "629",
+      "name": "Lee Yong",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_630",
+      "number": "630",
+      "name": "Han Kook-Young",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_631",
+      "number": "631",
+      "name": "Lee Chung-Yong",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_632",
+      "number": "632",
+      "name": "Ki Sung-Yueng",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_633",
+      "number": "633",
+      "name": "Koo Ja-Cheol",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_634",
+      "number": "634",
+      "name": "Kim Bo-Kyung",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_635",
+      "number": "635",
+      "name": "Son Heung-Min",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_636",
+      "number": "636",
+      "name": "Ji Dong-Won",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_637",
+      "number": "637",
+      "name": "Kim Shin-Wook",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_638",
+      "number": "638",
+      "name": "Park Chu-Young",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_639",
+      "number": "639",
+      "name": "Lee Keun-Ho",
+      "sectionId": "S34",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P1",
+      "number": "P1",
+      "name": "Lionel Messi",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P2",
+      "number": "P2",
+      "name": "Xherdan Shaqiri",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P3",
+      "number": "P3",
+      "name": "Thiago Silva",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P4",
+      "number": "P4",
+      "name": "Sergio Ramos",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P5",
+      "number": "P5",
+      "name": "Miralem Pjanić",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P6",
+      "number": "P6",
+      "name": "Philipp Lahm",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P7",
+      "number": "P7",
+      "name": "Kevin-Prince Boateng",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P8",
+      "number": "P8",
+      "name": "Andrea Pirlo",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P9",
+      "number": "P9",
+      "name": "Paul Pogba",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P10",
+      "number": "P10",
+      "name": "Mario Mandžukić",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P11",
+      "number": "P11",
+      "name": "Andrés Iniesta",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P12",
+      "number": "P12",
+      "name": "Mesut Özil",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P13",
+      "number": "P13",
+      "name": "Gökhan İnler",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P14",
+      "number": "P14",
+      "name": "Neymar Jr.",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P15",
+      "number": "P15",
+      "name": "Eden Hazard",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P16",
+      "number": "P16",
+      "name": "Didier Drogba",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P17",
+      "number": "P17",
+      "name": "Xavi Hernández",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P18",
+      "number": "P18",
+      "name": "Edinson Cavani",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P19",
+      "number": "P19",
+      "name": "Samuel Eto’o",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_P20",
+      "number": "P20",
+      "name": "Arturo Vidal",
+      "sectionId": "SUPERSTARS",
+      "countsTowardCompletion": true
+    },
+    {
+      "id": "platinum2014_47x",
+      "number": "47x",
+      "name": "Jo",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_56x",
+      "number": "56x",
+      "name": "Danijel Pranjic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_61x",
+      "number": "61x",
+      "name": "Sammir",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_82x",
+      "number": "82x",
+      "name": "Carlos Salcido",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_84x",
+      "number": "84x",
+      "name": "Javier Aquino",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_88x",
+      "number": "88x",
+      "name": "Marco Fabián",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_114x",
+      "number": "114x",
+      "name": "César Azpilicueta",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_122x",
+      "number": "122x",
+      "name": "Santi Cazorla",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_126x",
+      "number": "126x",
+      "name": "Diego Costa",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_137x",
+      "number": "137x",
+      "name": "Leroy Fer",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_138x",
+      "number": "138x",
+      "name": "Jonathan de Guzmán",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_149x",
+      "number": "149x",
+      "name": "Miiko Albornoz",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_156x",
+      "number": "156x",
+      "name": "Carlos Carmona",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_157x",
+      "number": "157x",
+      "name": "Felipe Gutiérrez",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_168x",
+      "number": "168x",
+      "name": "Ryan McGowan",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_172x",
+      "number": "172x",
+      "name": "Alex Wilkinson",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_173x",
+      "number": "173x",
+      "name": "James Holland",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_177x",
+      "number": "177x",
+      "name": "James Troisi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_183x",
+      "number": "183x",
+      "name": "Adam Taggart",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_189x",
+      "number": "189x",
+      "name": "Éder Balanta",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_192x",
+      "number": "192x",
+      "name": "Santiago Arias",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_197x",
+      "number": "197x",
+      "name": "Juan Quintero",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_202x",
+      "number": "202x",
+      "name": "Adrián Ramos",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_209x",
+      "number": "209x",
+      "name": "Loukas Vyntra",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_217x",
+      "number": "217x",
+      "name": "Giannis Fetfatzidis",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_229x",
+      "number": "229x",
+      "name": "Constant Djakpa",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_233x",
+      "number": "233x",
+      "name": "Max Gradel",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_235x",
+      "number": "235x",
+      "name": "Giovanni Sio",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_239x",
+      "number": "239x",
+      "name": "Didier Ya Konan",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_288x",
+      "number": "288x",
+      "name": "Oscar Duarte",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_297x",
+      "number": "297x",
+      "name": "Marco Urena",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_301x",
+      "number": "301x",
+      "name": "Luke Shaw",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_305x",
+      "number": "305x",
+      "name": "Chris Smalling",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_309x",
+      "number": "309x",
+      "name": "Ross Barkley",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_312x",
+      "number": "312x",
+      "name": "Adam Lallana",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_328x",
+      "number": "328x",
+      "name": "Alberto Aquilani",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_330x",
+      "number": "330x",
+      "name": "Marco Verratti",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_333x",
+      "number": "333x",
+      "name": "Antonio Cassano",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_334x",
+      "number": "334x",
+      "name": "Ciro Immobile",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_353x",
+      "number": "353x",
+      "name": "Josip Drmic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_367x",
+      "number": "367x",
+      "name": "Oswaldo Minda",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_382x",
+      "number": "382x",
+      "name": "Bacary Sagna",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_388x",
+      "number": "388x",
+      "name": "Rio Mavuba",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_389x",
+      "number": "389x",
+      "name": "Antoine Griezmann",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_402x",
+      "number": "402x",
+      "name": "Osman Chávez",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_423x",
+      "number": "423x",
+      "name": "Enzo Pérez",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_446x",
+      "number": "446x",
+      "name": "Muhamed Besic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_462x",
+      "number": "462x",
+      "name": "Steven Beitashour",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_466x",
+      "number": "466x",
+      "name": "Mehrdad Pooladi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_468x",
+      "number": "468x",
+      "name": "Alireza Jahanbakhsh",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_478x",
+      "number": "478x",
+      "name": "Kunle Odunlami",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_481x",
+      "number": "481x",
+      "name": "Reuben Gabriel",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_483x",
+      "number": "483x",
+      "name": "Peter Odemwingie",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_485x",
+      "number": "485x",
+      "name": "Uche Nwofor",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_495x",
+      "number": "495x",
+      "name": "Benedikt Höwedes",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_502x",
+      "number": "502x",
+      "name": "Kevin Grosskreutz",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_515x",
+      "number": "515x",
+      "name": "André Almeida",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_516x",
+      "number": "516x",
+      "name": "Rúben Amorim",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_550x",
+      "number": "550x",
+      "name": "Timmy Chandler",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_556x",
+      "number": "556x",
+      "name": "Kyle Beckerman",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_561x",
+      "number": "561x",
+      "name": "Alejandro Bedoya",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_562x",
+      "number": "562x",
+      "name": "Chris Wondolowski",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_582x",
+      "number": "582x",
+      "name": "Adnan Januzaj",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_588x",
+      "number": "588x",
+      "name": "Rafik Halliche",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_598x",
+      "number": "598x",
+      "name": "Nabil Bentaleb",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_606x",
+      "number": "606x",
+      "name": "Vladimir Granat",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_609x",
+      "number": "609x",
+      "name": "Georgi Schennikov",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_611x",
+      "number": "611x",
+      "name": "Andrei Eschenko",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_614x",
+      "number": "614x",
+      "name": "Yuri Zhirkov",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_618x",
+      "number": "618x",
+      "name": "Oleg Shatov",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "platinum2014_628x",
+      "number": "628x",
+      "name": "Yun Suk-Young",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    }
+  ],
+  "variantCount": 71,
+  "variantLabel": "Atualizações opcionais",
+  "collectionType": "stickers"
+}
