@@ -9,6 +9,6 @@ Fontes:
 - https://www.paninis.eu/2023/01/15/wm-2022-qatar-schweiz-edition-682/ — 80 atualizações e acabamento específico suíço.
 - https://fsaatg.blogspot.com/2025/04/panini-world-cup-qatar-2022-oryx-edition.html — 79 jogadores mais logo Panini no kit de atualização.
 - https://cartophilic-info-exch.blogspot.com/2022/11/panini-fifa-world-cup-qatar-2022-04_26.html — lista de 79 jogadores com códigos das posições substituídas, conferida individualmente contra os nomes da coleção principal.
-- Capa frontal candidata: https://www.paninimania.com/files/15/30/?n=7398b.jpg (280 × 327 px), convertida em WebP. Aprovação do usuário e direitos de redistribuição ainda pendentes.
+- Capa frontal candidata: https://www.paninimania.com/files/15/30/?n=7398b.jpg (280 × 327 px), convertida em WebP. Capa aprovada pelo usuário em 22/12/2026. Direitos de redistribuição ainda não confirmados.
 
 Validação: SHA-256 do pacote regular conferido com manifesto; 670 códigos principais comparados com checklist externo, nomes dos jogadores conferidos e prefixos redundantes dos nomes sauditas removidos apenas no novo álbum. 750 códigos e IDs únicos, 670 necessários, 80 opcionais, 36 seções e 35 imagens; ZIP íntegro e referências válidas. Preservação integral das 83 entradas anteriores do manifesto. Nenhuma publicação ou alteração do aplicativo nesta etapa. Sem teste de instalação Android.
