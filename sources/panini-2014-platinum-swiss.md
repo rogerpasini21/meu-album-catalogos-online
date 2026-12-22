@@ -7,8 +7,8 @@ Fontes consultadas:
 - https://www.stickerpoint.net/panini-world-cup-2014-platinum-edition-all-stickers-album-p-431.html — diferenças físicas, P1–P20.
 - https://www.tcdb.com/Checklist.cfm/sid/406463/2014-Panini-FIFA-World-Cup-Brazil-Stickers-Platinum-Edition---Update-Set — códigos e nomes das 71 atualizações.
 - https://www.stickerpoint.ch/panini-wm-brasil-2014-platinum-edition-update-set-p-440.html — distribuição das 71 atualizações.
-- Capa: fotografia da edição real, https://www.stickerpoint.at/images/panini-wm-brazil-2014-sticker-album-swiss-edition-info01.jpg, convertida para WebP sem reconstrução; confirmar autorização de redistribuição antes de publicar. Imagens das seleções reaproveitadas do pacote existente.
+- Capa frontal original aprovada pelo usuário em 22/12/2026: https://www.paninimania.com/files/15/21/?n=5078b.jpg (280 × 320 px), convertida para WebP sem reconstrução ou correção de perspectiva; confirmar direitos de redistribuição antes da publicação. Imagens das seleções reaproveitadas do pacote existente.
 
-A verificação estrutural confirmou 731 códigos únicos, 660 posições para conclusão, 71 opcionais, 36 seções, 27 imagens, ZIP íntegro; entradas anteriores do manifesto preservadas. A instalação no Android e a aprovação da capa permanecem pendentes.
+A verificação estrutural confirmou 731 códigos únicos, 660 posições para conclusão, 71 opcionais, 36 seções, 27 imagens, ZIP íntegro; entradas anteriores do manifesto preservadas. A capa foi aprovada e substituída; a instalação no Android permanece pendente.
 
 A revisão usada pelo app já inclui 81 catálogos; o manifesto candidato preserva todos os 81, inclusive os três catálogos esportivos que ainda não estavam na main.
