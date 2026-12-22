@@ -10,3 +10,5 @@ Fontes consultadas:
 - Capa: fotografia da edição real, https://www.stickerpoint.at/images/panini-wm-brazil-2014-sticker-album-swiss-edition-info01.jpg, convertida para WebP sem reconstrução; confirmar autorização de redistribuição antes de publicar. Imagens das seleções reaproveitadas do pacote existente.
 
 A verificação estrutural confirmou 731 códigos únicos, 660 posições para conclusão, 71 opcionais, 36 seções, 27 imagens, ZIP íntegro; entradas anteriores do manifesto preservadas. A instalação no Android e a aprovação da capa permanecem pendentes.
+
+A revisão usada pelo app já inclui 81 catálogos; o manifesto candidato preserva todos os 81, inclusive os três catálogos esportivos que ainda não estavam na main.
