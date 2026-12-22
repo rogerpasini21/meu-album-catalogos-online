@@ -581,6 +581,13 @@
       "file": "albums/panini-2018-gold-swiss-v1.zip",
       "bytes": 177632,
       "sha256": "46819403eed0d022c29bb84403f1166f66fb3e7d6ec0e26ab8c758d9ccaa95c9"
+    },
+    {
+      "officialId": "panini.fwc2022.oryx-swiss",
+      "version": 1,
+      "file": "albums/panini-2022-oryx-swiss-v1.zip",
+      "bytes": 309098,
+      "sha256": "fa69ec18b1f43a6567ff7eac655d76ecdcba86faa614e14e69b3c9e2f377d701"
     }
   ]
 }

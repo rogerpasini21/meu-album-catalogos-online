@@ -1,0 +1,4820 @@
+{
+  "officialId": "panini.fwc2022.oryx-swiss",
+  "version": 1,
+  "name": "Copa do Mundo FIFA 2022 — Oryx Edition Suíça",
+  "collection": "Copa do Mundo FIFA 2022 — Oryx Edition Suíça",
+  "year": "2022",
+  "publisher": "Panini",
+  "description": "Edição suíça com fundo bordô: 670 figurinhas da coleção principal e 80 atualizações opcionais (79 jogadores e 1 logo Panini). Não inclui Coca-Cola Team Believers ou Extra Stickers Legends & Rookies.",
+  "plannedTotal": 670,
+  "sections": [
+    {
+      "id": "INTRO",
+      "name": "Abertura e símbolos",
+      "description": "00 e FWC1–FWC7",
+      "imageAsset": "assets/album_library/imagens/copa_2022_oryx_suica/capa.webp"
+    },
+    {
+      "id": "STADIUMS",
+      "name": "Estádios e bola oficial",
+      "description": "FWC8–FWC18",
+      "imageAsset": "assets/album_library/imagens/copa_2022/secoes/estadios.png"
+    },
+    {
+      "id": "QAT",
+      "name": "Catar",
+      "description": "Grupo A — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/QAT.png"
+    },
+    {
+      "id": "ECU",
+      "name": "Equador",
+      "description": "Grupo A — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/ECU.png"
+    },
+    {
+      "id": "SEN",
+      "name": "Senegal",
+      "description": "Grupo A — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/SEN.png"
+    },
+    {
+      "id": "NED",
+      "name": "Holanda",
+      "description": "Grupo A — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/NED.png"
+    },
+    {
+      "id": "ENG",
+      "name": "Inglaterra",
+      "description": "Grupo B — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/ENG.png"
+    },
+    {
+      "id": "IRN",
+      "name": "Irã",
+      "description": "Grupo B — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/IRN.png"
+    },
+    {
+      "id": "USA",
+      "name": "Estados Unidos",
+      "description": "Grupo B — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/USA.png"
+    },
+    {
+      "id": "WAL",
+      "name": "País de Gales",
+      "description": "Grupo B — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/WAL.png"
+    },
+    {
+      "id": "ARG",
+      "name": "Argentina",
+      "description": "Grupo C — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/ARG.png"
+    },
+    {
+      "id": "KSA",
+      "name": "Arábia Saudita",
+      "description": "Grupo C — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/KSA.png"
+    },
+    {
+      "id": "MEX",
+      "name": "México",
+      "description": "Grupo C — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/MEX.png"
+    },
+    {
+      "id": "POL",
+      "name": "Polônia",
+      "description": "Grupo C — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/POL.png"
+    },
+    {
+      "id": "FRA",
+      "name": "França",
+      "description": "Grupo D — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/FRA.png"
+    },
+    {
+      "id": "AUS",
+      "name": "Austrália",
+      "description": "Grupo D — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/AUS.png"
+    },
+    {
+      "id": "DEN",
+      "name": "Dinamarca",
+      "description": "Grupo D — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/DEN.png"
+    },
+    {
+      "id": "TUN",
+      "name": "Tunísia",
+      "description": "Grupo D — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/TUN.png"
+    },
+    {
+      "id": "ESP",
+      "name": "Espanha",
+      "description": "Grupo E — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/ESP.png"
+    },
+    {
+      "id": "CRC",
+      "name": "Costa Rica",
+      "description": "Grupo E — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/CRC.png"
+    },
+    {
+      "id": "GER",
+      "name": "Alemanha",
+      "description": "Grupo E — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/GER.png"
+    },
+    {
+      "id": "JPN",
+      "name": "Japão",
+      "description": "Grupo E — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/JPN.png"
+    },
+    {
+      "id": "BEL",
+      "name": "Bélgica",
+      "description": "Grupo F — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/BEL.png"
+    },
+    {
+      "id": "CAN",
+      "name": "Canadá",
+      "description": "Grupo F — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/CAN.png"
+    },
+    {
+      "id": "MAR",
+      "name": "Marrocos",
+      "description": "Grupo F — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/MAR.png"
+    },
+    {
+      "id": "CRO",
+      "name": "Croácia",
+      "description": "Grupo F — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/CRO.png"
+    },
+    {
+      "id": "BRA",
+      "name": "Brasil",
+      "description": "Grupo G — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/BRA.png"
+    },
+    {
+      "id": "SRB",
+      "name": "Sérvia",
+      "description": "Grupo G — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/SRB.png"
+    },
+    {
+      "id": "SUI",
+      "name": "Suíça",
+      "description": "Grupo G — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/SUI.png"
+    },
+    {
+      "id": "CMR",
+      "name": "Camarões",
+      "description": "Grupo G — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/CMR.png"
+    },
+    {
+      "id": "POR",
+      "name": "Portugal",
+      "description": "Grupo H — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/POR.png"
+    },
+    {
+      "id": "GHA",
+      "name": "Gana",
+      "description": "Grupo H — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/GHA.png"
+    },
+    {
+      "id": "URU",
+      "name": "Uruguai",
+      "description": "Grupo H — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/URU.png"
+    },
+    {
+      "id": "KOR",
+      "name": "Coreia do Sul",
+      "description": "Grupo H — 20 figurinhas",
+      "imageAsset": "assets/album_library/imagens/secoes/KOR.png"
+    },
+    {
+      "id": "HISTORY",
+      "name": "Campeões históricos",
+      "description": "FWC19–FWC29",
+      "imageAsset": "assets/album_library/imagens/copa_2022/secoes/campeoes.jpg"
+    },
+    {
+      "id": "UPDATES",
+      "name": "Atualizações opcionais",
+      "description": "79 jogadores e 1 logo Panini; códigos internos com sufixo x indicam posições originais substituídas.",
+      "imageAsset": "assets/album_library/imagens/copa_2022_oryx_suica/capa.webp"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "oryx2022_00",
+      "number": "00",
+      "name": "Logotipo Panini",
+      "sectionId": "INTRO"
+    },
+    {
+      "id": "oryx2022_FWC1",
+      "number": "FWC1",
+      "name": "FIFA",
+      "sectionId": "INTRO"
+    },
+    {
+      "id": "oryx2022_FWC2",
+      "number": "FWC2",
+      "name": "Troféu oficial (parte 1)",
+      "sectionId": "INTRO"
+    },
+    {
+      "id": "oryx2022_FWC3",
+      "number": "FWC3",
+      "name": "Troféu oficial (parte 2)",
+      "sectionId": "INTRO"
+    },
+    {
+      "id": "oryx2022_FWC4",
+      "number": "FWC4",
+      "name": "Mascote La’eeb (parte 1)",
+      "sectionId": "INTRO"
+    },
+    {
+      "id": "oryx2022_FWC5",
+      "number": "FWC5",
+      "name": "Mascote La’eeb (parte 2)",
+      "sectionId": "INTRO"
+    },
+    {
+      "id": "oryx2022_FWC6",
+      "number": "FWC6",
+      "name": "Emblema oficial (parte 1)",
+      "sectionId": "INTRO"
+    },
+    {
+      "id": "oryx2022_FWC7",
+      "number": "FWC7",
+      "name": "Emblema oficial (parte 2)",
+      "sectionId": "INTRO"
+    },
+    {
+      "id": "oryx2022_FWC8",
+      "number": "FWC8",
+      "name": "Ahmad Bin Ali Stadium",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC9",
+      "number": "FWC9",
+      "name": "Al Janoub Stadium",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC10",
+      "number": "FWC10",
+      "name": "Al Thumama Stadium",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC11",
+      "number": "FWC11",
+      "name": "Education City Stadium",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC12",
+      "number": "FWC12",
+      "name": "Khalifa International Stadium",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC13",
+      "number": "FWC13",
+      "name": "Stadium 974",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC14",
+      "number": "FWC14",
+      "name": "Estádio Al Bayt — exterior",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC15",
+      "number": "FWC15",
+      "name": "Estádio Al Bayt — interior",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC16",
+      "number": "FWC16",
+      "name": "Estádio Lusail — exterior",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC17",
+      "number": "FWC17",
+      "name": "Estádio Lusail — interior",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_FWC18",
+      "number": "FWC18",
+      "name": "Bola oficial",
+      "sectionId": "STADIUMS"
+    },
+    {
+      "id": "oryx2022_QAT1",
+      "number": "QAT1",
+      "name": "Foto da seleção",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT2",
+      "number": "QAT2",
+      "name": "Escudo da seleção",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT3",
+      "number": "QAT3",
+      "name": "Saad Al Sheeb",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT4",
+      "number": "QAT4",
+      "name": "Meshaal Barsham",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT5",
+      "number": "QAT5",
+      "name": "Homam Ahmed",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT6",
+      "number": "QAT6",
+      "name": "Bassam Alrawi",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT7",
+      "number": "QAT7",
+      "name": "Abdulkarim Hassan",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT8",
+      "number": "QAT8",
+      "name": "Musaab Khidir",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT9",
+      "number": "QAT9",
+      "name": "Boualem Khoukhi",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT10",
+      "number": "QAT10",
+      "name": "Pedro Miguel",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT11",
+      "number": "QAT11",
+      "name": "Tarek Salman",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT12",
+      "number": "QAT12",
+      "name": "Karim Boudiaf",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT13",
+      "number": "QAT13",
+      "name": "Abdulaziz Hatem",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT14",
+      "number": "QAT14",
+      "name": "Assim Omer Madibo",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT15",
+      "number": "QAT15",
+      "name": "Yousuf Abdurisag",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT16",
+      "number": "QAT16",
+      "name": "Akram Hassan Afif",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT17",
+      "number": "QAT17",
+      "name": "Ahmad Alaaeldin",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT18",
+      "number": "QAT18",
+      "name": "Hasan Al-Haydos",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT19",
+      "number": "QAT19",
+      "name": "Almoez Ali",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_QAT20",
+      "number": "QAT20",
+      "name": "Mohammed Muntari",
+      "sectionId": "QAT"
+    },
+    {
+      "id": "oryx2022_ECU1",
+      "number": "ECU1",
+      "name": "Foto da seleção",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU2",
+      "number": "ECU2",
+      "name": "Escudo da seleção",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU3",
+      "number": "ECU3",
+      "name": "Hernán Galíndez",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU4",
+      "number": "ECU4",
+      "name": "Alexander Domínguez",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU5",
+      "number": "ECU5",
+      "name": "Robert Arboleda",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU6",
+      "number": "ECU6",
+      "name": "Byron Castillo",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU7",
+      "number": "ECU7",
+      "name": "Pervis Estupiñán",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU8",
+      "number": "ECU8",
+      "name": "Piero Hincapié",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU9",
+      "number": "ECU9",
+      "name": "Ángelo Preciado",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU10",
+      "number": "ECU10",
+      "name": "Félix Torres",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU11",
+      "number": "ECU11",
+      "name": "Moisés Caicedo",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU12",
+      "number": "ECU12",
+      "name": "Alan Franco",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU13",
+      "number": "ECU13",
+      "name": "Carlos Gruezo",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU14",
+      "number": "ECU14",
+      "name": "Jhegson Méndez",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU15",
+      "number": "ECU15",
+      "name": "Jeremy Sarmiento",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU16",
+      "number": "ECU16",
+      "name": "Michael Estrada",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU17",
+      "number": "ECU17",
+      "name": "Ángel Mena",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU18",
+      "number": "ECU18",
+      "name": "Gonzalo Plata",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU19",
+      "number": "ECU19",
+      "name": "Ayrton Preciado",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_ECU20",
+      "number": "ECU20",
+      "name": "Enner Valencia",
+      "sectionId": "ECU"
+    },
+    {
+      "id": "oryx2022_SEN1",
+      "number": "SEN1",
+      "name": "Foto da seleção",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN2",
+      "number": "SEN2",
+      "name": "Escudo da seleção",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN3",
+      "number": "SEN3",
+      "name": "Édouard Mendy",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN4",
+      "number": "SEN4",
+      "name": "Alfred Gomis",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN5",
+      "number": "SEN5",
+      "name": "Saliou Ciss",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN6",
+      "number": "SEN6",
+      "name": "Pape Abou Cissé",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN7",
+      "number": "SEN7",
+      "name": "Abdou Diallo",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN8",
+      "number": "SEN8",
+      "name": "Kalidou Koulibaly",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN9",
+      "number": "SEN9",
+      "name": "Ibrahima Mbaye",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN10",
+      "number": "SEN10",
+      "name": "Bouna Sarr",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN11",
+      "number": "SEN11",
+      "name": "Krépin Diatta",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN12",
+      "number": "SEN12",
+      "name": "Idrissa Gueye",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN13",
+      "number": "SEN13",
+      "name": "Pape Gueye",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN14",
+      "number": "SEN14",
+      "name": "Cheikhou Kouyaté",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN15",
+      "number": "SEN15",
+      "name": "Nampalys Mendy",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN16",
+      "number": "SEN16",
+      "name": "Boulaye Dia",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN17",
+      "number": "SEN17",
+      "name": "Famara Diédhiou",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN18",
+      "number": "SEN18",
+      "name": "Bamba Dieng",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN19",
+      "number": "SEN19",
+      "name": "Sadio Mané",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_SEN20",
+      "number": "SEN20",
+      "name": "Ismaïla Sarr",
+      "sectionId": "SEN"
+    },
+    {
+      "id": "oryx2022_NED1",
+      "number": "NED1",
+      "name": "Foto da seleção",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED2",
+      "number": "NED2",
+      "name": "Escudo da seleção",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED3",
+      "number": "NED3",
+      "name": "Justin Bijlow",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED4",
+      "number": "NED4",
+      "name": "Jasper Cillessen",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED5",
+      "number": "NED5",
+      "name": "Daley Blind",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED6",
+      "number": "NED6",
+      "name": "Matthijs de Ligt",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED7",
+      "number": "NED7",
+      "name": "Stefan de Vrij",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED8",
+      "number": "NED8",
+      "name": "Denzel Dumfries",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED9",
+      "number": "NED9",
+      "name": "Virgil van Dijk",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED10",
+      "number": "NED10",
+      "name": "Steven Berghuis",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED11",
+      "number": "NED11",
+      "name": "Frenkie de Jong",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED12",
+      "number": "NED12",
+      "name": "Ryan Gravenberch",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED13",
+      "number": "NED13",
+      "name": "Davy Klaassen",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED14",
+      "number": "NED14",
+      "name": "Teun Koopmeiners",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED15",
+      "number": "NED15",
+      "name": "Georginio Wijnaldum",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED16",
+      "number": "NED16",
+      "name": "Steven Bergwijn",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED17",
+      "number": "NED17",
+      "name": "Arnaut Danjuma",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED18",
+      "number": "NED18",
+      "name": "Memphis Depay",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED19",
+      "number": "NED19",
+      "name": "Cody Gakpo",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_NED20",
+      "number": "NED20",
+      "name": "Donyell Malen",
+      "sectionId": "NED"
+    },
+    {
+      "id": "oryx2022_ENG1",
+      "number": "ENG1",
+      "name": "Foto da seleção",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG2",
+      "number": "ENG2",
+      "name": "Escudo da seleção",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG3",
+      "number": "ENG3",
+      "name": "Jordan Pickford",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG4",
+      "number": "ENG4",
+      "name": "Aaron Ramsdale",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG5",
+      "number": "ENG5",
+      "name": "Trent Alexander-Arnold",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG6",
+      "number": "ENG6",
+      "name": "Conor Coady",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG7",
+      "number": "ENG7",
+      "name": "Harry Maguire",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG8",
+      "number": "ENG8",
+      "name": "Luke Shaw",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG9",
+      "number": "ENG9",
+      "name": "John Stones",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG10",
+      "number": "ENG10",
+      "name": "Kyle Walker",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG11",
+      "number": "ENG11",
+      "name": "Jude Bellingham",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG12",
+      "number": "ENG12",
+      "name": "Jack Grealish",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG13",
+      "number": "ENG13",
+      "name": "Jordan Henderson",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG14",
+      "number": "ENG14",
+      "name": "Mason Mount",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG15",
+      "number": "ENG15",
+      "name": "Kalvin Phillips",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG16",
+      "number": "ENG16",
+      "name": "Declan Rice",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG17",
+      "number": "ENG17",
+      "name": "Phil Foden",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG18",
+      "number": "ENG18",
+      "name": "Harry Kane",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG19",
+      "number": "ENG19",
+      "name": "Bukayo Saka",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_ENG20",
+      "number": "ENG20",
+      "name": "Raheem Sterling",
+      "sectionId": "ENG"
+    },
+    {
+      "id": "oryx2022_IRN1",
+      "number": "IRN1",
+      "name": "Foto da seleção",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN2",
+      "number": "IRN2",
+      "name": "Escudo da seleção",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN3",
+      "number": "IRN3",
+      "name": "Amir Abedzadeh",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN4",
+      "number": "IRN4",
+      "name": "Alireza Beiranvand",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN5",
+      "number": "IRN5",
+      "name": "Ehsan Hajsafi",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN6",
+      "number": "IRN6",
+      "name": "Majid Hosseini",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN7",
+      "number": "IRN7",
+      "name": "Hossein Kanaani",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN8",
+      "number": "IRN8",
+      "name": "Shoja Khalilzadeh",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN9",
+      "number": "IRN9",
+      "name": "Milad Mohammadi",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN10",
+      "number": "IRN10",
+      "name": "Sadegh Moharrami",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN11",
+      "number": "IRN11",
+      "name": "Omid Noorafkan",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN12",
+      "number": "IRN12",
+      "name": "Vahid Amiri",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN13",
+      "number": "IRN13",
+      "name": "Saeid Ezatolahi",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN14",
+      "number": "IRN14",
+      "name": "Ali Gholizadeh",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN15",
+      "number": "IRN15",
+      "name": "Alireza Jahanbakhsh",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN16",
+      "number": "IRN16",
+      "name": "Ahmad Nourollahi",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN17",
+      "number": "IRN17",
+      "name": "Karim Ansarifard",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN18",
+      "number": "IRN18",
+      "name": "Sardar Azmoun",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN19",
+      "number": "IRN19",
+      "name": "Saman Ghoddos",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_IRN20",
+      "number": "IRN20",
+      "name": "Mehdi Taremi",
+      "sectionId": "IRN"
+    },
+    {
+      "id": "oryx2022_USA1",
+      "number": "USA1",
+      "name": "Foto da seleção",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA2",
+      "number": "USA2",
+      "name": "Escudo da seleção",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA3",
+      "number": "USA3",
+      "name": "Matt Turner",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA4",
+      "number": "USA4",
+      "name": "Zack Steffen",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA5",
+      "number": "USA5",
+      "name": "Sergiño Dest",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA6",
+      "number": "USA6",
+      "name": "Aaron Long",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA7",
+      "number": "USA7",
+      "name": "Chris Richards",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA8",
+      "number": "USA8",
+      "name": "Antonee Robinson",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA9",
+      "number": "USA9",
+      "name": "DeAndre Yedlin",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA10",
+      "number": "USA10",
+      "name": "Walker Zimmerman",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA11",
+      "number": "USA11",
+      "name": "Brenden Aaronson",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA12",
+      "number": "USA12",
+      "name": "Kellyn Acosta",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA13",
+      "number": "USA13",
+      "name": "Tyler Adams",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA14",
+      "number": "USA14",
+      "name": "Weston McKennie",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA15",
+      "number": "USA15",
+      "name": "Yunus Musah",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA16",
+      "number": "USA16",
+      "name": "Jesús Ferreira",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA17",
+      "number": "USA17",
+      "name": "Ricardo Pepi",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA18",
+      "number": "USA18",
+      "name": "Christian Pulisic",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA19",
+      "number": "USA19",
+      "name": "Giovanni Reyna",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_USA20",
+      "number": "USA20",
+      "name": "Timothy Weah",
+      "sectionId": "USA"
+    },
+    {
+      "id": "oryx2022_WAL1",
+      "number": "WAL1",
+      "name": "Foto da seleção",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL2",
+      "number": "WAL2",
+      "name": "Escudo da seleção",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL3",
+      "number": "WAL3",
+      "name": "Danny Ward",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL4",
+      "number": "WAL4",
+      "name": "Wayne Hennessey",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL5",
+      "number": "WAL5",
+      "name": "Ethan Ampadu",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL6",
+      "number": "WAL6",
+      "name": "Ben Davies",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL7",
+      "number": "WAL7",
+      "name": "Chris Gunter",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL8",
+      "number": "WAL8",
+      "name": "Chris Mepham",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL9",
+      "number": "WAL9",
+      "name": "Connor Roberts",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL10",
+      "number": "WAL10",
+      "name": "Joe Rodon",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL11",
+      "number": "WAL11",
+      "name": "Neco Williams",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL12",
+      "number": "WAL12",
+      "name": "Joe Allen",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL13",
+      "number": "WAL13",
+      "name": "Joe Morrell",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL14",
+      "number": "WAL14",
+      "name": "Aaron Ramsey",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL15",
+      "number": "WAL15",
+      "name": "Jonathan Williams",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL16",
+      "number": "WAL16",
+      "name": "Harry Wilson",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL17",
+      "number": "WAL17",
+      "name": "Gareth Bale",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL18",
+      "number": "WAL18",
+      "name": "Daniel James",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL19",
+      "number": "WAL19",
+      "name": "Brennan Johnson",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_WAL20",
+      "number": "WAL20",
+      "name": "Kieffer Moore",
+      "sectionId": "WAL"
+    },
+    {
+      "id": "oryx2022_ARG1",
+      "number": "ARG1",
+      "name": "Foto da seleção",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG2",
+      "number": "ARG2",
+      "name": "Escudo da seleção",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG3",
+      "number": "ARG3",
+      "name": "Emiliano Martínez",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG4",
+      "number": "ARG4",
+      "name": "Franco Armani",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG5",
+      "number": "ARG5",
+      "name": "Marcos Acuña",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG6",
+      "number": "ARG6",
+      "name": "Nahuel Molina",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG7",
+      "number": "ARG7",
+      "name": "Nicolás Otamendi",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG8",
+      "number": "ARG8",
+      "name": "Germán Pezzella",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG9",
+      "number": "ARG9",
+      "name": "Cristian Romero",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG10",
+      "number": "ARG10",
+      "name": "Rodrigo De Paul",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG11",
+      "number": "ARG11",
+      "name": "Ángel Di María",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG12",
+      "number": "ARG12",
+      "name": "Giovani Lo Celso",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG13",
+      "number": "ARG13",
+      "name": "Leandro Paredes",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG14",
+      "number": "ARG14",
+      "name": "Guido Rodríguez",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG15",
+      "number": "ARG15",
+      "name": "Julián Álvarez",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG16",
+      "number": "ARG16",
+      "name": "Joaquín Correa",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG17",
+      "number": "ARG17",
+      "name": "Alejandro Gómez",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG18",
+      "number": "ARG18",
+      "name": "Nicolás González",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG19",
+      "number": "ARG19",
+      "name": "Lautaro Martínez",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_ARG20",
+      "number": "ARG20",
+      "name": "Lionel Messi",
+      "sectionId": "ARG"
+    },
+    {
+      "id": "oryx2022_KSA1",
+      "number": "KSA1",
+      "name": "Foto da seleção",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA2",
+      "number": "KSA2",
+      "name": "Escudo da seleção",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA3",
+      "number": "KSA3",
+      "name": "Mohammed Al-Owais",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA4",
+      "number": "KSA4",
+      "name": "Mohammed Al-Rubaie",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA5",
+      "number": "KSA5",
+      "name": "Abdulelah Al-Amri",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA6",
+      "number": "KSA6",
+      "name": "Ali Al-Boleahi",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA7",
+      "number": "KSA7",
+      "name": "Mohammed Al-Burayk",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA8",
+      "number": "KSA8",
+      "name": "Sultan Al-Ghannam",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA9",
+      "number": "KSA9",
+      "name": "Yasser Al-Shahrani",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA10",
+      "number": "KSA10",
+      "name": "Hassan Al-Tambakti",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA11",
+      "number": "KSA11",
+      "name": "Abdullah Madu",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA12",
+      "number": "KSA12",
+      "name": "Salman Al-Faraj",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA13",
+      "number": "KSA13",
+      "name": "Abdulelah Al-Malki",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA14",
+      "number": "KSA14",
+      "name": "Sami Al-Najei",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA15",
+      "number": "KSA15",
+      "name": "Hattan Bahebri",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA16",
+      "number": "KSA16",
+      "name": "Mohamed Kanno",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA17",
+      "number": "KSA17",
+      "name": "Abdullah Otayf",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA18",
+      "number": "KSA18",
+      "name": "Firas Al-Buraikan",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA19",
+      "number": "KSA19",
+      "name": "Salem Al-Dawsari",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_KSA20",
+      "number": "KSA20",
+      "name": "Khalid Al-Ghannam",
+      "sectionId": "KSA"
+    },
+    {
+      "id": "oryx2022_MEX1",
+      "number": "MEX1",
+      "name": "Foto da seleção",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX2",
+      "number": "MEX2",
+      "name": "Escudo da seleção",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX3",
+      "number": "MEX3",
+      "name": "Guillermo Ochoa",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX4",
+      "number": "MEX4",
+      "name": "Alfredo Talavera",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX5",
+      "number": "MEX5",
+      "name": "Néstor Araújo",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX6",
+      "number": "MEX6",
+      "name": "Jesús Gallardo",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX7",
+      "number": "MEX7",
+      "name": "César Montes",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX8",
+      "number": "MEX8",
+      "name": "Héctor Moreno",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX9",
+      "number": "MEX9",
+      "name": "Luis Romo",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX10",
+      "number": "MEX10",
+      "name": "Jorge Sánchez",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX11",
+      "number": "MEX11",
+      "name": "Edson Álvarez",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX12",
+      "number": "MEX12",
+      "name": "Jesús Manuel Corona",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX13",
+      "number": "MEX13",
+      "name": "Andrés Guardado",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX14",
+      "number": "MEX14",
+      "name": "Érick Gutiérrez",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX15",
+      "number": "MEX15",
+      "name": "Héctor Herrera",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX16",
+      "number": "MEX16",
+      "name": "Diego Lainez",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX17",
+      "number": "MEX17",
+      "name": "Carlos Rodríguez",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX18",
+      "number": "MEX18",
+      "name": "Rogelio Funes Mori",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX19",
+      "number": "MEX19",
+      "name": "Raúl Jiménez",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_MEX20",
+      "number": "MEX20",
+      "name": "Hirving Lozano",
+      "sectionId": "MEX"
+    },
+    {
+      "id": "oryx2022_POL1",
+      "number": "POL1",
+      "name": "Foto da seleção",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL2",
+      "number": "POL2",
+      "name": "Escudo da seleção",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL3",
+      "number": "POL3",
+      "name": "Wojciech Szczęsny",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL4",
+      "number": "POL4",
+      "name": "Łukasz Skorupski",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL5",
+      "number": "POL5",
+      "name": "Jan Bednarek",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL6",
+      "number": "POL6",
+      "name": "Bartosz Bereszyński",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL7",
+      "number": "POL7",
+      "name": "Matty Cash",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL8",
+      "number": "POL8",
+      "name": "Kamil Glik",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL9",
+      "number": "POL9",
+      "name": "Tymoteusz Puchacz",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL10",
+      "number": "POL10",
+      "name": "Maciej Rybus",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL11",
+      "number": "POL11",
+      "name": "Kamil Jóźwiak",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL12",
+      "number": "POL12",
+      "name": "Mateusz Klich",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL13",
+      "number": "POL13",
+      "name": "Grzegorz Krychowiak",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL14",
+      "number": "POL14",
+      "name": "Jakub Moder",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL15",
+      "number": "POL15",
+      "name": "Sebastian Szymański",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL16",
+      "number": "POL16",
+      "name": "Piotr Zieliński",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL17",
+      "number": "POL17",
+      "name": "Robert Lewandowski",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL18",
+      "number": "POL18",
+      "name": "Arkadiusz Milik",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL19",
+      "number": "POL19",
+      "name": "Krzysztof Piątek",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_POL20",
+      "number": "POL20",
+      "name": "Karol Świderski",
+      "sectionId": "POL"
+    },
+    {
+      "id": "oryx2022_FRA1",
+      "number": "FRA1",
+      "name": "Foto da seleção",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA2",
+      "number": "FRA2",
+      "name": "Escudo da seleção",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA3",
+      "number": "FRA3",
+      "name": "Hugo Lloris",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA4",
+      "number": "FRA4",
+      "name": "Mike Maignan",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA5",
+      "number": "FRA5",
+      "name": "Lucas Hernández",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA6",
+      "number": "FRA6",
+      "name": "Theo Hernández",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA7",
+      "number": "FRA7",
+      "name": "Presnel Kimpembe",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA8",
+      "number": "FRA8",
+      "name": "Jules Koundé",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA9",
+      "number": "FRA9",
+      "name": "Benjamin Pavard",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA10",
+      "number": "FRA10",
+      "name": "Raphaël Varane",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA11",
+      "number": "FRA11",
+      "name": "N’Golo Kanté",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA12",
+      "number": "FRA12",
+      "name": "Paul Pogba",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA13",
+      "number": "FRA13",
+      "name": "Adrien Rabiot",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA14",
+      "number": "FRA14",
+      "name": "Aurélien Tchouaméni",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA15",
+      "number": "FRA15",
+      "name": "Wissam Ben Yedder",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA16",
+      "number": "FRA16",
+      "name": "Karim Benzema",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA17",
+      "number": "FRA17",
+      "name": "Kingsley Coman",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA18",
+      "number": "FRA18",
+      "name": "Antoine Griezmann",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA19",
+      "number": "FRA19",
+      "name": "Kylian Mbappé",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_FRA20",
+      "number": "FRA20",
+      "name": "Christopher Nkunku",
+      "sectionId": "FRA"
+    },
+    {
+      "id": "oryx2022_AUS1",
+      "number": "AUS1",
+      "name": "Foto da seleção",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS2",
+      "number": "AUS2",
+      "name": "Escudo da seleção",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS3",
+      "number": "AUS3",
+      "name": "Mathew Ryan",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS4",
+      "number": "AUS4",
+      "name": "Andrew Redmayne",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS5",
+      "number": "AUS5",
+      "name": "Aziz Behich",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS6",
+      "number": "AUS6",
+      "name": "Miloš Degenek",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS7",
+      "number": "AUS7",
+      "name": "Rhyan Grant",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS8",
+      "number": "AUS8",
+      "name": "Joel King",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS9",
+      "number": "AUS9",
+      "name": "Trent Sainsbury",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS10",
+      "number": "AUS10",
+      "name": "Harry Souttar",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS11",
+      "number": "AUS11",
+      "name": "Ajdin Hrustić",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS12",
+      "number": "AUS12",
+      "name": "Jackson Irvine",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS13",
+      "number": "AUS13",
+      "name": "James Jeggo",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS14",
+      "number": "AUS14",
+      "name": "Awer Mabil",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS15",
+      "number": "AUS15",
+      "name": "Aaron Mooy",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS16",
+      "number": "AUS16",
+      "name": "Martin Boyle",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS17",
+      "number": "AUS17",
+      "name": "Mitchell Duke",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS18",
+      "number": "AUS18",
+      "name": "Craig Goodwin",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS19",
+      "number": "AUS19",
+      "name": "Mathew Leckie",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_AUS20",
+      "number": "AUS20",
+      "name": "Adam Taggart",
+      "sectionId": "AUS"
+    },
+    {
+      "id": "oryx2022_DEN1",
+      "number": "DEN1",
+      "name": "Foto da seleção",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN2",
+      "number": "DEN2",
+      "name": "Escudo da seleção",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN3",
+      "number": "DEN3",
+      "name": "Kasper Schmeichel",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN4",
+      "number": "DEN4",
+      "name": "Frederik Rønnow",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN5",
+      "number": "DEN5",
+      "name": "Andreas Christensen",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN6",
+      "number": "DEN6",
+      "name": "Simon Kjær",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN7",
+      "number": "DEN7",
+      "name": "Joakim Mæhle",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN8",
+      "number": "DEN8",
+      "name": "Jens Stryger Larsen",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN9",
+      "number": "DEN9",
+      "name": "Jannik Vestergaard",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN10",
+      "number": "DEN10",
+      "name": "Mikkel Damsgaard",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN11",
+      "number": "DEN11",
+      "name": "Thomas Delaney",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN12",
+      "number": "DEN12",
+      "name": "Christian Eriksen",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN13",
+      "number": "DEN13",
+      "name": "Pierre Emile Højbjerg",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN14",
+      "number": "DEN14",
+      "name": "Christian Nørgaard",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN15",
+      "number": "DEN15",
+      "name": "Daniel Wass",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN16",
+      "number": "DEN16",
+      "name": "Martin Braithwaite",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN17",
+      "number": "DEN17",
+      "name": "Kasper Dolberg",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN18",
+      "number": "DEN18",
+      "name": "Yussuf Poulsen",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN19",
+      "number": "DEN19",
+      "name": "Andreas Skov Olsen",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_DEN20",
+      "number": "DEN20",
+      "name": "Jonas Wind",
+      "sectionId": "DEN"
+    },
+    {
+      "id": "oryx2022_TUN1",
+      "number": "TUN1",
+      "name": "Foto da seleção",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN2",
+      "number": "TUN2",
+      "name": "Escudo da seleção",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN3",
+      "number": "TUN3",
+      "name": "Bechir Ben Saïd",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN4",
+      "number": "TUN4",
+      "name": "Farouk Ben Mustapha",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN5",
+      "number": "TUN5",
+      "name": "Dylan Bronn",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN6",
+      "number": "TUN6",
+      "name": "Mohamed Dräger",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN7",
+      "number": "TUN7",
+      "name": "Bilel Ifa",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN8",
+      "number": "TUN8",
+      "name": "Ali Maâloul",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN9",
+      "number": "TUN9",
+      "name": "Hamza Mathlouthi",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN10",
+      "number": "TUN10",
+      "name": "Yassine Meriah",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN11",
+      "number": "TUN11",
+      "name": "Montassar Talbi",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN12",
+      "number": "TUN12",
+      "name": "Mohamed Ali Ben Romdhane",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN13",
+      "number": "TUN13",
+      "name": "Wahbi Khazri",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN14",
+      "number": "TUN14",
+      "name": "Aïssa Laïdouni",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN15",
+      "number": "TUN15",
+      "name": "Ferjani Sassi",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN16",
+      "number": "TUN16",
+      "name": "Ellyes Skhiri",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN17",
+      "number": "TUN17",
+      "name": "Anis Slimane",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN18",
+      "number": "TUN18",
+      "name": "Seifeddine Jaziri",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN19",
+      "number": "TUN19",
+      "name": "Youssef Msakni",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_TUN20",
+      "number": "TUN20",
+      "name": "Naïm Sliti",
+      "sectionId": "TUN"
+    },
+    {
+      "id": "oryx2022_ESP1",
+      "number": "ESP1",
+      "name": "Foto da seleção",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP2",
+      "number": "ESP2",
+      "name": "Escudo da seleção",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP3",
+      "number": "ESP3",
+      "name": "Unai Simón",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP4",
+      "number": "ESP4",
+      "name": "Robert Sánchez",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP5",
+      "number": "ESP5",
+      "name": "César Azpilicueta",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP6",
+      "number": "ESP6",
+      "name": "Eric García",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP7",
+      "number": "ESP7",
+      "name": "Jordi Alba",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP8",
+      "number": "ESP8",
+      "name": "Aymeric Laporte",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP9",
+      "number": "ESP9",
+      "name": "Pau Torres",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP10",
+      "number": "ESP10",
+      "name": "Gavi",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP11",
+      "number": "ESP11",
+      "name": "Koke",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP12",
+      "number": "ESP12",
+      "name": "Marcos Llorente",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP13",
+      "number": "ESP13",
+      "name": "Pedri",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP14",
+      "number": "ESP14",
+      "name": "Rodri",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP15",
+      "number": "ESP15",
+      "name": "Sergio Busquets",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP16",
+      "number": "ESP16",
+      "name": "Dani Olmo",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP17",
+      "number": "ESP17",
+      "name": "Ansu Fati",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP18",
+      "number": "ESP18",
+      "name": "Ferran Torres",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP19",
+      "number": "ESP19",
+      "name": "Álvaro Morata",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_ESP20",
+      "number": "ESP20",
+      "name": "Pablo Sarabia",
+      "sectionId": "ESP"
+    },
+    {
+      "id": "oryx2022_CRC1",
+      "number": "CRC1",
+      "name": "Foto da seleção",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC2",
+      "number": "CRC2",
+      "name": "Escudo da seleção",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC3",
+      "number": "CRC3",
+      "name": "Keylor Navas",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC4",
+      "number": "CRC4",
+      "name": "Leonel Moreira",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC5",
+      "number": "CRC5",
+      "name": "Ricardo Blanco",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC6",
+      "number": "CRC6",
+      "name": "Francisco Calvo",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC7",
+      "number": "CRC7",
+      "name": "Óscar Duarte",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC8",
+      "number": "CRC8",
+      "name": "Keysher Fuller",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC9",
+      "number": "CRC9",
+      "name": "Bryan Oviedo",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC10",
+      "number": "CRC10",
+      "name": "Juan Pablo Vargas",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC11",
+      "number": "CRC11",
+      "name": "Kendall Waston",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC12",
+      "number": "CRC12",
+      "name": "Celso Borges",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC13",
+      "number": "CRC13",
+      "name": "Orlando Galo",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC14",
+      "number": "CRC14",
+      "name": "Bryan Ruiz",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC15",
+      "number": "CRC15",
+      "name": "Yeltsin Tejeda",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC16",
+      "number": "CRC16",
+      "name": "Jewison Bennette",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC17",
+      "number": "CRC17",
+      "name": "Joel Campbell",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC18",
+      "number": "CRC18",
+      "name": "Anthony Contreras",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC19",
+      "number": "CRC19",
+      "name": "Gerson Torres",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_CRC20",
+      "number": "CRC20",
+      "name": "Johan Venegas",
+      "sectionId": "CRC"
+    },
+    {
+      "id": "oryx2022_GER1",
+      "number": "GER1",
+      "name": "Foto da seleção",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER2",
+      "number": "GER2",
+      "name": "Escudo da seleção",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER3",
+      "number": "GER3",
+      "name": "Manuel Neuer",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER4",
+      "number": "GER4",
+      "name": "Marc-André ter Stegen",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER5",
+      "number": "GER5",
+      "name": "Matthias Ginter",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER6",
+      "number": "GER6",
+      "name": "Robin Gosens",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER7",
+      "number": "GER7",
+      "name": "Thilo Kehrer",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER8",
+      "number": "GER8",
+      "name": "David Raum",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER9",
+      "number": "GER9",
+      "name": "Antonio Rüdiger",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER10",
+      "number": "GER10",
+      "name": "Niklas Süle",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER11",
+      "number": "GER11",
+      "name": "Leon Goretzka",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER12",
+      "number": "GER12",
+      "name": "İlkay Gündoğan",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER13",
+      "number": "GER13",
+      "name": "Kai Havertz",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER14",
+      "number": "GER14",
+      "name": "Jonas Hofmann",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER15",
+      "number": "GER15",
+      "name": "Joshua Kimmich",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER16",
+      "number": "GER16",
+      "name": "Serge Gnabry",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER17",
+      "number": "GER17",
+      "name": "Thomas Müller",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER18",
+      "number": "GER18",
+      "name": "Marco Reus",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER19",
+      "number": "GER19",
+      "name": "Leroy Sané",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_GER20",
+      "number": "GER20",
+      "name": "Timo Werner",
+      "sectionId": "GER"
+    },
+    {
+      "id": "oryx2022_JPN1",
+      "number": "JPN1",
+      "name": "Foto da seleção",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN2",
+      "number": "JPN2",
+      "name": "Escudo da seleção",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN3",
+      "number": "JPN3",
+      "name": "Shuichi Gonda",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN4",
+      "number": "JPN4",
+      "name": "Eiji Kawashima",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN5",
+      "number": "JPN5",
+      "name": "Yuto Nagatomo",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN6",
+      "number": "JPN6",
+      "name": "Yuta Nakayama",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN7",
+      "number": "JPN7",
+      "name": "Takehiro Tomiyasu",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN8",
+      "number": "JPN8",
+      "name": "Miki Yamane",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN9",
+      "number": "JPN9",
+      "name": "Maya Yoshida",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN10",
+      "number": "JPN10",
+      "name": "Wataru Endo",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN11",
+      "number": "JPN11",
+      "name": "Genki Haraguchi",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN12",
+      "number": "JPN12",
+      "name": "Hidemasa Morita",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN13",
+      "number": "JPN13",
+      "name": "Gaku Shibasaki",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN14",
+      "number": "JPN14",
+      "name": "Ao Tanaka",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN15",
+      "number": "JPN15",
+      "name": "Takuma Asano",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN16",
+      "number": "JPN16",
+      "name": "Kyogo Furuhashi",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN17",
+      "number": "JPN17",
+      "name": "Junya Ito",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN18",
+      "number": "JPN18",
+      "name": "Takumi Minamino",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN19",
+      "number": "JPN19",
+      "name": "Kaoru Mitoma",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_JPN20",
+      "number": "JPN20",
+      "name": "Yuya Osako",
+      "sectionId": "JPN"
+    },
+    {
+      "id": "oryx2022_BEL1",
+      "number": "BEL1",
+      "name": "Foto da seleção",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL2",
+      "number": "BEL2",
+      "name": "Escudo da seleção",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL3",
+      "number": "BEL3",
+      "name": "Thibaut Courtois",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL4",
+      "number": "BEL4",
+      "name": "Simon Mignolet",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL5",
+      "number": "BEL5",
+      "name": "Toby Alderweireld",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL6",
+      "number": "BEL6",
+      "name": "Timothy Castagne",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL7",
+      "number": "BEL7",
+      "name": "Jason Denayer",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL8",
+      "number": "BEL8",
+      "name": "Thomas Meunier",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL9",
+      "number": "BEL9",
+      "name": "Jan Vertonghen",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL10",
+      "number": "BEL10",
+      "name": "Yannick Carrasco",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL11",
+      "number": "BEL11",
+      "name": "Kevin De Bruyne",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL12",
+      "number": "BEL12",
+      "name": "Charles De Ketelaere",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL13",
+      "number": "BEL13",
+      "name": "Thorgan Hazard",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL14",
+      "number": "BEL14",
+      "name": "Youri Tielemans",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL15",
+      "number": "BEL15",
+      "name": "Hans Vanaken",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL16",
+      "number": "BEL16",
+      "name": "Axel Witsel",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL17",
+      "number": "BEL17",
+      "name": "Jérémy Doku",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL18",
+      "number": "BEL18",
+      "name": "Eden Hazard",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL19",
+      "number": "BEL19",
+      "name": "Romelu Lukaku",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_BEL20",
+      "number": "BEL20",
+      "name": "Dries Mertens",
+      "sectionId": "BEL"
+    },
+    {
+      "id": "oryx2022_CAN1",
+      "number": "CAN1",
+      "name": "Foto da seleção",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN2",
+      "number": "CAN2",
+      "name": "Escudo da seleção",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN3",
+      "number": "CAN3",
+      "name": "Milan Borjan",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN4",
+      "number": "CAN4",
+      "name": "Maxime Crépeau",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN5",
+      "number": "CAN5",
+      "name": "Samuel Adekugbe",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN6",
+      "number": "CAN6",
+      "name": "Doneil Henry",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN7",
+      "number": "CAN7",
+      "name": "Alistair Johnston",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN8",
+      "number": "CAN8",
+      "name": "Richie Laryea",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN9",
+      "number": "CAN9",
+      "name": "Kamal Miller",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN10",
+      "number": "CAN10",
+      "name": "Steven Vitória",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN11",
+      "number": "CAN11",
+      "name": "Tajon Buchanan",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN12",
+      "number": "CAN12",
+      "name": "Alphonso Davies",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN13",
+      "number": "CAN13",
+      "name": "Stephen Eustáquio",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN14",
+      "number": "CAN14",
+      "name": "Atiba Hutchinson",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN15",
+      "number": "CAN15",
+      "name": "Mark-Anthony Kaye",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN16",
+      "number": "CAN16",
+      "name": "Jonathan Osorio",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN17",
+      "number": "CAN17",
+      "name": "Samuel Piette",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN18",
+      "number": "CAN18",
+      "name": "Jonathan David",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN19",
+      "number": "CAN19",
+      "name": "David Junior Hoilett",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_CAN20",
+      "number": "CAN20",
+      "name": "Cyle Larin",
+      "sectionId": "CAN"
+    },
+    {
+      "id": "oryx2022_MAR1",
+      "number": "MAR1",
+      "name": "Foto da seleção",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR2",
+      "number": "MAR2",
+      "name": "Escudo da seleção",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR3",
+      "number": "MAR3",
+      "name": "Yassine Bounou",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR4",
+      "number": "MAR4",
+      "name": "Munir Mohamedi",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR5",
+      "number": "MAR5",
+      "name": "Nayef Aguerd",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR6",
+      "number": "MAR6",
+      "name": "Achraf Hakimi",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR7",
+      "number": "MAR7",
+      "name": "Adam Masina",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR8",
+      "number": "MAR8",
+      "name": "Samy Mmaee",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR9",
+      "number": "MAR9",
+      "name": "Romain Saïss",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR10",
+      "number": "MAR10",
+      "name": "Selim Amallah",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR11",
+      "number": "MAR11",
+      "name": "Sofyan Amrabat",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR12",
+      "number": "MAR12",
+      "name": "Aymen Barkok",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR13",
+      "number": "MAR13",
+      "name": "Ilias Chair",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR14",
+      "number": "MAR14",
+      "name": "Imrân Louza",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR15",
+      "number": "MAR15",
+      "name": "Sofiane Boufal",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR16",
+      "number": "MAR16",
+      "name": "Ayoub El Kaabi",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR17",
+      "number": "MAR17",
+      "name": "Youssef En-Nesyri",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR18",
+      "number": "MAR18",
+      "name": "Ryan Mmaee",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR19",
+      "number": "MAR19",
+      "name": "Munir",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_MAR20",
+      "number": "MAR20",
+      "name": "Tarik Tissoudali",
+      "sectionId": "MAR"
+    },
+    {
+      "id": "oryx2022_CRO1",
+      "number": "CRO1",
+      "name": "Foto da seleção",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO2",
+      "number": "CRO2",
+      "name": "Escudo da seleção",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO3",
+      "number": "CRO3",
+      "name": "Dominik Livaković",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO4",
+      "number": "CRO4",
+      "name": "Ivica Ivušić",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO5",
+      "number": "CRO5",
+      "name": "Duje Ćaleta-Car",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO6",
+      "number": "CRO6",
+      "name": "Joško Gvardiol",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO7",
+      "number": "CRO7",
+      "name": "Josip Juranović",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO8",
+      "number": "CRO8",
+      "name": "Dejan Lovren",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO9",
+      "number": "CRO9",
+      "name": "Borna Sosa",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO10",
+      "number": "CRO10",
+      "name": "Domagoj Vida",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO11",
+      "number": "CRO11",
+      "name": "Marcelo Brozović",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO12",
+      "number": "CRO12",
+      "name": "Mateo Kovačić",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO13",
+      "number": "CRO13",
+      "name": "Luka Modrić",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO14",
+      "number": "CRO14",
+      "name": "Mario Pašalić",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO15",
+      "number": "CRO15",
+      "name": "Ivan Perišić",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO16",
+      "number": "CRO16",
+      "name": "Nikola Vlašić",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO17",
+      "number": "CRO17",
+      "name": "Josip Brekalo",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO18",
+      "number": "CRO18",
+      "name": "Andrej Kramarić",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO19",
+      "number": "CRO19",
+      "name": "Marko Livaja",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_CRO20",
+      "number": "CRO20",
+      "name": "Mislav Oršić",
+      "sectionId": "CRO"
+    },
+    {
+      "id": "oryx2022_BRA1",
+      "number": "BRA1",
+      "name": "Foto da seleção",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA2",
+      "number": "BRA2",
+      "name": "Escudo da seleção",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA3",
+      "number": "BRA3",
+      "name": "Alisson",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA4",
+      "number": "BRA4",
+      "name": "Ederson",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA5",
+      "number": "BRA5",
+      "name": "Alex Sandro",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA6",
+      "number": "BRA6",
+      "name": "Danilo",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA7",
+      "number": "BRA7",
+      "name": "Éder Militão",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA8",
+      "number": "BRA8",
+      "name": "Marquinhos",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA9",
+      "number": "BRA9",
+      "name": "Thiago Silva",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA10",
+      "number": "BRA10",
+      "name": "Casemiro",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA11",
+      "number": "BRA11",
+      "name": "Philippe Coutinho",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA12",
+      "number": "BRA12",
+      "name": "Fabinho",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA13",
+      "number": "BRA13",
+      "name": "Fred",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA14",
+      "number": "BRA14",
+      "name": "Lucas Paquetá",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA15",
+      "number": "BRA15",
+      "name": "Antony",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA16",
+      "number": "BRA16",
+      "name": "Gabriel Jesus",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA17",
+      "number": "BRA17",
+      "name": "Neymar Jr",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA18",
+      "number": "BRA18",
+      "name": "Raphinha",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA19",
+      "number": "BRA19",
+      "name": "Richarlison",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_BRA20",
+      "number": "BRA20",
+      "name": "Vinícius Jr",
+      "sectionId": "BRA"
+    },
+    {
+      "id": "oryx2022_SRB1",
+      "number": "SRB1",
+      "name": "Foto da seleção",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB2",
+      "number": "SRB2",
+      "name": "Escudo da seleção",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB3",
+      "number": "SRB3",
+      "name": "Predrag Rajković",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB4",
+      "number": "SRB4",
+      "name": "Vanja Milinković-Savić",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB5",
+      "number": "SRB5",
+      "name": "Nikola Milenković",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB6",
+      "number": "SRB6",
+      "name": "Strahinja Pavlović",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB7",
+      "number": "SRB7",
+      "name": "Miloš Veljković",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB8",
+      "number": "SRB8",
+      "name": "Filip Đuričić",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB9",
+      "number": "SRB9",
+      "name": "Nemanja Gudelj",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB10",
+      "number": "SRB10",
+      "name": "Filip Kostić",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB11",
+      "number": "SRB11",
+      "name": "Darko Lazović",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB12",
+      "number": "SRB12",
+      "name": "Saša Lukić",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB13",
+      "number": "SRB13",
+      "name": "Nemanja Maksimović",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB14",
+      "number": "SRB14",
+      "name": "Sergej Milinković-Savić",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB15",
+      "number": "SRB15",
+      "name": "Nemanja Radonjić",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB16",
+      "number": "SRB16",
+      "name": "Andrija Živković",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB17",
+      "number": "SRB17",
+      "name": "Luka Jović",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB18",
+      "number": "SRB18",
+      "name": "Aleksandar Mitrović",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB19",
+      "number": "SRB19",
+      "name": "Dušan Tadić",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SRB20",
+      "number": "SRB20",
+      "name": "Dušan Vlahović",
+      "sectionId": "SRB"
+    },
+    {
+      "id": "oryx2022_SUI1",
+      "number": "SUI1",
+      "name": "Foto da seleção",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI2",
+      "number": "SUI2",
+      "name": "Escudo da seleção",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI3",
+      "number": "SUI3",
+      "name": "Yann Sommer",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI4",
+      "number": "SUI4",
+      "name": "Gregor Kobel",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI5",
+      "number": "SUI5",
+      "name": "Manuel Akanji",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI6",
+      "number": "SUI6",
+      "name": "Nico Elvedi",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI7",
+      "number": "SUI7",
+      "name": "Kevin Mbabu",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI8",
+      "number": "SUI8",
+      "name": "Ricardo Rodríguez",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI9",
+      "number": "SUI9",
+      "name": "Fabian Schär",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI10",
+      "number": "SUI10",
+      "name": "Silvan Widmer",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI11",
+      "number": "SUI11",
+      "name": "Remo Freuler",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI12",
+      "number": "SUI12",
+      "name": "Xherdan Shaqiri",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI13",
+      "number": "SUI13",
+      "name": "Djibril Sow",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI14",
+      "number": "SUI14",
+      "name": "Granit Xhaka",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI15",
+      "number": "SUI15",
+      "name": "Denis Zakaria",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI16",
+      "number": "SUI16",
+      "name": "Steven Zuber",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI17",
+      "number": "SUI17",
+      "name": "Breel Embolo",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI18",
+      "number": "SUI18",
+      "name": "Noah Okafor",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI19",
+      "number": "SUI19",
+      "name": "Haris Seferović",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_SUI20",
+      "number": "SUI20",
+      "name": "Ruben Vargas",
+      "sectionId": "SUI"
+    },
+    {
+      "id": "oryx2022_CMR1",
+      "number": "CMR1",
+      "name": "Foto da seleção",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR2",
+      "number": "CMR2",
+      "name": "Escudo da seleção",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR3",
+      "number": "CMR3",
+      "name": "André Onana",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR4",
+      "number": "CMR4",
+      "name": "Devis Epassy",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR5",
+      "number": "CMR5",
+      "name": "Jean-Charles Castelletto",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR6",
+      "number": "CMR6",
+      "name": "Collins Fai",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR7",
+      "number": "CMR7",
+      "name": "Olivier Mbaizo",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR8",
+      "number": "CMR8",
+      "name": "Harold Moukoudi",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR9",
+      "number": "CMR9",
+      "name": "Michael Ngadeu",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR10",
+      "number": "CMR10",
+      "name": "Nouhou",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR11",
+      "number": "CMR11",
+      "name": "Martin Hongla",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR12",
+      "number": "CMR12",
+      "name": "Pierre Kunde",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR13",
+      "number": "CMR13",
+      "name": "James Léa Siliki",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR14",
+      "number": "CMR14",
+      "name": "Samuel Oum Gouet",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR15",
+      "number": "CMR15",
+      "name": "André-Frank Zambo Anguissa",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR16",
+      "number": "CMR16",
+      "name": "Vincent Aboubakar",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR17",
+      "number": "CMR17",
+      "name": "Stéphane Bahoken",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR18",
+      "number": "CMR18",
+      "name": "Eric Maxim Choupo-Moting",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR19",
+      "number": "CMR19",
+      "name": "Nicolas Moumi Ngamaleu",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_CMR20",
+      "number": "CMR20",
+      "name": "Karl Toko Ekambi",
+      "sectionId": "CMR"
+    },
+    {
+      "id": "oryx2022_POR1",
+      "number": "POR1",
+      "name": "Foto da seleção",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR2",
+      "number": "POR2",
+      "name": "Escudo da seleção",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR3",
+      "number": "POR3",
+      "name": "Diogo Costa",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR4",
+      "number": "POR4",
+      "name": "Rui Patrício",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR5",
+      "number": "POR5",
+      "name": "João Cancelo",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR6",
+      "number": "POR6",
+      "name": "José Fonte",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR7",
+      "number": "POR7",
+      "name": "Nuno Mendes",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR8",
+      "number": "POR8",
+      "name": "Pepe",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR9",
+      "number": "POR9",
+      "name": "Raphaël Guerreiro",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR10",
+      "number": "POR10",
+      "name": "Rúben Dias",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR11",
+      "number": "POR11",
+      "name": "Bernardo Silva",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR12",
+      "number": "POR12",
+      "name": "Bruno Fernandes",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR13",
+      "number": "POR13",
+      "name": "Danilo Pereira",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR14",
+      "number": "POR14",
+      "name": "João Moutinho",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR15",
+      "number": "POR15",
+      "name": "Renato Sanches",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR16",
+      "number": "POR16",
+      "name": "Rúben Neves",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR17",
+      "number": "POR17",
+      "name": "André Silva",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR18",
+      "number": "POR18",
+      "name": "Cristiano Ronaldo",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR19",
+      "number": "POR19",
+      "name": "Diogo Jota",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_POR20",
+      "number": "POR20",
+      "name": "Gonçalo Guedes",
+      "sectionId": "POR"
+    },
+    {
+      "id": "oryx2022_GHA1",
+      "number": "GHA1",
+      "name": "Foto da seleção",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA2",
+      "number": "GHA2",
+      "name": "Escudo da seleção",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA3",
+      "number": "GHA3",
+      "name": "Joe Wollacott",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA4",
+      "number": "GHA4",
+      "name": "Richard Ofori",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA5",
+      "number": "GHA5",
+      "name": "Daniel Amartey",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA6",
+      "number": "GHA6",
+      "name": "Abdul-Rahman Baba",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA7",
+      "number": "GHA7",
+      "name": "Alexander Djiku",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA8",
+      "number": "GHA8",
+      "name": "Gideon Mensah",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA9",
+      "number": "GHA9",
+      "name": "Jonathan Mensah",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA10",
+      "number": "GHA10",
+      "name": "Andy Yiadom",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA11",
+      "number": "GHA11",
+      "name": "Iddrisu Baba",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA12",
+      "number": "GHA12",
+      "name": "Mohammed Kudus",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA13",
+      "number": "GHA13",
+      "name": "Daniel-Kofi Kyereh",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA14",
+      "number": "GHA14",
+      "name": "Thomas Partey",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA15",
+      "number": "GHA15",
+      "name": "Mubarak Wakaso",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA16",
+      "number": "GHA16",
+      "name": "Felix Afena-Gyan",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA17",
+      "number": "GHA17",
+      "name": "André Ayew",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA18",
+      "number": "GHA18",
+      "name": "Jordan Ayew",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA19",
+      "number": "GHA19",
+      "name": "Issahaku Abdul Fatawu",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_GHA20",
+      "number": "GHA20",
+      "name": "Kamaldeen Sulemana",
+      "sectionId": "GHA"
+    },
+    {
+      "id": "oryx2022_URU1",
+      "number": "URU1",
+      "name": "Foto da seleção",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU2",
+      "number": "URU2",
+      "name": "Escudo da seleção",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU3",
+      "number": "URU3",
+      "name": "Fernando Muslera",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU4",
+      "number": "URU4",
+      "name": "Sergio Rochet",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU5",
+      "number": "URU5",
+      "name": "Ronald Araújo",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU6",
+      "number": "URU6",
+      "name": "Martín Cáceres",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU7",
+      "number": "URU7",
+      "name": "José María Giménez",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU8",
+      "number": "URU8",
+      "name": "Diego Godín",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU9",
+      "number": "URU9",
+      "name": "Mathías Olivera",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU10",
+      "number": "URU10",
+      "name": "Matías Viña",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU11",
+      "number": "URU11",
+      "name": "Rodrigo Bentancur",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU12",
+      "number": "URU12",
+      "name": "Giorgian De Arrascaeta",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU13",
+      "number": "URU13",
+      "name": "Nicolás De La Cruz",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU14",
+      "number": "URU14",
+      "name": "Lucas Torreira",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU15",
+      "number": "URU15",
+      "name": "Federico Valverde",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU16",
+      "number": "URU16",
+      "name": "Matías Vecino",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU17",
+      "number": "URU17",
+      "name": "Edinson Cavani",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU18",
+      "number": "URU18",
+      "name": "Darwin Núñez",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU19",
+      "number": "URU19",
+      "name": "Facundo Pellistri",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_URU20",
+      "number": "URU20",
+      "name": "Luis Suárez",
+      "sectionId": "URU"
+    },
+    {
+      "id": "oryx2022_KOR1",
+      "number": "KOR1",
+      "name": "Foto da seleção",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR2",
+      "number": "KOR2",
+      "name": "Escudo da seleção",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR3",
+      "number": "KOR3",
+      "name": "Seung-gyu Kim",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR4",
+      "number": "KOR4",
+      "name": "Hyeon-woo Jo",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR5",
+      "number": "KOR5",
+      "name": "Chul Hong",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR6",
+      "number": "KOR6",
+      "name": "Tae-hwan Kim",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR7",
+      "number": "KOR7",
+      "name": "Min-jae Kim",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR8",
+      "number": "KOR8",
+      "name": "Young-gwon Kim",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR9",
+      "number": "KOR9",
+      "name": "Jin-su Kim",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR10",
+      "number": "KOR10",
+      "name": "Yong Lee",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR11",
+      "number": "KOR11",
+      "name": "In-beom Hwang",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR12",
+      "number": "KOR12",
+      "name": "Woo-young Jung",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR13",
+      "number": "KOR13",
+      "name": "Jae-sung Lee",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR14",
+      "number": "KOR14",
+      "name": "Seung-ho Paik",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR15",
+      "number": "KOR15",
+      "name": "Gue-sung Cho",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR16",
+      "number": "KOR16",
+      "name": "Hee-chan Hwang",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR17",
+      "number": "KOR17",
+      "name": "Ui-jo Hwang",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR18",
+      "number": "KOR18",
+      "name": "Chang-hoon Kwon",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR19",
+      "number": "KOR19",
+      "name": "Heung-min Son",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_KOR20",
+      "number": "KOR20",
+      "name": "Min-kyu Song",
+      "sectionId": "KOR"
+    },
+    {
+      "id": "oryx2022_FWC19",
+      "number": "FWC19",
+      "name": "Uruguai — 1930",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC20",
+      "number": "FWC20",
+      "name": "Itália — 1938",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC21",
+      "number": "FWC21",
+      "name": "Brasil — 1958",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC22",
+      "number": "FWC22",
+      "name": "Inglaterra — 1966",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC23",
+      "number": "FWC23",
+      "name": "Brasil — 1970",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC24",
+      "number": "FWC24",
+      "name": "Argentina — 1978",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC25",
+      "number": "FWC25",
+      "name": "Itália — 1982",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC26",
+      "number": "FWC26",
+      "name": "Alemanha — 1990",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC27",
+      "number": "FWC27",
+      "name": "França — 1998",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC28",
+      "number": "FWC28",
+      "name": "Espanha — 2010",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_FWC29",
+      "number": "FWC29",
+      "name": "França — 2018",
+      "sectionId": "HISTORY"
+    },
+    {
+      "id": "oryx2022_QAT15x",
+      "number": "QAT15x",
+      "name": "Ismaeel Mohammad",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_ECU6x",
+      "number": "ECU6x",
+      "name": "Jackson Porozo",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_SEN5x",
+      "number": "SEN5x",
+      "name": "Youssouf Sabaly",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_SEN9x",
+      "number": "SEN9x",
+      "name": "Fodé Ballo-Touré",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_SEN10x",
+      "number": "SEN10x",
+      "name": "Pathé Ciss",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_NED4x",
+      "number": "NED4x",
+      "name": "Remko Pasveer",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_NED12x",
+      "number": "NED12x",
+      "name": "Marten De Roon",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_NED15x",
+      "number": "NED15x",
+      "name": "Kenneth Taylor",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_NED17x",
+      "number": "NED17x",
+      "name": "Vincent Janssen",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_NED20x",
+      "number": "NED20x",
+      "name": "Wout Weghorst",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_IRN11x",
+      "number": "IRN11x",
+      "name": "Morteza Pouraliganji",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_USA4x",
+      "number": "USA4x",
+      "name": "Sean Johnson",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_USA7x",
+      "number": "USA7x",
+      "name": "Cameron Carter-Vickers",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_USA17x",
+      "number": "USA17x",
+      "name": "Josh Sargent",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_ARG12x",
+      "number": "ARG12x",
+      "name": "Paulo Dybala",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_KSA20x",
+      "number": "KSA20x",
+      "name": "Haitham Asiri",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MEX12x",
+      "number": "MEX12x",
+      "name": "Orbelin Pineda",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MEX16x",
+      "number": "MEX16x",
+      "name": "Alexis Vega",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POL9x",
+      "number": "POL9x",
+      "name": "Jakub Kiwior",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POL10x",
+      "number": "POL10x",
+      "name": "Nicola Zalewski",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POL11x",
+      "number": "POL11x",
+      "name": "Przemyslaw Frankowski",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POL12x",
+      "number": "POL12x",
+      "name": "Jakub Kamiński",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POL14x",
+      "number": "POL14x",
+      "name": "Szymon Zurkowski",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_FRA4x",
+      "number": "FRA4x",
+      "name": "Steve Mandanda",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_FRA7x",
+      "number": "FRA7x",
+      "name": "William Saliba",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_FRA11x",
+      "number": "FRA11x",
+      "name": "Matteo Guendouzi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_FRA12x",
+      "number": "FRA12x",
+      "name": "Eduardo Camavinga",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_FRA15x",
+      "number": "FRA15x",
+      "name": "Olivier Giroud",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_FRA20x",
+      "number": "FRA20x",
+      "name": "Ousmane Dembele",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_AUS7x",
+      "number": "AUS7x",
+      "name": "Thomas Deng",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_AUS9x",
+      "number": "AUS9x",
+      "name": "Bailey Wright",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_AUS13x",
+      "number": "AUS13x",
+      "name": "Riley McGree",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_AUS20x",
+      "number": "AUS20x",
+      "name": "Jamie MacLaren",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_DEN9x",
+      "number": "DEN9x",
+      "name": "Joachim Andersen",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_TUN4x",
+      "number": "TUN4x",
+      "name": "Aymen Dahmen",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_TUN9x",
+      "number": "TUN9x",
+      "name": "Nader Ghandri",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CRC4x",
+      "number": "CRC4x",
+      "name": "Carlos Martinez",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CRC5x",
+      "number": "CRC5x",
+      "name": "Daniel Chacon",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CRC13x",
+      "number": "CRC13x",
+      "name": "Brandon Aguilera",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GER6x",
+      "number": "GER6x",
+      "name": "Nico Schlotterbeck",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GER18x",
+      "number": "GER18x",
+      "name": "Jamal Musiala",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GER20x",
+      "number": "GER20x",
+      "name": "Youssoufa Moukoko",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_JPN6x",
+      "number": "JPN6x",
+      "name": "Hiroki Sakai",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_JPN11x",
+      "number": "JPN11x",
+      "name": "Kou Itakura",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_JPN16x",
+      "number": "JPN16x",
+      "name": "Daichi Kamada",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_JPN20x",
+      "number": "JPN20x",
+      "name": "Ritsu Doan",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_BEL7x",
+      "number": "BEL7x",
+      "name": "Zeno Debast",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CAN4x",
+      "number": "CAN4x",
+      "name": "Dayne St Clair",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CAN6x",
+      "number": "CAN6x",
+      "name": "Derek Cornelius",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MAR7x",
+      "number": "MAR7x",
+      "name": "Achraf Dari",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MAR8x",
+      "number": "MAR8x",
+      "name": "Noussair Mazraoui",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MAR12x",
+      "number": "MAR12x",
+      "name": "Azzedine Ounahi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MAR14x",
+      "number": "MAR14x",
+      "name": "Abdelhamid Sabiri",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MAR16x",
+      "number": "MAR16x",
+      "name": "Bilal El Khannouss",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MAR18x",
+      "number": "MAR18x",
+      "name": "Zakaria Aboukhlal",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MAR19x",
+      "number": "MAR19x",
+      "name": "Hakim Ziyech",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_MAR20x",
+      "number": "MAR20x",
+      "name": "Walid Cheddira",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CRO5x",
+      "number": "CRO5x",
+      "name": "Josip Stanisic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CRO17x",
+      "number": "CRO17x",
+      "name": "Bruno Petkovic",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_BRA11x",
+      "number": "BRA11x",
+      "name": "Bruno Guimaraes",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_SUI7x",
+      "number": "SUI7x",
+      "name": "Eray Comert",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_SUI16x",
+      "number": "SUI16x",
+      "name": "Renato Steffen",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CMR8x",
+      "number": "CMR8x",
+      "name": "Enzo Ebosse",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CMR9x",
+      "number": "CMR9x",
+      "name": "Gaël Ondoua",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CMR13x",
+      "number": "CMR13x",
+      "name": "Olivier Ntcham",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_CMR17x",
+      "number": "CMR17x",
+      "name": "Bryan Mbeumo",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POR6x",
+      "number": "POR6x",
+      "name": "Diogo Dalot",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POR14x",
+      "number": "POR14x",
+      "name": "Vitinha",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POR15x",
+      "number": "POR15x",
+      "name": "Joao Mario",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POR19x",
+      "number": "POR19x",
+      "name": "Rafael Leao",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_POR20x",
+      "number": "POR20x",
+      "name": "João Felix",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GHA3x",
+      "number": "GHA3x",
+      "name": "Manaf Nurudeen",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GHA4x",
+      "number": "GHA4x",
+      "name": "Lawrence Ati Zigi",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GHA9x",
+      "number": "GHA9x",
+      "name": "Tariq Lamptey",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GHA10x",
+      "number": "GHA10x",
+      "name": "Mohammed Salisu",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GHA11x",
+      "number": "GHA11x",
+      "name": "Salis Abdul Samed",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GHA15x",
+      "number": "GHA15x",
+      "name": "Kamal Sowah",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_GHA16x",
+      "number": "GHA16x",
+      "name": "Inaki Williams",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_KOR10x",
+      "number": "KOR10x",
+      "name": "Kyung-won Kwon",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    },
+    {
+      "id": "oryx2022_00x",
+      "number": "00x",
+      "name": "Logotipo Panini — conjunto de atualização",
+      "sectionId": "UPDATES",
+      "countsTowardCompletion": false
+    }
+  ],
+  "coverAsset": "assets/album_library/imagens/copa_2022_oryx_suica/capa.webp",
+  "libraryCategory": {
+    "id": "world-cup-special-editions",
+    "name": "Copa do Mundo — Edições especiais",
+    "order": 12
+  },
+  "availability": "online",
+  "variantCount": 80,
+  "variantLabel": "Atualizações opcionais",
+  "collectionType": "stickers"
+}
