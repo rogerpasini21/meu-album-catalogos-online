@@ -595,6 +595,13 @@
       "file": "albums/panini-2022-south-american-v1.zip",
       "bytes": 339731,
       "sha256": "286249921039adee34e4777029118c2bf4775eb3134b74a7f329727e48b3ad1c"
+    },
+    {
+      "officialId": "panini.fwc2026.united-swiss",
+      "version": 1,
+      "file": "albums/panini-2026-united-swiss-v1.zip",
+      "bytes": 334904,
+      "sha256": "c313bf539f4dba8991a4058f40da6554dbc507ec3678ee0a99080e791b3ce3d7"
     }
   ]
 }
