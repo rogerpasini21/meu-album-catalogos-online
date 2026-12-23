@@ -609,6 +609,13 @@
       "file": "albums/panini-2026-gold-crumple-v1.zip",
       "bytes": 360629,
       "sha256": "4df3421245fb3f3bd2349263e062694e4b2e14d9fbaec474a6005759e76a982c"
+    },
+    {
+      "officialId": "panini.fwc2026.prizm",
+      "version": 1,
+      "file": "albums/panini-2026-prizm-v1.zip",
+      "bytes": 416794,
+      "sha256": "4237c9fb7919947f9b44242ed0f116f9efac9e10845f0966b43a01ebf853b7c9"
     }
   ]
 }
