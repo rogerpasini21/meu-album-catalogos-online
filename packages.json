@@ -588,6 +588,13 @@
       "file": "albums/panini-2022-oryx-swiss-v1.zip",
       "bytes": 309098,
       "sha256": "fa69ec18b1f43a6567ff7eac655d76ecdcba86faa614e14e69b3c9e2f377d701"
+    },
+    {
+      "officialId": "panini.fwc2022.south-american",
+      "version": 1,
+      "file": "albums/panini-2022-south-american-v1.zip",
+      "bytes": 339731,
+      "sha256": "286249921039adee34e4777029118c2bf4775eb3134b74a7f329727e48b3ad1c"
     }
   ]
 }
