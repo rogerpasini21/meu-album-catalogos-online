@@ -5,8 +5,8 @@
   "collection": "Copa do Mundo FIFA 2026 — Gold Crumple",
   "year": "2026",
   "publisher": "Panini",
-  "description": "Variante física Gold Flood Crumple exclusiva da Panini America: 912 figurinhas douradas (864 jogadores e 48 fotos de seleção), sem os 68 cromos foil comuns, sem Coca-Cola ou demais paralelas. Imagem de catálogo representativa, não é capa oficial de álbum Gold Crumple.",
-  "plannedTotal": 912,
+  "description": "Coleção completa de 980 posições: 912 figurinhas Gold Flood Crumple exclusivas da Panini America (864 jogadores e 48 fotos de seleção) e 68 cromos metalizados comuns (48 escudos e 20 especiais). Não inclui Coca-Cola, demais paralelas ou Update Set não confirmado para Gold Crumple. Capa representativa do álbum oficial EUA/Canadá; não é uma capa exclusiva Gold Crumple.",
+  "plannedTotal": 980,
   "classification": {
     "sport": "football",
     "competition_family": "world_cup",
@@ -21,295 +21,433 @@
   },
   "sections": [
     {
+      "id": "PANINI",
+      "name": "Panini / Figurinha 00",
+      "description": "Figurinhas metalizadas comuns",
+      "imageAsset": "assets/album_library/imagens/copa_2026_gold_crumple/capa.webp"
+    },
+    {
+      "id": "FWC",
+      "name": "Copa do Mundo — Especiais",
+      "description": "Figurinhas metalizadas comuns",
+      "imageAsset": "assets/album_library/imagens/copa_2026_gold_crumple/capa.webp"
+    },
+    {
       "id": "ALG",
       "name": "Argélia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/ALG.png"
     },
     {
       "id": "ARG",
       "name": "Argentina",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/ARG.png"
     },
     {
       "id": "AUS",
       "name": "Austrália",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/AUS.png"
     },
     {
       "id": "AUT",
       "name": "Áustria",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/AUT.png"
     },
     {
       "id": "BEL",
       "name": "Bélgica",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/BEL.png"
     },
     {
       "id": "BIH",
       "name": "Bósnia e Herzegovina",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/BIH.png"
     },
     {
       "id": "BRA",
       "name": "Brasil",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/BRA.png"
     },
     {
       "id": "CAN",
       "name": "Canadá",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/CAN.png"
     },
     {
       "id": "CIV",
       "name": "Costa do Marfim",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/CIV.png"
     },
     {
       "id": "COD",
       "name": "RD Congo",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/COD.png"
     },
     {
       "id": "COL",
       "name": "Colômbia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/COL.png"
     },
     {
       "id": "CPV",
       "name": "Cabo Verde",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/CPV.png"
     },
     {
       "id": "CRO",
       "name": "Croácia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/CRO.png"
     },
     {
       "id": "CUW",
       "name": "Curaçao",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/CUW.png"
     },
     {
       "id": "CZE",
       "name": "Tchéquia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/CZE.png"
     },
     {
       "id": "ECU",
       "name": "Equador",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/ECU.png"
     },
     {
       "id": "EGY",
       "name": "Egito",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/EGY.png"
     },
     {
       "id": "ENG",
       "name": "Inglaterra",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/ENG.png"
     },
     {
       "id": "ESP",
       "name": "Espanha",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/ESP.png"
     },
     {
       "id": "FRA",
       "name": "França",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/FRA.png"
     },
     {
       "id": "GER",
       "name": "Alemanha",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/GER.png"
     },
     {
       "id": "GHA",
       "name": "Gana",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/GHA.png"
     },
     {
       "id": "HAI",
       "name": "Haiti",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/HAI.png"
     },
     {
       "id": "IRN",
       "name": "Irã",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/IRN.png"
     },
     {
       "id": "IRQ",
       "name": "Iraque",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/IRQ.png"
     },
     {
       "id": "JOR",
       "name": "Jordânia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/JOR.png"
     },
     {
       "id": "JPN",
       "name": "Japão",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/JPN.png"
     },
     {
       "id": "KOR",
       "name": "Coreia do Sul",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/KOR.png"
     },
     {
       "id": "KSA",
       "name": "Arábia Saudita",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/KSA.png"
     },
     {
       "id": "MAR",
       "name": "Marrocos",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/MAR.png"
     },
     {
       "id": "MEX",
       "name": "México",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/MEX.png"
     },
     {
       "id": "NED",
       "name": "Países Baixos",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/NED.png"
     },
     {
       "id": "NOR",
       "name": "Noruega",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/NOR.png"
     },
     {
       "id": "NZL",
       "name": "Nova Zelândia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/NZL.png"
     },
     {
       "id": "PAN",
       "name": "Panamá",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/PAN.png"
     },
     {
       "id": "PAR",
       "name": "Paraguai",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/PAR.png"
     },
     {
       "id": "POR",
       "name": "Portugal",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/POR.png"
     },
     {
       "id": "QAT",
       "name": "Catar",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/QAT.png"
     },
     {
       "id": "RSA",
       "name": "África do Sul",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/RSA.png"
     },
     {
       "id": "SCO",
       "name": "Escócia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/SCO.png"
     },
     {
       "id": "SEN",
       "name": "Senegal",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/SEN.png"
     },
     {
       "id": "SUI",
       "name": "Suíça",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/SUI.png"
     },
     {
       "id": "SWE",
       "name": "Suécia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/SWE.png"
     },
     {
       "id": "TUN",
       "name": "Tunísia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/TUN.png"
     },
     {
       "id": "TUR",
       "name": "Turquia",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/TUR.png"
     },
     {
       "id": "URU",
       "name": "Uruguai",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/URU.png"
     },
     {
       "id": "USA",
       "name": "Estados Unidos",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/USA.png"
     },
     {
       "id": "UZB",
       "name": "Uzbequistão",
-      "description": "19 figurinhas Gold Crumple — 18 jogadores e foto da seleção",
+      "description": "20 figurinhas — 19 Gold Crumple e 1 escudo metalizado comum",
       "imageAsset": "assets/album_library/imagens/secoes/UZB.png"
     }
   ],
   "stickers": [
+    {
+      "id": "goldcrumple2026_00",
+      "number": "00",
+      "name": "Logotipo Panini",
+      "sectionId": "PANINI"
+    },
+    {
+      "id": "goldcrumple2026_FWC_1",
+      "number": "FWC 1",
+      "name": "Emblema oficial (parte 1)",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_2",
+      "number": "FWC 2",
+      "name": "Emblema oficial (parte 2)",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_3",
+      "number": "FWC 3",
+      "name": "Mascotes oficiais",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_4",
+      "number": "FWC 4",
+      "name": "Slogan oficial",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_5",
+      "number": "FWC 5",
+      "name": "Bola oficial",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_6",
+      "number": "FWC 6",
+      "name": "Canadá — país-sede",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_7",
+      "number": "FWC 7",
+      "name": "México — país-sede",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_8",
+      "number": "FWC 8",
+      "name": "Estados Unidos — país-sede",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_9",
+      "number": "FWC 9",
+      "name": "Itália — Campeã de 1934",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_10",
+      "number": "FWC 10",
+      "name": "Uruguai — Campeão de 1950",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_11",
+      "number": "FWC 11",
+      "name": "Alemanha Ocidental — Campeã de 1954",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_12",
+      "number": "FWC 12",
+      "name": "Brasil — Campeão de 1962",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_13",
+      "number": "FWC 13",
+      "name": "Alemanha Ocidental — Campeã de 1974",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_14",
+      "number": "FWC 14",
+      "name": "Argentina — Campeã de 1986",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_15",
+      "number": "FWC 15",
+      "name": "Brasil — Campeão de 1994",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_16",
+      "number": "FWC 16",
+      "name": "Brasil — Campeão de 2002",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_17",
+      "number": "FWC 17",
+      "name": "Itália — Campeã de 2006",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_18",
+      "number": "FWC 18",
+      "name": "Alemanha — Campeã de 2014",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_FWC_19",
+      "number": "FWC 19",
+      "name": "Argentina — Campeã de 2022",
+      "sectionId": "FWC"
+    },
+    {
+      "id": "goldcrumple2026_ALG_1",
+      "number": "ALG 1",
+      "name": "Escudo da seleção",
+      "sectionId": "ALG"
+    },
     {
       "id": "goldcrumple2026_ALG_2",
       "number": "ALG 2",
@@ -423,6 +561,12 @@
       "number": "ALG 20",
       "name": "Mohammed Amoura",
       "sectionId": "ALG"
+    },
+    {
+      "id": "goldcrumple2026_ARG_1",
+      "number": "ARG 1",
+      "name": "Escudo da seleção",
+      "sectionId": "ARG"
     },
     {
       "id": "goldcrumple2026_ARG_2",
@@ -539,6 +683,12 @@
       "sectionId": "ARG"
     },
     {
+      "id": "goldcrumple2026_AUS_1",
+      "number": "AUS 1",
+      "name": "Escudo da seleção",
+      "sectionId": "AUS"
+    },
+    {
       "id": "goldcrumple2026_AUS_2",
       "number": "AUS 2",
       "name": "Mathew Ryan",
@@ -651,6 +801,12 @@
       "number": "AUS 20",
       "name": "Mohamed Touré",
       "sectionId": "AUS"
+    },
+    {
+      "id": "goldcrumple2026_AUT_1",
+      "number": "AUT 1",
+      "name": "Escudo da seleção",
+      "sectionId": "AUT"
     },
     {
       "id": "goldcrumple2026_AUT_2",
@@ -767,6 +923,12 @@
       "sectionId": "AUT"
     },
     {
+      "id": "goldcrumple2026_BEL_1",
+      "number": "BEL 1",
+      "name": "Escudo da seleção",
+      "sectionId": "BEL"
+    },
+    {
       "id": "goldcrumple2026_BEL_2",
       "number": "BEL 2",
       "name": "Thibaut Courtois",
@@ -879,6 +1041,12 @@
       "number": "BEL 20",
       "name": "Romelu Lukaku",
       "sectionId": "BEL"
+    },
+    {
+      "id": "goldcrumple2026_BIH_1",
+      "number": "BIH 1",
+      "name": "Escudo da seleção",
+      "sectionId": "BIH"
     },
     {
       "id": "goldcrumple2026_BIH_2",
@@ -995,6 +1163,12 @@
       "sectionId": "BIH"
     },
     {
+      "id": "goldcrumple2026_BRA_1",
+      "number": "BRA 1",
+      "name": "Escudo da seleção",
+      "sectionId": "BRA"
+    },
+    {
       "id": "goldcrumple2026_BRA_2",
       "number": "BRA 2",
       "name": "Alisson",
@@ -1107,6 +1281,12 @@
       "number": "BRA 20",
       "name": "Estêvão",
       "sectionId": "BRA"
+    },
+    {
+      "id": "goldcrumple2026_CAN_1",
+      "number": "CAN 1",
+      "name": "Escudo da seleção",
+      "sectionId": "CAN"
     },
     {
       "id": "goldcrumple2026_CAN_2",
@@ -1223,6 +1403,12 @@
       "sectionId": "CAN"
     },
     {
+      "id": "goldcrumple2026_CIV_1",
+      "number": "CIV 1",
+      "name": "Escudo da seleção",
+      "sectionId": "CIV"
+    },
+    {
       "id": "goldcrumple2026_CIV_2",
       "number": "CIV 2",
       "name": "Yahia Fofana",
@@ -1335,6 +1521,12 @@
       "number": "CIV 20",
       "name": "Oumar Diakité",
       "sectionId": "CIV"
+    },
+    {
+      "id": "goldcrumple2026_COD_1",
+      "number": "COD 1",
+      "name": "Escudo da seleção",
+      "sectionId": "COD"
     },
     {
       "id": "goldcrumple2026_COD_2",
@@ -1451,6 +1643,12 @@
       "sectionId": "COD"
     },
     {
+      "id": "goldcrumple2026_COL_1",
+      "number": "COL 1",
+      "name": "Escudo da seleção",
+      "sectionId": "COL"
+    },
+    {
       "id": "goldcrumple2026_COL_2",
       "number": "COL 2",
       "name": "Camilo Vargas",
@@ -1563,6 +1761,12 @@
       "number": "COL 20",
       "name": "Luis Diaz",
       "sectionId": "COL"
+    },
+    {
+      "id": "goldcrumple2026_CPV_1",
+      "number": "CPV 1",
+      "name": "Escudo da seleção",
+      "sectionId": "CPV"
     },
     {
       "id": "goldcrumple2026_CPV_2",
@@ -1679,6 +1883,12 @@
       "sectionId": "CPV"
     },
     {
+      "id": "goldcrumple2026_CRO_1",
+      "number": "CRO 1",
+      "name": "Escudo da seleção",
+      "sectionId": "CRO"
+    },
+    {
       "id": "goldcrumple2026_CRO_2",
       "number": "CRO 2",
       "name": "Dominik Livaković",
@@ -1791,6 +2001,12 @@
       "number": "CRO 20",
       "name": "Franjo Ivanovic",
       "sectionId": "CRO"
+    },
+    {
+      "id": "goldcrumple2026_CUW_1",
+      "number": "CUW 1",
+      "name": "Escudo da seleção",
+      "sectionId": "CUW"
     },
     {
       "id": "goldcrumple2026_CUW_2",
@@ -1907,6 +2123,12 @@
       "sectionId": "CUW"
     },
     {
+      "id": "goldcrumple2026_CZE_1",
+      "number": "CZE 1",
+      "name": "Escudo da seleção",
+      "sectionId": "CZE"
+    },
+    {
       "id": "goldcrumple2026_CZE_2",
       "number": "CZE 2",
       "name": "Matej Kovar",
@@ -2019,6 +2241,12 @@
       "number": "CZE 20",
       "name": "Patrik Schick",
       "sectionId": "CZE"
+    },
+    {
+      "id": "goldcrumple2026_ECU_1",
+      "number": "ECU 1",
+      "name": "Escudo da seleção",
+      "sectionId": "ECU"
     },
     {
       "id": "goldcrumple2026_ECU_2",
@@ -2135,6 +2363,12 @@
       "sectionId": "ECU"
     },
     {
+      "id": "goldcrumple2026_EGY_1",
+      "number": "EGY 1",
+      "name": "Escudo da seleção",
+      "sectionId": "EGY"
+    },
+    {
       "id": "goldcrumple2026_EGY_2",
       "number": "EGY 2",
       "name": "Mohamed El Shenawy",
@@ -2247,6 +2481,12 @@
       "number": "EGY 20",
       "name": "Omar Marmoush",
       "sectionId": "EGY"
+    },
+    {
+      "id": "goldcrumple2026_ENG_1",
+      "number": "ENG 1",
+      "name": "Escudo da seleção",
+      "sectionId": "ENG"
     },
     {
       "id": "goldcrumple2026_ENG_2",
@@ -2363,6 +2603,12 @@
       "sectionId": "ENG"
     },
     {
+      "id": "goldcrumple2026_ESP_1",
+      "number": "ESP 1",
+      "name": "Escudo da seleção",
+      "sectionId": "ESP"
+    },
+    {
       "id": "goldcrumple2026_ESP_2",
       "number": "ESP 2",
       "name": "Unai Simon",
@@ -2475,6 +2721,12 @@
       "number": "ESP 20",
       "name": "Mikel Oyarzabal",
       "sectionId": "ESP"
+    },
+    {
+      "id": "goldcrumple2026_FRA_1",
+      "number": "FRA 1",
+      "name": "Escudo da seleção",
+      "sectionId": "FRA"
     },
     {
       "id": "goldcrumple2026_FRA_2",
@@ -2591,6 +2843,12 @@
       "sectionId": "FRA"
     },
     {
+      "id": "goldcrumple2026_GER_1",
+      "number": "GER 1",
+      "name": "Escudo da seleção",
+      "sectionId": "GER"
+    },
+    {
       "id": "goldcrumple2026_GER_2",
       "number": "GER 2",
       "name": "Marc-André ter Stegen",
@@ -2703,6 +2961,12 @@
       "number": "GER 20",
       "name": "Nick Woltemade",
       "sectionId": "GER"
+    },
+    {
+      "id": "goldcrumple2026_GHA_1",
+      "number": "GHA 1",
+      "name": "Escudo da seleção",
+      "sectionId": "GHA"
     },
     {
       "id": "goldcrumple2026_GHA_2",
@@ -2819,6 +3083,12 @@
       "sectionId": "GHA"
     },
     {
+      "id": "goldcrumple2026_HAI_1",
+      "number": "HAI 1",
+      "name": "Escudo da seleção",
+      "sectionId": "HAI"
+    },
+    {
       "id": "goldcrumple2026_HAI_2",
       "number": "HAI 2",
       "name": "Johny Placide",
@@ -2931,6 +3201,12 @@
       "number": "HAI 20",
       "name": "Frantzdy Pierrot",
       "sectionId": "HAI"
+    },
+    {
+      "id": "goldcrumple2026_IRN_1",
+      "number": "IRN 1",
+      "name": "Escudo da seleção",
+      "sectionId": "IRN"
     },
     {
       "id": "goldcrumple2026_IRN_2",
@@ -3047,6 +3323,12 @@
       "sectionId": "IRN"
     },
     {
+      "id": "goldcrumple2026_IRQ_1",
+      "number": "IRQ 1",
+      "name": "Escudo da seleção",
+      "sectionId": "IRQ"
+    },
+    {
       "id": "goldcrumple2026_IRQ_2",
       "number": "IRQ 2",
       "name": "Jalal Hassan",
@@ -3159,6 +3441,12 @@
       "number": "IRQ 20",
       "name": "Mohanad Ali",
       "sectionId": "IRQ"
+    },
+    {
+      "id": "goldcrumple2026_JOR_1",
+      "number": "JOR 1",
+      "name": "Escudo da seleção",
+      "sectionId": "JOR"
     },
     {
       "id": "goldcrumple2026_JOR_2",
@@ -3275,6 +3563,12 @@
       "sectionId": "JOR"
     },
     {
+      "id": "goldcrumple2026_JPN_1",
+      "number": "JPN 1",
+      "name": "Escudo da seleção",
+      "sectionId": "JPN"
+    },
+    {
       "id": "goldcrumple2026_JPN_2",
       "number": "JPN 2",
       "name": "Zion Suzuki",
@@ -3387,6 +3681,12 @@
       "number": "JPN 20",
       "name": "Ayase Ueda",
       "sectionId": "JPN"
+    },
+    {
+      "id": "goldcrumple2026_KOR_1",
+      "number": "KOR 1",
+      "name": "Escudo da seleção",
+      "sectionId": "KOR"
     },
     {
       "id": "goldcrumple2026_KOR_2",
@@ -3503,6 +3803,12 @@
       "sectionId": "KOR"
     },
     {
+      "id": "goldcrumple2026_KSA_1",
+      "number": "KSA 1",
+      "name": "Escudo da seleção",
+      "sectionId": "KSA"
+    },
+    {
       "id": "goldcrumple2026_KSA_2",
       "number": "KSA 2",
       "name": "Nawaf Alaqidi",
@@ -3615,6 +3921,12 @@
       "number": "KSA 20",
       "name": "Abdullah Alhamdan",
       "sectionId": "KSA"
+    },
+    {
+      "id": "goldcrumple2026_MAR_1",
+      "number": "MAR 1",
+      "name": "Escudo da seleção",
+      "sectionId": "MAR"
     },
     {
       "id": "goldcrumple2026_MAR_2",
@@ -3731,6 +4043,12 @@
       "sectionId": "MAR"
     },
     {
+      "id": "goldcrumple2026_MEX_1",
+      "number": "MEX 1",
+      "name": "Escudo da seleção",
+      "sectionId": "MEX"
+    },
+    {
       "id": "goldcrumple2026_MEX_2",
       "number": "MEX 2",
       "name": "Luis Malagón",
@@ -3843,6 +4161,12 @@
       "number": "MEX 20",
       "name": "César Huerta",
       "sectionId": "MEX"
+    },
+    {
+      "id": "goldcrumple2026_NED_1",
+      "number": "NED 1",
+      "name": "Escudo da seleção",
+      "sectionId": "NED"
     },
     {
       "id": "goldcrumple2026_NED_2",
@@ -3959,6 +4283,12 @@
       "sectionId": "NED"
     },
     {
+      "id": "goldcrumple2026_NOR_1",
+      "number": "NOR 1",
+      "name": "Escudo da seleção",
+      "sectionId": "NOR"
+    },
+    {
       "id": "goldcrumple2026_NOR_2",
       "number": "NOR 2",
       "name": "Orjan Nyland",
@@ -4071,6 +4401,12 @@
       "number": "NOR 20",
       "name": "Oscar Bobb",
       "sectionId": "NOR"
+    },
+    {
+      "id": "goldcrumple2026_NZL_1",
+      "number": "NZL 1",
+      "name": "Escudo da seleção",
+      "sectionId": "NZL"
     },
     {
       "id": "goldcrumple2026_NZL_2",
@@ -4187,6 +4523,12 @@
       "sectionId": "NZL"
     },
     {
+      "id": "goldcrumple2026_PAN_1",
+      "number": "PAN 1",
+      "name": "Escudo da seleção",
+      "sectionId": "PAN"
+    },
+    {
       "id": "goldcrumple2026_PAN_2",
       "number": "PAN 2",
       "name": "Orlando Mosquera",
@@ -4299,6 +4641,12 @@
       "number": "PAN 20",
       "name": "Alberto Quintero",
       "sectionId": "PAN"
+    },
+    {
+      "id": "goldcrumple2026_PAR_1",
+      "number": "PAR 1",
+      "name": "Escudo da seleção",
+      "sectionId": "PAR"
     },
     {
       "id": "goldcrumple2026_PAR_2",
@@ -4415,6 +4763,12 @@
       "sectionId": "PAR"
     },
     {
+      "id": "goldcrumple2026_POR_1",
+      "number": "POR 1",
+      "name": "Escudo da seleção",
+      "sectionId": "POR"
+    },
+    {
       "id": "goldcrumple2026_POR_2",
       "number": "POR 2",
       "name": "Diogo Costa",
@@ -4527,6 +4881,12 @@
       "number": "POR 20",
       "name": "Rafael Leão",
       "sectionId": "POR"
+    },
+    {
+      "id": "goldcrumple2026_QAT_1",
+      "number": "QAT 1",
+      "name": "Escudo da seleção",
+      "sectionId": "QAT"
     },
     {
       "id": "goldcrumple2026_QAT_2",
@@ -4643,6 +5003,12 @@
       "sectionId": "QAT"
     },
     {
+      "id": "goldcrumple2026_RSA_1",
+      "number": "RSA 1",
+      "name": "Escudo da seleção",
+      "sectionId": "RSA"
+    },
+    {
       "id": "goldcrumple2026_RSA_2",
       "number": "RSA 2",
       "name": "Ronwen Williams",
@@ -4755,6 +5121,12 @@
       "number": "RSA 20",
       "name": "Oswin Appollis",
       "sectionId": "RSA"
+    },
+    {
+      "id": "goldcrumple2026_SCO_1",
+      "number": "SCO 1",
+      "name": "Escudo da seleção",
+      "sectionId": "SCO"
     },
     {
       "id": "goldcrumple2026_SCO_2",
@@ -4871,6 +5243,12 @@
       "sectionId": "SCO"
     },
     {
+      "id": "goldcrumple2026_SEN_1",
+      "number": "SEN 1",
+      "name": "Escudo da seleção",
+      "sectionId": "SEN"
+    },
+    {
       "id": "goldcrumple2026_SEN_2",
       "number": "SEN 2",
       "name": "Edouard Mendy",
@@ -4983,6 +5361,12 @@
       "number": "SEN 20",
       "name": "Krepin Diatta",
       "sectionId": "SEN"
+    },
+    {
+      "id": "goldcrumple2026_SUI_1",
+      "number": "SUI 1",
+      "name": "Escudo da seleção",
+      "sectionId": "SUI"
     },
     {
       "id": "goldcrumple2026_SUI_2",
@@ -5099,6 +5483,12 @@
       "sectionId": "SUI"
     },
     {
+      "id": "goldcrumple2026_SWE_1",
+      "number": "SWE 1",
+      "name": "Escudo da seleção",
+      "sectionId": "SWE"
+    },
+    {
       "id": "goldcrumple2026_SWE_2",
       "number": "SWE 2",
       "name": "Victor Johansson",
@@ -5211,6 +5601,12 @@
       "number": "SWE 20",
       "name": "Viktor Gyökeres",
       "sectionId": "SWE"
+    },
+    {
+      "id": "goldcrumple2026_TUN_1",
+      "number": "TUN 1",
+      "name": "Escudo da seleção",
+      "sectionId": "TUN"
     },
     {
       "id": "goldcrumple2026_TUN_2",
@@ -5327,6 +5723,12 @@
       "sectionId": "TUN"
     },
     {
+      "id": "goldcrumple2026_TUR_1",
+      "number": "TUR 1",
+      "name": "Escudo da seleção",
+      "sectionId": "TUR"
+    },
+    {
       "id": "goldcrumple2026_TUR_2",
       "number": "TUR 2",
       "name": "Ugurcan Cakir",
@@ -5439,6 +5841,12 @@
       "number": "TUR 20",
       "name": "Kenan Yildiz",
       "sectionId": "TUR"
+    },
+    {
+      "id": "goldcrumple2026_URU_1",
+      "number": "URU 1",
+      "name": "Escudo da seleção",
+      "sectionId": "URU"
     },
     {
       "id": "goldcrumple2026_URU_2",
@@ -5555,6 +5963,12 @@
       "sectionId": "URU"
     },
     {
+      "id": "goldcrumple2026_USA_1",
+      "number": "USA 1",
+      "name": "Escudo da seleção",
+      "sectionId": "USA"
+    },
+    {
       "id": "goldcrumple2026_USA_2",
       "number": "USA 2",
       "name": "Matt Freese",
@@ -5667,6 +6081,12 @@
       "number": "USA 20",
       "name": "Folarin Balogun",
       "sectionId": "USA"
+    },
+    {
+      "id": "goldcrumple2026_UZB_1",
+      "number": "UZB 1",
+      "name": "Escudo da seleção",
+      "sectionId": "UZB"
     },
     {
       "id": "goldcrumple2026_UZB_2",
